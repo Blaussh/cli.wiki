@@ -1,7 +1,0 @@
-h1. npm
-
-In order to make the docs more accessible, and easier to manage, they're split out into multiple files in "the docs folder":http://github.com/isaacs/npm/tree/master/doc/
-
-Start with "man npm":http://github.com/isaacs/npm/blob/master/doc/npm.md or "man npm-install":http://github.com/isaacs/npm/blob/master/doc/install.md
-
-Enjoy.
