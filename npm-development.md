@@ -38,3 +38,6 @@ Alternatively
     
     npm install gss --npat=true
     npm install gss --npat=false
+
+### Run the node debugger easily
+    node debug $(which npm) install gss
