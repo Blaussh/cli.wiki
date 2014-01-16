@@ -1,7 +1,7 @@
 ### Permission Error
 
 ```
-npm ERR! code: 'EPERM'
+npm ERR! code EPERM
 ```
 ```
 npm ERR! code EACCES
