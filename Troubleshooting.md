@@ -1,5 +1,3 @@
-# Troubleshooting Common Problems
-
 ### EPERM, EACCES
 
 * Try again with `sudo`. e.g. `sudo npm install express -g`. or
