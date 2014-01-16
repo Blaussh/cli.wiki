@@ -1,5 +1,6 @@
 ## Before submitting a bug or feature request
 
+* Have you checked the [Troubleshooting](https://github.com/npm/npm/wiki/Troubleshooting) wiki?
 * Have you searched for [similar
 issues](https://github.com/npm/npm/search?q=Similar%20issues&type=Issues)?
 * Have you updated to the latest stable version of node, npm and the
