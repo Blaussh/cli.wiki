@@ -3,21 +3,40 @@
 * Try again with `sudo`. e.g. `sudo npm install express -g`. or
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
 
-### ENOSPC
+### No Space
 
+```
+npm ERR! Error: ENOSPC, write
+```
 You are trying to install on a drive that either has no space, or has no permission to write.
 
 * Free some disk space or
 * Set the tmp folder somewhere with more space: `npm config set tmp /path/to/big/drive/tmp` or
 * [Reinstall node](https://gist.github.com/isaacs/579814) somewhere writable with lots of space.
 
-### 404/503
+### Not Found / Server Error
 
+```
+npm http 404 https://registry.npmjs.org/faye-websocket/-/faye-websocket-0.7.0.tgz
+npm ERR! fetch failed https://registry.npmjs.org/faye-websocket/-/faye-websocket-0.7.0.tgz
+npm ERR! Error: 404 Not Found
+```
+```
+npm http 500 https://registry.npmjs.org/phonegap
+```
 * It's most likely a temporary npm server glitch. Check [npm server status](https://twitter.com/npmjs) and try again later.
 * If the error persists, perhaps the published package is corrupt. Contact the package owner and have them republish the package at the version that's having problems.
 
-### SyntaxError: Unexpected token X at Object.parse
-
+### Invalid JSON
+```
+Error: Invalid JSON
+```
+```
+npm ERR! SyntaxError: Unexpected token <
+```
+```
+npm ERR! registry error parsing json
+```
 * Possible temporary npm server glitch, or corrupted local server cache. Run `npm cache clear` and/or try again later. 
 * Check that it's not a problem with a package you're trying to install (e.g. invalid `package.json`).
 
