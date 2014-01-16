@@ -22,6 +22,12 @@ You are trying to install on a drive that either has no space, or has no permiss
 
 ### SSL Error
 
+```
+npm ERR! Error: SSL Error: CERT_UNTRUSTED
+```
+```
+npm ERR! Error: SSL Error: UNABLE_TO_VERIFY_LEAF_SIGNATURE
+```
 * This problem typically arises if you're running Node 0.6. Please upgrade to node 0.8 or above. [See this post for details](http://blog.npmjs.org/post/71267056460/fastly-manta-loggly-and-couchdb-attachments).
 * You could also try workarounds: `npm config set ca ""`  & `npm config set strict-ssl false`
 
