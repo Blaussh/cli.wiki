@@ -1,5 +1,11 @@
-### EPERM, EACCES
+### Permission Error
 
+```
+npm ERR! code: 'EPERM'
+```
+```
+npm ERR! code EACCES
+```
 * Try again with `sudo`. e.g. `sudo npm install express -g`. or
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
 
@@ -42,4 +48,4 @@ npm ERR! registry error parsing json
 
 ### Other
 
-* Some strange issues can be resolved by simply running `npm cache clear` and trying again.
+* Some issues can be resolved by simply running `npm cache clear` and trying again.
