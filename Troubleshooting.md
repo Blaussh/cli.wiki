@@ -20,6 +20,11 @@ You are trying to install on a drive that either has no space, or has no permiss
 * Set the tmp folder somewhere with more space: `npm config set tmp /path/to/big/drive/tmp` or
 * [Reinstall node](https://gist.github.com/isaacs/579814) somewhere writable with lots of space.
 
+### SSL Error
+
+* This problem typically arises if you're running Node 0.6. Please upgrade to node 0.8 or above. [See this post for details](http://blog.npmjs.org/post/71267056460/fastly-manta-loggly-and-couchdb-attachments).
+* You could also try workarounds: `npm config set ca ""`  & `npm config set strict-ssl false`
+
 ### Not Found / Server Error
 
 ```
@@ -43,9 +48,15 @@ npm ERR! SyntaxError: Unexpected token <
 ```
 npm ERR! registry error parsing json
 ```
-* Possible temporary npm server glitch, or corrupted local server cache. Run `npm cache clear` and/or try again later. 
-* Check that it's not a problem with a package you're trying to install (e.g. invalid `package.json`).
+* Possible temporary npm server glitch, or corrupted local server cache.
+Run `npm cache clear` and/or try again later. 
+* This can be caused by corporate proxies that give HTML
+responses to `package.json` requests. Check npm's proxy [configuration](https://npmjs.org/doc/misc/npm-config.html).
+* Check that it's not a problem with a package you're trying to install
+(e.g. invalid `package.json`).
 
 ### Other
 
-* Some issues can be resolved by simply running `npm cache clear` and trying again.
+* Some strange issues can be resolved by simply running `npm cache
+clear` and trying again.
+* When you're setting configs, you're doing it for your OWN user. If you're using `sudo` you're running the command as the ROOT user. Try rerunning any `npm config` commands with `sudo`
