@@ -1,3 +1,30 @@
+## Try the latest stable version of node
+
+Node 0.4 and 0.6 are [no longer supported](https://github.com/npm/npm/issues/4379#issuecomment-31183058).
+
+If you're experiencing issues while using a version of node which is unsupported (e.g 0.4.x or 0.6.x) or unstable (odd numbered versions e.g. 0.7.x, 0.9.x, 0.11.x), it's very possible your issue will be fixed by simply [using the latest stable version of node](https://gist.github.com/isaacs/579814)!
+
+### See what version of node you're running:
+```
+node -v
+```
+### See what version of npm you're running:
+
+```
+npm -v
+```
+
+## Try the latest stable version of npm
+
+You can upgrade to the latest version of npm using:
+
+```
+npm install -g npm
+```
+Note: You may need to prefix this command with `sudo`
+
+## Common Errors
+
 ### Permission Error
 
 ```
