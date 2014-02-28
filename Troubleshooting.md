@@ -1,3 +1,5 @@
+Many common problems can be solved with one of these steps:
+
 ## Try the latest stable version of node
 
 Node 0.4 and 0.6 are [no longer supported](https://github.com/npm/npm/issues/4379#issuecomment-31183058).
@@ -22,6 +24,18 @@ You can upgrade to the latest version of npm using:
 npm install -g npm
 ```
 Note: You may need to prefix this command with `sudo`
+
+## Try clearing the npm cache
+
+Sometimes npm's cache gets confused. You can reset it using:
+
+```
+npm cache clean
+```
+
+
+------
+
 
 ## Common Errors
 
