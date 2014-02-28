@@ -71,8 +71,10 @@ npm ERR! Error: SSL Error: UNABLE_TO_VERIFY_LEAF_SIGNATURE
 ```
 npm ERR! Error: SSL Error: SELF_SIGNED_CERT_IN_CHAIN
 ```
+
+* Make sure you're running the [latest version of npm](#wiki-try-the-latest-stable-version-of-npm).
+* Make sure you're running the [latest version of node](#wiki-try-the-latest-stable-version-of-node).
 * This problem typically arises if you're running Node 0.6. Please upgrade to node 0.8 or above. [See this post for details](http://blog.npmjs.org/post/71267056460/fastly-manta-loggly-and-couchdb-attachments).
-* Make sure you're running the latest version of npm: `npm install -g npm`
 * You could also try these workarounds: `npm config set ca ""` or `npm config set strict-ssl false`
 
 ### Not Found / Server Error
