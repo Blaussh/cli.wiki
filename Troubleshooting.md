@@ -69,14 +69,21 @@ npm ERR! Error: SSL Error: CERT_UNTRUSTED
 ```
 npm ERR! Error: SSL Error: UNABLE_TO_VERIFY_LEAF_SIGNATURE
 ```
+
+This problem will happen if you're running Node 0.6. Please upgrade to node 0.8 or above. [See this post for details](http://blog.npmjs.org/post/71267056460/fastly-manta-loggly-and-couchdb-attachments).
+
+You could also try these workarounds: `npm config set ca ""` or `npm config set strict-ssl false`
+
 ```
 npm ERR! Error: SSL Error: SELF_SIGNED_CERT_IN_CHAIN
 ```
 
-* Make sure you're running the [latest version of npm](#wiki-try-the-latest-stable-version-of-npm).
-* Make sure you're running the [latest version of node](#wiki-try-the-latest-stable-version-of-node).
-* This problem typically arises if you're running Node 0.6. Please upgrade to node 0.8 or above. [See this post for details](http://blog.npmjs.org/post/71267056460/fastly-manta-loggly-and-couchdb-attachments).
-* You could also try these workarounds: `npm config set ca ""` or `npm config set strict-ssl false`
+[npm no longer supports its self-signed certificates](http://blog.npmjs.org/post/78085451721/npms-self-signed-certificate-is-no-more)
+
+Either:
+
+* upgrade your version of npm `npm install npm -g --ca=""`
+* tell your current version of npm to use known registrars `npm config set ca=""`
 
 ### Not Found / Server Error
 
