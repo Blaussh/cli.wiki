@@ -96,7 +96,7 @@ npm ERR! Error: 404 Not Found
 npm http 500 https://registry.npmjs.org/phonegap
 ```
 * It's most likely a temporary npm server glitch. Check [npm server status](https://twitter.com/npmjs) and try again later.
-* If the error persists, perhaps the published package is corrupt. Contact the package owner and have them republish the package at the version that's having problems.
+* If the error persists, perhaps the published package is corrupt. Contact the package owner and have them publish a new version of the package.
 
 ### Invalid JSON
 ```
