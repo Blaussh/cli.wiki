@@ -25,6 +25,13 @@ npm install -g npm
 ```
 Note: You may need to prefix this command with `sudo`
 
+## If your npm is broken
+
+Just reinstall npm:
+```
+curl https://www.npmjs.org/install.sh | sh
+```
+
 ## Try clearing the npm cache
 
 Sometimes npm's cache gets confused. You can reset it using:
