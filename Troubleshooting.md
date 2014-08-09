@@ -46,6 +46,10 @@ npm cache clean
 
 ## Common Errors
 
+### No compatible version found
+
+You have an outdated npm. [Please update to the latest stable npm](https://github.com/npm/npm/wiki/Troubleshooting#try-the-latest-stable-version-of-npm).
+
 ### Permission Error
 
 ```
