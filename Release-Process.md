@@ -1,4 +1,4 @@
-This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), and has a discussion that will be interesting to anybody interested in this page.
+This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), which has a discussion that will be interesting to anybody reading this page.
 
 ## Basic release process
 
