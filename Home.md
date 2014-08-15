@@ -5,3 +5,7 @@ In order to make the docs easier to manage and more accessible, they’re split 
 Start with [man npm](https://github.com/npm/npm/blob/master/doc/cli/npm.md) or [man npm-install](https://github.com/npm/npm/blob/master/doc/cli/npm-install.md).
 
 Enjoy!
+
+## npm inside baseball
+
+If you're curious, or an npm contributor, you might want to read about npm's [release process](https://github.com/npm/npm/wiki/Release-Process).
