@@ -1,4 +1,4 @@
-This process was originally requested in #5852, and has a discussion that will be interesting to anybody interested in this page.
+This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), and has a discussion that will be interesting to anybody interested in this page.
 
 ## Basic release process
 
@@ -26,12 +26,12 @@ To allow for community testing (and to minimize the number of *oh oops guess we 
 
 From time to time, it may make sense to maintain a stable branch while working on the next (major) version of npm. The `latest` and `next` release tags will always go on this stable branch.
 
-* @othiym23 would prefer it if changes intended for the stable branch be landed on the development (master) branch first, and then cherry-picked onto the stable branch.
-* @isaacs prefers to merge from the stable branch to the development branch, to preserve the provenance of patches (and to simplify bisecting the revision tree).
-* In practice, the difference between the branches may make @isaacs's strategy impracticable, but it should be the strategy tried first, with @othiym23's the fallback in cases where the merge is just too gnarly.
+* [@othiym23](https://github.com/othiym23) would prefer it if changes intended for the stable branch be landed on the development (master) branch first, and then cherry-picked onto the stable branch.
+* [@isaacs](https://github.com/isaacs) prefers to merge from the stable branch to the development branch, to preserve the provenance of patches (and to simplify bisecting the revision tree).
+* In practice, the difference between the branches may make [@isaacs](https://github.com/isaacs)'s strategy impracticable, but it should be the strategy tried first, with [@othiym23](https://github.com/othiym23)'s the fallback in cases where the merge is just too gnarly.
 
 Either way, one of the duties of the release manager is to ensure that the stable and development branches are kept in sync at release time.
 
 ## Release managers
 
-Because @othiym23 volunteered to manage the changelog, he is the primary release manager for npm. npm is @isaacs's baby, and he still is very involved with the release process. @domenic and @timoxley are also members of the npm core team, and may end up wearing the release manager hat from time to time. The [GitHub release list](https://github.com/npm/npm/releases) clearly indicates who was responsible for each release / who you should yell at if a really bad release still makes it to `latest` somehow.
+Because [@othiym23](https://github.com/othiym23) volunteered to manage the changelog, he is the primary release manager for npm. npm is [@isaacs](https://github.com/isaacs)'s baby, and he still is very involved with the release process. [@domenic](https://github.com/domenic) and [@timoxley](https://github.com/timoxley) are also members of the npm core team, and may end up wearing the release manager hat from time to time. The [GitHub release list](https://github.com/npm/npm/releases) clearly indicates who was responsible for each release / who you should yell at if a really bad release still makes it to `latest` somehow.
