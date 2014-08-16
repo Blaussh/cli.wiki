@@ -72,6 +72,16 @@ You are trying to install on a drive that either has no space, or has no permiss
 * Set the tmp folder somewhere with more space: `npm config set tmp /path/to/big/drive/tmp` or
 * [Reinstall node](https://gist.github.com/isaacs/579814) somewhere writable with lots of space.
 
+### No git
+
+```
+npm ERR! not found: git
+ENOGIT
+```
+
+You need to [install git](http://git-scm.com/book/en/Getting-Started-Installing-Git).
+
+
 ### SSL Error
 
 ```
