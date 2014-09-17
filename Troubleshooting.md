@@ -175,6 +175,10 @@ responses to `package.json` requests. Check npm's proxy [configuration](https://
 
 npm is written to use resources efficiently on install, and part of this is that it tries to do as many things concurrently as is practical. Sometimes this results in race conditions and other synchronization issues. As of npm 2.0.0, a very large number of these issues were addressed. If you see `ENOENT lstat`, `ENOENT chmod`, `ENOTEMPTY unlink`, or something similar in your log output, try updating npm to the latest version. If the problem persists, look at [npm/npm#6043](https://github.com/npm/npm/issue/6043) and see if somebody has already discussed your issue.
 
+### `cb() never called!` when using shrinkwrapped dependencies
+
+Take a look at [issue #5920](https://github.com/npm/npm/issue/5920). We're working on fixing this one, but it's a fairly subtle race condition and it's taking us a little time. You might try moving your `npm-shrinkwrap.json` file out of the way until we have this fixed.
+
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache
