@@ -82,7 +82,8 @@ npm ERR! code EPERM
 npm ERR! code EACCES
 ```
 
-* Try again with `sudo`. e.g. `sudo npm install express -g`. or
+* Fix the permissions of your cache with `sudo chown -R $(whoami) "$HOME/.npm"`.
+* Try again with `sudo`. e.g. `sudo npm install express -g`. (You'll probably need to fix cache permissions afterwards, as above).
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
 
 ### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
