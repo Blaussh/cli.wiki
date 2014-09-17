@@ -99,7 +99,7 @@ You are trying to install on a drive that either has no space, or has no permiss
 
 * Free some disk space or
 * Set the tmp folder somewhere with more space: `npm config set tmp /path/to/big/drive/tmp` or
-* [Reinstall node](https://gist.github.com/isaacs/579814) somewhere writable with lots of space.
+* Build Node yourself and install it somewhere writable with lots of space.
 
 ### No git
 
