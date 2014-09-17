@@ -44,7 +44,7 @@ npm install npm
 * [Edit your Windows installation's `PATH`](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) to put `C:\Users\<username>\AppData\Roaming\npm` before `C:\Program Files (x86)\nodejs`.
 Remember that you'll need to restart `cmd.exe` (and potentially restart Windows) when you make changes to `PATH` or how npm is installed.
 
-*(See also the point below if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
+*(See also the [point below](https://github.com/npm/npm/wiki/Troubleshooting#error-enoent-stat-cusersuserappdataroamingnpm-on-windows-7) if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
 
 ## If your npm is broken
 
