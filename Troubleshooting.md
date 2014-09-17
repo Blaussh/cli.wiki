@@ -7,9 +7,11 @@ Node 0.4 and 0.6 are [no longer supported](https://github.com/npm/npm/issues/437
 If you're experiencing issues while using a version of node which is unsupported (e.g 0.4.x or 0.6.x) or unstable (odd numbered versions e.g. 0.7.x, 0.9.x, 0.11.x), it's very possible your issue will be fixed by simply [using the latest stable version of node](https://gist.github.com/isaacs/579814)!
 
 ### See what version of node you're running:
+
 ```
 node -v
 ```
+
 ### See what version of npm you're running:
 
 ```
@@ -21,14 +23,14 @@ npm -v
 You can upgrade to the latest version of npm using:
 
 ```
-npm install -g npm
+npm install -g npm@latest
 ```
+
 Note: You may need to prefix this command with `sudo`
 
 ### Upgrading on Windows
 
-By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself), are instead stored in a user-specific directory – currently `C:\Users\<username>\AppData\Roaming\npm`. Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on the `PATH`, it will always use version of npm installed by the installer instead of the version of npm you install using `npm -g install npm@<version>`. There are a few ways to fix this:
-
+By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself) are stored separately in a user-specific directory – currently `C:\Users\<username>\AppData\Roaming\npm`. Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on the `PATH`, it will always use version of npm installed by the installer instead of the version of npm you install using `npm -g install npm@<version>`. There are a few ways to fix this:
 * Navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
 
 ```bash
@@ -40,15 +42,19 @@ npm install npm
 	* `C:\Program Files (x86)\nodejs\npm.cmd`
 
 * Edit your Windows installation's `PATH` to put `C:\Users\<username>\AppData\Roaming\npm` before `C:\Program Files (x86)\nodejs`.
+Remember that you'll need to restart `cmd.exe` (and potentially restart Windows) when you make changes to `PATH` or how npm is installed.
 
 *(See also the point below if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
 
 ## If your npm is broken
 
-Just reinstall npm:
+Reinstall npm:
+
 ```
 curl https://www.npmjs.org/install.sh | sh
 ```
+
+If you're on Windows and you have a broken installation, the easiest thing to do is to reinstall node from the official installer (remember [this note](https://github.com/npm/npm/wiki/Troubleshooting#upgrading-on-windows)).
 
 ## Try clearing the npm cache
 
@@ -58,9 +64,7 @@ Sometimes npm's cache gets confused. You can reset it using:
 npm cache clean
 ```
 
-
 ------
-
 
 ## Common Errors
 
@@ -73,21 +77,24 @@ You have an outdated npm. [Please update to the latest stable npm](https://githu
 ```
 npm ERR! code EPERM
 ```
+
 ```
 npm ERR! code EACCES
 ```
+
 * Try again with `sudo`. e.g. `sudo npm install express -g`. or
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
 
 ### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
 
-This is a consequence of [joyent/node#8141](https://github.com/joyent/node#8141), and is an issue with the Node Windows installer. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
+This is a consequence of [joyent/node#8141](https://github.com/joyent/node#8141), and is an issue with the Node installer for Windows. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
 
-### No Space
+### No space
 
 ```
 npm ERR! Error: ENOSPC, write
 ```
+
 You are trying to install on a drive that either has no space, or has no permission to write.
 
 * Free some disk space or
@@ -103,12 +110,12 @@ ENOGIT
 
 You need to [install git](http://git-scm.com/book/en/Getting-Started-Installing-Git).
 
-
 ### SSL Error
 
 ```
 npm ERR! Error: SSL Error: CERT_UNTRUSTED
 ```
+
 ```
 npm ERR! Error: SSL Error: UNABLE_TO_VERIFY_LEAF_SIGNATURE
 ```
@@ -128,38 +135,48 @@ Either:
 * upgrade your version of npm `npm install npm -g --ca=""`
 * tell your current version of npm to use known registrars `npm config set ca=""`
 
-### Not Found / Server Error
+### Not found / Server error
 
 ```
 npm http 404 https://registry.npmjs.org/faye-websocket/-/faye-websocket-0.7.0.tgz
 npm ERR! fetch failed https://registry.npmjs.org/faye-websocket/-/faye-websocket-0.7.0.tgz
 npm ERR! Error: 404 Not Found
 ```
+
 ```
 npm http 500 https://registry.npmjs.org/phonegap
 ```
-* It's most likely a temporary npm server glitch. Check [npm server status](https://twitter.com/npmjs) and try again later.
+
+* It's most likely a temporary npm registry glitch. Check [npm server status](http://status.npmjs.org/) and try again later.
 * If the error persists, perhaps the published package is corrupt. Contact the package owner and have them publish a new version of the package.
 
 ### Invalid JSON
+
 ```
 Error: Invalid JSON
 ```
+
 ```
 npm ERR! SyntaxError: Unexpected token <
 ```
+
 ```
 npm ERR! registry error parsing json
 ```
-* Possible temporary npm server glitch, or corrupted local server cache.
-Run `npm cache clear` and/or try again later. 
+
+* Possible temporary npm registry glitch, or corrupted local server cache.
+Run `npm cache clean` and/or try again later. 
 * This can be caused by corporate proxies that give HTML
 responses to `package.json` requests. Check npm's proxy [configuration](https://npmjs.org/doc/misc/npm-config.html).
 * Check that it's not a problem with a package you're trying to install
 (e.g. invalid `package.json`).
 
+### Many `ENOENT` / `ENOTEMPTY` errors in output
+
+npm is written to use resources efficiently on install, and part of this is that it tries to do as many things concurrently as is practical. Sometimes this results in race conditions and other synchronization issues. As of npm 2.0.0, a very large number of these issues were addressed. If you see `ENOENT lstat`, `ENOENT chmod`, `ENOTEMPTY unlink`, or something similar in your log output, try updating npm to the latest version. If the problem persists, look at [npm/npm#6043](https://github.com/npm/npm/issue/6043) and see if somebody has already discussed your issue.
+
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache
-clear` and trying again.
+clean` and trying again.
 * When you're setting configs, you're doing it for your OWN user. If you're using `sudo` you're running the command as the ROOT user. Try rerunning any `npm config` commands with `sudo`
