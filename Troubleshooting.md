@@ -25,6 +25,24 @@ npm install -g npm
 ```
 Note: You may need to prefix this command with `sudo`
 
+### Upgrading on Windows
+
+By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself), are instead stored in a user-specific directory – currently `C:\Users\<username>\AppData\Roaming\npm`. Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on the `PATH`, it will always use version of npm installed by the installer instead of the version of npm you install using `npm -g install npm@<version>`. There are a few ways to fix this:
+
+* Navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
+
+```bash
+npm install npm
+```
+
+* Remove both of
+	* `C:\Program Files (x86)\nodejs\npm`
+	* `C:\Program Files (x86)\nodejs\npm.cmd`
+
+* Edit your Windows installation's `PATH` to put `C:\Users\<username>\AppData\Roaming\npm` before `C:\Program Files (x86)\nodejs`.
+
+*(See also the point below if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
+
 ## If your npm is broken
 
 Just reinstall npm:
@@ -60,6 +78,10 @@ npm ERR! code EACCES
 ```
 * Try again with `sudo`. e.g. `sudo npm install express -g`. or
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
+
+### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
+
+This is a consequence of [joyent/node#8141](https://github.com/joyent/node#8141), and is an issue with the Node Windows installer. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
 
 ### No Space
 
