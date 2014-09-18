@@ -30,7 +30,8 @@ Note: You may need to prefix this command with `sudo`
 
 ### Upgrading on Windows
 
-By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself) are stored separately in a user-specific directory – currently `C:\Users\<username>\AppData\Roaming\npm`. Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on the `PATH`, it will always use version of npm installed by the installer instead of the version of npm you install using `npm -g install npm@<version>`. There are a few ways to fix this:
+By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself) are stored separately in a user-specific directory (which is currently `C:\Users\<username>\AppData\Roaming\npm`). Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on your `PATH`, it will always use version of npm installed with node instead of the version of npm you installed using `npm -g install npm@<version>`. To get around this, you can do **one** of the following:
+
 * Navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
 
 ```bash
