@@ -89,7 +89,7 @@ npm ERR! code EACCES
 
 ### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
 
-This is a consequence of [joyent/node#8141](https://github.com/joyent/node#8141), and is an issue with the Node installer for Windows. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
+This is a consequence of [joyent/node#8141](https://github.com/joyent/node/issues/8141), and is an issue with the Node installer for Windows. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
 
 ### No space
 
