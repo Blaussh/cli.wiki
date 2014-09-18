@@ -32,17 +32,17 @@ Note: You may need to prefix this command with `sudo`
 
 By default, npm is installed alongside node in `C:\Program Files (x86)\nodejs`. npm's globally installed packages (including, potentially, npm itself) are stored separately in a user-specific directory (which is currently `C:\Users\<username>\AppData\Roaming\npm`). Because the installer puts `C:\Program Files (x86)\nodejs`  before `C:\Users\<username>\AppData\Roaming\npm` on your `PATH`, it will always use version of npm installed with node instead of the version of npm you installed using `npm -g install npm@<version>`. To get around this, you can do **one** of the following:
 
-* Navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
+* Option 1: navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
 
 ```bash
 npm install npm
 ```
 
-* Remove both of
+* Option 2: remove both of
 	* `C:\Program Files (x86)\nodejs\npm`
 	* `C:\Program Files (x86)\nodejs\npm.cmd`
 
-* [Edit your Windows installation's `PATH`](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) to put `C:\Users\<username>\AppData\Roaming\npm` before `C:\Program Files (x86)\nodejs`.
+* Option 3: [edit your Windows installation's `PATH`](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) to put `C:\Users\<username>\AppData\Roaming\npm` before `C:\Program Files (x86)\nodejs`.
 Remember that you'll need to restart `cmd.exe` (and potentially restart Windows) when you make changes to `PATH` or how npm is installed.
 
 *(See also the [point below](https://github.com/npm/npm/wiki/Troubleshooting#error-enoent-stat-cusersuserappdataroamingnpm-on-windows-7) if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
