@@ -13,6 +13,8 @@ npm has a weekly release schedule. The release managers publish new releases eve
     3. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described below).
 5. *If the current branch is the stable branch for npm development,* the release manager runs [`make tag`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L175-L176), which promotes `vX.Y-next` to `latest`. Otherwise, the release manager will set the release tag for that branch appropriately.
 6. If necessary, the release manager will set any other tags on the release (e.g. `v2.0rc`, `v1.2`). *(The current release tags for npm can be found by running `npm info npm dist-tags`.)*
+7. If necessary, the release manager will update the documentation on www.npmjs.org.
+8. The release manager will tweet about the new release!
 
 ## Prereleases
 
