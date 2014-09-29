@@ -20,7 +20,7 @@ request instead of an issue!
 * Context – what were you trying to achieve?
 * Detailed steps to reproduce the error from scratch. Try isolating the
 minimal amount of code needed to reproduce the error.
-* A link to the full corresponding `npmdebug.log` output (e.g. as a
+* A link to the full corresponding `npm-debug.log` output (e.g. as a
     [gist](https://gist.github.com/)).
 * Evidence you've looked into solving the problem and ideally, a theory
 on the cause and a possible solution.
