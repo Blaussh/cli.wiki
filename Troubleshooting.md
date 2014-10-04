@@ -87,6 +87,25 @@ npm ERR! code EACCES
 * Try again with `sudo`. e.g. `sudo npm install express -g`. (You'll probably need to fix cache permissions afterwards, as above).
 * [Reinstall node so it doesn't require sudo](https://gist.github.com/isaacs/579814).
 
+### Travis projects using 0.8 can't upgrade to npm 2
+
+In your `.travis.yml` replace this: 
+
+``` yaml
+before_install:
+- npm install -g npm@latest
+```
+
+with this: 
+
+``` yaml
+before_install:
+- '[ "${TRAVIS_NODE_VERSION}" != "0.8" ] || npm install -g npm@1.4.28'
+- npm install -g npm@latest
+```
+
+This suggestion is based on [this Travis issue]() and comes courtesy [@simondean](https://github.com/simondean).
+
 ### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
 
 This is a consequence of [joyent/node#8141](https://github.com/joyent/node/issues/8141), and is an issue with the Node installer for Windows. The workaround is to ensure that `C:\Users\<user>\AppData\Roaming\npm` exists and is writable with your normal user account.
