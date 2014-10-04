@@ -104,7 +104,7 @@ before_install:
 - npm install -g npm@latest
 ```
 
-This suggestion is based on [this Travis issue]() and comes courtesy [@simondean](https://github.com/simondean).
+This suggestion is based on [this Travis issue](https://github.com/travis-ci/travis-ci/issues/1785#issuecomment-31253761) and comes courtesy [@simondean](https://github.com/simondean).
 
 ### `Error: ENOENT, stat 'C:\Users\<user>\AppData\Roaming\npm'` on Windows 7
 
