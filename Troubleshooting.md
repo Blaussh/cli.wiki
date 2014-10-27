@@ -131,6 +131,19 @@ ENOGIT
 
 You need to [install git](http://git-scm.com/book/en/Getting-Started-Installing-Git).
 
+### npm only uses `git:` and `ssh+git:` URLs for GitHub repos, breaking proxies
+
+**[@LaurentGoderre](https://github.com/LaurentGoderre)** fixed this with [some Git trickery](https://github.com/npm/npm/issues/5257#issuecomment-60441477):
+
+> I fixed this issue for several of my colleagues by running the following two commands:
+> 
+> ```
+> git config --global url."https://github.com/".insteadOf git@github.com:
+> git config --global url."https://".insteadOf git://
+> ```
+> 
+> One thing we noticed is that the `.gitconfig` used is not always the one expected so if you are on a machine that modified the home path to a shared drive, you need to ensure that your `.gitconfig` is the same on both your shared drive and in `c:\users\[your user]\`
+
 ### SSL Error
 
 ```
