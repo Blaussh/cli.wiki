@@ -1,3 +1,4 @@
+This is a deisgn document for the [multi-stage install](https://github.com/npm/npm/milestones/multi-stage%20install) project.
 
 1. `npm install`
   1. Without a shrinkwrap:
