@@ -21,6 +21,7 @@ npm link # or sudo npm link
 
 ### And for developing modules that npm depends on:
 
+```
 19:22 dtrejo: how do you usually develop one of your own modules that npm depends on?                                                        
 19:22 dtrejo: (and test that it works w/ npm at the same time)                                                                               
 19:27 isaacs: dtrejo: i write a test for it, then i make it pass that test, then i install it in npm and make sure it fixes the bug in npm.  
@@ -28,6 +29,7 @@ npm link # or sudo npm link
 19:28 isaacs: dtrejo: occasinally, i'll just develop it in npm/node_modules first.                                                           
 19:28 isaacs: dtrejo: oh, also, i have ~/dev/node_modules where all my node programs live.                                                   
 19:28 isaacs: dtrejo: so i can require("foo") any of my things                                                                               
+```
 
 ### Easy way to set a boolean (e.g. npat=true)
 npat will be `true`:
