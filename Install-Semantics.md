@@ -1,5 +1,17 @@
 This is a design document for the [multi-stage install](https://github.com/npm/npm/milestones/multi-stage%20install) project.
 
+## Linked dependencies
+
+*(as installed via `npm link` or manually symlinking things)*
+
+1. `npm install`
+  1. If the a symlinked dependency does not meet the package.json requirements, warn and skip it.
+  2. If the a symlinked dependency's own dependencies are missing or wrong, warn and skip the changes.
+2. `npm install package` *(where `package` is linked)*
+  1. Remove the link and proceed with a normal install
+
+## Shrinkwrap behaviors
+
 1. `npm install`
   1. Without a shrinkwrap:
     * npm@2 reads package.json and installs anything missing there.
