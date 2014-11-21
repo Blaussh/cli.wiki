@@ -35,13 +35,15 @@ brew install node
 If you want to install/update node on a unix-like system but don't have root permissions, [here are a number of ways to do that](https://gist.github.com/isaacs/579814)!
 
 
+## Try the latest stable version of npm
+
 ### See what version of npm you're running:
 
 ```
 npm -v
 ```
 
-## Try the latest stable version of npm
+### Upgrading on *nix (OSX, Linux, etc.)
 
 You can upgrade to the latest version of npm using:
 
