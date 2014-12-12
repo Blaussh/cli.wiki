@@ -1,5 +1,18 @@
 This is a design document for the [multi-stage install](https://github.com/npm/npm/milestones/multi-stage%20install) project.
 
+## Package equivalency
+
+When the installer is determining of the package currently on disk is the same as the one it wants to install, it looks for the `dist` section of the package.json, which on packages created by `npm pack` will contain a shasum.
+
+1. If the shasums differ then the packages aren't the same.
+2. If one HAS a shasum and the other DOESN'T, then they're considered different.
+3. If NEITHER has a shasum then the versions are compared, if they aren't the same then the packages are different.
+
+Potential concerns:
+
+Number 2 could cause a package to always appear out of date if the act of installing a package without a dist section results in it getting one. This may be the case if the cache essentially runs `npm pack` on the contents of the install source.
+In the number 3 case, we might arguably say that the two versions should always be considered different. This would imply that the existing number 2 behavior is correct.
+
 ## Linked dependencies
 
 *(as installed via `npm link` or manually symlinking things)*
