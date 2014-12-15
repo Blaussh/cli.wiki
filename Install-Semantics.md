@@ -32,7 +32,7 @@ In the number 3 case, we might arguably say that the two versions should always 
     * npm@multi, the package list will be implicitly deduped, which would also potentially remove or move packages.
   2. With a shrinkwrap:
     * npm@2 installs only what's in the shrinkwrap. Leaves any installed modules in place.
-    * npm@multi, make the tree match the shrinkwrap, removing anything not mentioned in it. Warn about differences from the package.json.
+    * npm@multi, make the tree match the shrinkwrap, removing anything not mentioned in it, changing versions to match the shrinkwrap and installing modules as appropriate. Warn about differences from the package.json.
 2. `npm install module`
     * Currently we install the module, if a registry name module@latest
     * npm@multi, do we upgrade/install other modules from the package.json? **No.**
