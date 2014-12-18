@@ -70,7 +70,7 @@ Remember that you'll need to restart `cmd.exe` (and potentially restart Windows)
 npm install npm
 ```
 
-If you installed npm with the node.js installer, after doing one of the previous steps go into `C:\Program Files\nodejs\node_modules\npm` and copy the file named `npmrc` in the new npm folder, which should be `C:\<username>\m.galbusera\AppData\Roaming\npm\node_modules\npm`. This will tell the new npm where the global installed packages are.
+If you installed npm with the node.js installer, after doing one of the previous steps go into `C:\Program Files\nodejs\node_modules\npm` and copy the file named `npmrc` in the new npm folder, which should be `C:\<username>\AppData\Roaming\npm\node_modules\npm`. This will tell the new npm where the global installed packages are. See the point below for more details.
 
 *(See also the [point below](https://github.com/npm/npm/wiki/Troubleshooting#error-enoent-stat-cusersuserappdataroamingnpm-on-windows-7) if you're running Windows 7 and don't have the directory `C:\Users\<username>\AppData\Roaming\npm`.)*
 
