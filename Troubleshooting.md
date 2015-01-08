@@ -97,7 +97,7 @@ Everyone who works on npm knows that this process is complicated and fraught, an
 Reinstall npm:
 
 ```
-curl https://www.npmjs.org/install.sh | sh
+curl -L https://www.npmjs.org/install.sh | sh
 ```
 
 If you're on Windows and you have a broken installation, the easiest thing to do is to reinstall node from the official installer (remember [this note](https://github.com/npm/npm/wiki/Troubleshooting#upgrading-on-windows)).
