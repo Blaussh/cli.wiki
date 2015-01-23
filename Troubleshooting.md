@@ -195,7 +195,7 @@ You need to [install git](http://git-scm.com/book/en/Getting-Started-Installing-
 npm ERR! Error: 7684:error:140770FC:SSL routines:SSL23_GET_SERVER_HELLO:unknown protocol:openssl\ssl\s23_clnt.c:787:
 ```
 
-You are trying to talk SSL to an unencrypted endpoint. More often than not, this is due to a [proxy](https://www.npmjs.org/doc/misc/npm-config.html#proxy) [configuration](https://www.npmjs.org/doc/misc/npm-config.html#https-proxy) [error](https://www.npmjs.org/doc/misc/npm-config.html#cafile) (see also [this helpful, if dated, guide](http://jjasonclark.com/how-to-setup-node-behind-web-proxy)). In this case, you do **not** want to disable `strict-ssl` – you may need to set up a CA / CA file for use with your proxy, but it's much better to take the time to figure that out than disabling SSL protection.
+You are trying to talk SSL to an unencrypted endpoint. More often than not, this is due to a [proxy](https://docs.npmjs.com/misc/config#proxy) [configuration](https://docs.npmjs.com/misc/config#https-proxy) [error](https://docs.npmjs.com/misc/config#cafile) (see also [this helpful, if dated, guide](http://jjasonclark.com/how-to-setup-node-behind-web-proxy)). In this case, you do **not** want to disable `strict-ssl` – you may need to set up a CA / CA file for use with your proxy, but it's much better to take the time to figure that out than disabling SSL protection.
 
 ```
 npm ERR! Error: SSL Error: CERT_UNTRUSTED
