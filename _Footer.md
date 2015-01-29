@@ -1,1 +1,1 @@
-<sub>npm loves you</sub>
+<sub>npm for the win</sub>
