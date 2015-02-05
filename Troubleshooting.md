@@ -264,6 +264,22 @@ npm is written to use resources efficiently on install, and part of this is that
 
 Take a look at [issue #5920](https://github.com/npm/npm/issues/5920). We're working on fixing this one, but it's a fairly subtle race condition and it's taking us a little time. You might try moving your `npm-shrinkwrap.json` file out of the way until we have this fixed.
 
+### `npm login` errors
+
+Sometimes `npm login` fails for no obvious reason.  The first thing to do is to log in at <https://www.npmjs.com/login> and check that your e-mail address on `npmjs.com` matches the 
+email address you are giving to `npm login`.
+
+If that's not the problem, then 
+```
+1. change password at https://npmjs.com/password
+
+2. clear login-related fields from ~/.npmrc -- e.g., by running 
+$ sed -ie '/registry.npmjs.org/d'  ~/.npmrc
+
+3. npm login
+```
+and it generally seems to work.
+
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache
