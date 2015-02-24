@@ -269,16 +269,20 @@ Take a look at [issue #5920](https://github.com/npm/npm/issues/5920). We're work
 Sometimes `npm login` fails for no obvious reason.  The first thing to do is to log in at <https://www.npmjs.com/login> and check that your e-mail address on `npmjs.com` matches the 
 email address you are giving to `npm login`.
 
-If that's not the problem, then 
+If that's not the problem, or if you are seeing the message `"may not mix password_sha and pbkdf2"`, then 
 ```
-1. change password at https://npmjs.com/password
+1. log in at https://npmjs.com/
 
-2. clear login-related fields from ~/.npmrc -- e.g., by running 
+2. change password at https://npmjs.com/password ; you can even "change" it to the same password
+
+3. clear login-related fields from ~/.npmrc -- e.g., by running 
 $ sed -ie '/registry.npmjs.org/d'  ~/.npmrc
 
-3. npm login
+4. npm login
 ```
 and it generally seems to work.
+
+See <https://github.com/npm/npm/issues/6641#issuecomment-72984009> for the history of this issue.
 
 ### Other
 
