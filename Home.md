@@ -8,4 +8,6 @@ Enjoy!
 
 ## npm inside baseball
 
+npm has a [road map](https://github.com/npm/npm/wiki/Roadmap), if you want to know what's coming.
+
 If you're curious, or an npm contributor, you might want to read about npm's [release process](https://github.com/npm/npm/wiki/Release-Process).
