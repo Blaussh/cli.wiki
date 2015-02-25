@@ -21,3 +21,15 @@ The npm CLI has a few large projects in the pipeline for the short to medium ter
   * how can npm solve the components problem? or otherwise shipping HTML / CSS assets in a scalable way?
   * is there a general way to handle both browser and server apps? if not, how to flexibly support browser app workflows?
   * specifically, how can npm (as a command-line tool) better support the Angular, Cordova, Ember, and jQuery developer communities?
+
+The CLI team ships features when they're ready. The above is a rough guess at the order in which these features will land, although the testing rewrite will probably be spread over a long period, and the team reserves the right to pick off and implement bits and pieces of the above as needs arise.
+
+A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
+
+## weekly team focus
+
+### @othiym23 / Forrest L Norvell
+
+1. get caught up on npm notifications
+2. close non-actionable feature requests
+3. close or merge stale pull requests
