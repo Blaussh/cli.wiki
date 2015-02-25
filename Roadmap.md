@@ -26,9 +26,9 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-## weekly team focus
+### team focus for the week of 2015-02-23
 
-### @othiym23 / Forrest L Norvell
+#### @othiym23 / Forrest L Norvell
 
 1. get caught up on npm notifications
 2. close non-actionable feature requests
