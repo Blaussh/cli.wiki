@@ -1,1 +1,1 @@
-<sub>npm for the win</sub>
+<sub>npm thinks you have a great attitude</sub>
