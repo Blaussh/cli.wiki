@@ -1,5 +1,3 @@
-@isaacs @othiym23 @linclark from npm attending
-
 ## 1. `peerDependency` as warning rather than error?
 
 Instead of blocking developers or making them feel like control over resolving version conflicts in front-end apps has been taken out of their hands, turn it into a "list of problems" (@isaacs's phrase) they can work through.
@@ -31,5 +29,3 @@ Usage scenario: I have a web app. There's a server like e.g. beefy for supportin
 ## 7. Reach out to &yet, Bocoup, QuickLeft, and other large-scale JS development consultancies and find out what works best for them.
 
 Are they dealing with AMD? Do they need to be able to migrate from Angular 1 to Angular 2 apps piecemeal? How do they feel about mandating ES6 modules for browser-side apps? What strategies do they want to use to get from here to our glorious ES6 module future?
-
-@linclark, @isaacs, is there anything else I'm forgetting?
