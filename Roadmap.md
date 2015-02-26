@@ -11,7 +11,7 @@ The npm CLI has a few large projects in the pipeline for the short to medium ter
   1. make the cache content-addressable – shrinkwrap and other tools won't have to hit the network as often when installing
   2. make the cache a completely standalone API, exposed through its own package
   3. offline mode!
-3. rewrite the npm test suite
+3. rewrite the npm test suite [[strawman plan](https://github.com/npm/npm/wiki/rewriting-npm's-tests:-a-plan-maybe)]
   1. make it possible to gauge coverage
   2. merge legacy and tap tests
   3. standardize how unit, functional, and integration tests should be written
