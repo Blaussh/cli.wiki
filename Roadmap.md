@@ -38,4 +38,4 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 1. refactoring install to make it extensible to allow other commands to be implemented in terms of it
 2. implementation of `npm update`, `npm dedup`. update of `npm outdated`
-3. linked directory semantics
+3. [linked directory semantics](https://github.com/npm/npm/wiki/Install-Semantics#linked-dependencies)
