@@ -37,6 +37,5 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### @iarna / Rebecca Turner
 
-1. refactoring install to make it extensible to allow other commands to be implemented in terms of it
-2. implementation of `npm update`, `npm dedup`. update of `npm outdated`
-3. [linked directory semantics](https://github.com/npm/npm/wiki/Install-Semantics#linked-dependencies)
+1. wrap up `npm update` / `npm oudated` changes (they've swapped roles, with `npm outdated` now being implemented in terms of `npm update`
+2. getting tests passing for `multi-stage` and `npm@3`
