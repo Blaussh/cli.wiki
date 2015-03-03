@@ -28,14 +28,14 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 ### team focus for the week of 2015-03-02
 
-#### @othiym23 / Forrest L Norvell
+#### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
 1. get tests passing on `multi-stage` / `npm@3` candidate branch
 2. merge [`othiym23/standardize-multi-stage`](https://github.com/npm/npm/tree/othiym23/standardize-multi-stage)
 3. close or merge stale pull requests
 4. close feature requests we're not going to implement
 
-#### @iarna / Rebecca Turner
+#### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
 1. wrap up `npm update` / `npm oudated` changes (they've swapped roles, with `npm outdated` now being implemented in terms of `npm update`
 2. getting tests passing for `multi-stage` and `npm@3`
