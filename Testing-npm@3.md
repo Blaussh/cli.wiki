@@ -17,9 +17,12 @@ Relatedly:
 
 Many, MANY of these tests are broken due to the `npm ls` data structure changing. I'm going to mutate it before returning it so as to not break anything that tried to use it programatically. There's no good reason for that structure to change. After that goes through, many of these should start passing.
 
-Currently broken:
+Failing legacy tests (`node test/run.js`):
 
-* Legacy tests: `node test/run.js` – errors without even starting
+* Errors without even trying to start
+
+Failing tap tests:
+
 * test/tap/add-remote-git-fake-windows.js
 * test/tap/add-remote-git.js
 * test/tap/builtin-config.js
@@ -69,7 +72,7 @@ Currently broken:
 * test/tap/update-save.js
 * test/tap/url-dependencies.js
 
-Tests for `node_modules/npm-registry-couchapp`:
+Tests for `node_modules/npm-registry-couchapp` (as run by test/tap/registry.js):
 
 * test/01-adduser.js
 * test/02-publish.js
