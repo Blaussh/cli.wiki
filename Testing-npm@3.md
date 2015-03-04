@@ -21,7 +21,7 @@ Failing legacy tests (`node test/run.js`):
 
 * Errors without even trying to start
 
-Failing tap tests:
+Failing tap tests: (for ease of use, temporarily found in FAILING-TAP-TESTS in the repo)
 
 * test/tap/add-remote-git-fake-windows.js
 * test/tap/add-remote-git.js
