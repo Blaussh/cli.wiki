@@ -1,21 +1,9 @@
-The single biggest point of breakage in tests is the change in the install program level interface. It now takes the same arguments as every other command, `(args, callback)`. These errors now produce a type error, like so:
-
-```
-not ok 1 Error: Argument #1: Expected array but got string
-  ---
-    type:    Error
-    message: |
-      Argument #1: Expected array but got string
-    code:    EINVALIDTYPE
-    errno:   ~
-    file:    /Users/rebecca/code/npm/lib/install.js
-    line:    154
-    column:  3
-```
-
-Relatedly:
-
-Many, MANY of these tests are broken due to the `npm ls` data structure changing. I'm going to mutate it before returning it so as to not break anything that tried to use it programatically. There's no good reason for that structure to change. After that goes through, many of these should start passing.
+The test errors are coming from:
+1. `npm ls` data structure changed. (I'm gonna change it back)
+2. `node_modules` looks different after installs now
+3. `npm install` has different output to STDOUT, as it needs to be able to indicate modules removed and moved
+4. `npm.commands.install` argument list changed to just be `(args, callback)`
+5. Actual bugs
 
 Failing legacy tests (`node test/run.js`):
 
