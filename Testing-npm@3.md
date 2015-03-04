@@ -36,10 +36,8 @@ Failing tap tests: (for ease of use, temporarily found in FAILING-TAP-TESTS in t
 * test/tap/nested-extraneous.js
 * test/tap/noargs-install-config-save.js
 * test/tap/optional-metadep-rollback-collision.js
-* test/tap/outdated-depth-deep.js
 * test/tap/outdated-depth-integer.js
 * test/tap/outdated-long.js
-* test/tap/outdated-notarget.js
 * test/tap/outdated.js
 * test/tap/peer-deps-invalid.js
 * test/tap/peer-deps-toplevel.js
@@ -48,14 +46,12 @@ Failing tap tests: (for ease of use, temporarily found in FAILING-TAP-TESTS in t
 * test/tap/repo.js – we upgrade gitlab and bitbucket to https like github now
 * test/tap/scripts-whitespace-windows.js
 * test/tap/shrinkwrap-dev-dependency.js
-* test/tap/shrinkwrap-empty-deps.js
 * test/tap/shrinkwrap-local-dependency.js
 * test/tap/shrinkwrap-scoped-auth.js
 * test/tap/shrinkwrap-shared-dev-dependency.js – broken by npm ls data change
 * test/tap/sorted-package-json.js
 * test/tap/uninstall-package.js
 * test/tap/unpack-foreign-tarball.js
-* test/tap/update-examples.js
 * test/tap/update-save.js
 * test/tap/url-dependencies.js
 
