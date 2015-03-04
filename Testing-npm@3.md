@@ -13,6 +13,10 @@ not ok 1 Error: Argument #1: Expected array but got string
     column:  3
 ```
 
+Relatedly:
+
+Many, MANY of these tests are broken due to the `npm ls` data structure changing. I'm going to mutate it before returning it so as to not break anything that tried to use it programatically. There's no good reason for that structure to change. After that goes through, many of these should start passing.
+
 Currently broken:
 
 * Legacy tests: `node test/run.js` – errors without even starting
@@ -64,3 +68,9 @@ Currently broken:
 * test/tap/update-examples.js
 * test/tap/update-save.js
 * test/tap/url-dependencies.js
+
+Tests for `node_modules/npm-registry-couchapp`:
+
+* test/01-adduser.js
+* test/02-publish.js
+* test/03-star.js
