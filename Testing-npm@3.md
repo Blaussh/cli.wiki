@@ -32,3 +32,35 @@ Currently broken:
 * test/tap/install-man.js
 * test/tap/install-save-exact.js
 * test/tap/install-save-local.js
+* test/tap/install-save-prefix.js
+* test/tap/install-with-dev-dep-duplicate.js – npm ls data structures changed
+* test/tap/logout.js
+* test/tap/ls-depth-unmet.js
+* test/tap/ls-env.js
+* test/tap/ls-l-depth-0.js
+* test/tap/maybe-github.js – times out
+* test/tap/nested-extraneous.js
+* test/tap/noargs-install-config-save.js
+* test/tap/optional-metadep-rollback-collision.js
+* test/tap/outdated-depth-deep.js
+* test/tap/outdated-depth-integer.js
+* test/tap/outdated-long.js
+* test/tap/outdated-notarget.js
+* test/tap/outdated.js
+* test/tap/peer-deps-invalid.js
+* test/tap/peer-deps-toplevel.js
+* test/tap/peer-deps-without-package-json.js
+* test/tap/peer-deps.js
+* test/tap/repo.js – we upgrade gitlab and bitbucket to https like github now
+* test/tap/scripts-whitespace-windows.js
+* test/tap/shrinkwrap-dev-dependency.js
+* test/tap/shrinkwrap-empty-deps.js
+* test/tap/shrinkwrap-local-dependency.js
+* test/tap/shrinkwrap-scoped-auth.js
+* test/tap/shrinkwrap-shared-dev-dependency.js – broken by npm ls data change
+* test/tap/sorted-package-json.js
+* test/tap/uninstall-package.js
+* test/tap/unpack-foreign-tarball.js
+* test/tap/update-examples.js
+* test/tap/update-save.js
+* test/tap/url-dependencies.js
