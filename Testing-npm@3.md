@@ -45,7 +45,6 @@ Failing tap tests: (for ease of use, temporarily found in FAILING-TAP-TESTS in t
 * test/tap/ls-depth-unmet.js
 * test/tap/ls-env.js
 * test/tap/ls-l-depth-0.js
-* test/tap/maybe-github.js – times out
 * test/tap/nested-extraneous.js
 * test/tap/noargs-install-config-save.js
 * test/tap/optional-metadep-rollback-collision.js
