@@ -26,14 +26,15 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-### team focus for the week of 2015-03-02
+### team focus for the week of 2015-03-09
 
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1. get tests passing on `multi-stage` / `npm@3` candidate branch
-2. merge [`othiym23/standardize-multi-stage`](https://github.com/npm/npm/tree/othiym23/standardize-multi-stage)
-3. close or merge stale pull requests
+1. bugs: ember-cli dependency issue ([#7552](https://github.com/npm/npm/issues/7552)), 0.12.0 TLS crasher ([#7349](https://github.com/npm/npm/issues/7349#issuecomment-77763055)), getting npm Travis tests to green (probably another Node core bug)
+2. help @iarna get tests passing on `multi-stage` / `npm@3` candidate branch (didn't get to this last week
+3. merge [`othiym23/standardize-multi-stage`](https://github.com/npm/npm/tree/othiym23/standardize-multi-stage)
 4. close feature requests we're not going to implement
+5. `npm registry`
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
