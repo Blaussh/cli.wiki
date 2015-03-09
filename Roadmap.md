@@ -37,5 +37,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1. wrap up `npm update` / `npm oudated` changes (they've swapped roles, with `npm outdated` now being implemented in terms of `npm update`
+* Last week I rewrote `npm update`, `npm outdated` and `npm dedupe` half a dozen times but I'm now pretty happy with where they are. Eventually `dedupe` will need more attention, but at least its behavior is unsurprising now.
+
+1. Updating docs to describe new behaviors where things have changed.
 2. getting tests passing for `multi-stage` and `npm@3`
