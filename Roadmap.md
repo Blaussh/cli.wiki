@@ -28,7 +28,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 ### team focus for the week of 2015-03-16
  
- #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+#### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
  
 1. [ ] get all npm master tests passing on Travis CI against:
 	- [ ] Node.js 0.10
