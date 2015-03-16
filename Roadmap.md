@@ -38,7 +38,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-*(I like to recap when things took me in directions not actually planned for. If I actually did work on what I was planning to work on you won't hear about it here. 😁)*
+*(I like to recap when things took me in directions not actually planned for. If I actually did work on what I was planning to work on you won't hear about it here.)*
 
 Last week:
 
