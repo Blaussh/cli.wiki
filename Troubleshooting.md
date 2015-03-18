@@ -290,22 +290,16 @@ Sometimes `npm login` fails for no obvious reason.  The first thing to do is to 
 email address you are giving to `npm login`.
 
 If that's not the problem, or if you are seeing the message `"may not mix password_sha and pbkdf2"`, then 
-```
-1. log in at https://npmjs.com/
 
-2. change password at https://npmjs.com/password ; you can even "change" it to the same password
+1. Log in at https://npmjs.com/
+2. Change password at https://npmjs.com/password – you can even "change" it to the same password
+3. Clear login-related fields from `~/.npmrc` – e.g., by running `sed -ie '/registry.npmjs.org/d' ~/.npmrc`
+4. `npm login`
 
-3. clear login-related fields from ~/.npmrc -- e.g., by running 
-$ sed -ie '/registry.npmjs.org/d'  ~/.npmrc
-
-4. npm login
-```
 and it generally seems to work.
 
 See <https://github.com/npm/npm/issues/6641#issuecomment-72984009> for the history of this issue.
 
 ### Other
 
-* Some strange issues can be resolved by simply running `npm cache
-clean` and trying again.
-* When you're setting configs, you're doing it for your OWN user. If you're using `sudo` you're running the command as the ROOT user. Try rerunning any `npm config` commands with `sudo`
+* Some strange issues can be resolved by simply running `npm cache clean` and trying again.
