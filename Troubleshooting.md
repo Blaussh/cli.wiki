@@ -67,7 +67,7 @@ Remember that you'll need to restart `cmd.exe` (and potentially restart Windows)
 * Option 3: navigate to `C:\Program Files (x86)\nodejs` with `cmd.exe` and then run the installation *without `-g`*:
 
 ```bash
-npm install npm
+npm install npm@latest
 ```
 
 If you installed npm with the node.js installer, after doing one of the previous steps go into `C:\Program Files\nodejs\node_modules\npm` and copy the file named `npmrc` in the new npm folder, which should be `C:\Users\<username>\AppData\Roaming\npm\node_modules\npm`. This will tell the new npm where the global installed packages are. See the point below for more details.
