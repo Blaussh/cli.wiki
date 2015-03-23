@@ -26,18 +26,13 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-### team focus for the week of 2015-03-16
+### team focus for the week of 2015-03-23
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
  
-1. [ ] get all npm master tests passing on Travis CI against:
-	- [ ] Node.js 0.10
-	- [ ] Node.js 0.12
-	- [ ] io.js 1.x
-	- [ ] Node.js 0.8
-2. [ ] help @iarna get [`npm@3`](https://github.com/npm/npm/tree/multi-stage) tests to 100%
-3. [ ] look into setting up npm to run Windows tests on Appveyor
-4. [ ] [standardize](http://npm.im/standard) npm
+1. [ ] [#7699](https://github.com/npm/npm/issues/7699) Fix the `npm-registry-couchapp` test failures caused by the interaction between io.js / Node.js 0.12's keep-alive agent and CouchDB. This will help get npm passing correctly on Travis.
+2. [ ] [#5082](https://github.com/npm/npm/issues/5082): Get a handle on what's happening with `fstream`, `fstream-ignore`, `fstream-npm`, and `node-tar` to identify and fix the likely race condition that is causing npm to intermittently fail to include `index.js` on package publish for some users.
+3. [ ] Help get [`npm@multi-stage`](https://github.com/npm/npm/tree/multi-stage) tests passing, which is blocking the release of the `npm@3` beta, as well as preventing the switch to [`standard`](http://npm.im/standard) code style.
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
