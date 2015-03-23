@@ -36,18 +36,8 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-*(I like to recap when things took me in directions not actually planned for. If I actually did work on what I was planning to work on you won't hear about it here.)*
-
-Last week:
-
-* I rewrote `dedupe` again to interface with the installer at a different step and that, in conjunction with full tree metadata recomputation has eliminated the previously known defects (with incomplete dedupes).
-* `npm install --save` and `npm rm --save` now work as intended in all circumstances, including `npm-shrinkwrap.json` updates.
-* `npm ls` now once again shows extraneous packages, invalid packages and missing dependencies. It doesn't look 100% like it did previously, particularly in some cases that previously would flag as invalid, due to npm's now greater understanding of its trees.
-* `npm link` now once again works
-* And a bunch of miscellaneous bug fixes
-
 This week:
 
-1. Update `fstream-npm` to correctly bundle deps of bundled deps
-2. getting tests passing for `multi-stage` and `npm@3`
-3. Updating docs to describe new behaviors where things have changed.
+1. Finish updating docs to describe new behaviors where things have changed.
+2. Getting tests passing for `multi-stage` and `npm@3`
+3. Document any actual bugs in the installer that the tests illuminate (general multi-stage ticket cleanup)
