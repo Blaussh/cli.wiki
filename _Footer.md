@@ -1,1 +1,1 @@
-<sub>npm thinks you have a great attitude.</sub>
+<sub>npm thinks you have an okay attitude.</sub>
