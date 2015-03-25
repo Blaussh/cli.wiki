@@ -1,1 +1,1 @@
-<sub>npm thinks you have an okay attitude.</sub>
+<sub>npm likes that scarf – is it new?</sub>
