@@ -38,6 +38,5 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 This week:
 
-1. [ ] Finish updating docs to describe new behaviors where things have changed.
-2. [ ] Getting tests passing for `multi-stage` and `npm@3`
-3. [ ] Document any actual bugs in the installer that the tests illuminate (general multi-stage ticket cleanup)
+1. [ ] Getting tests passing for `multi-stage` and `npm@3`
+2. [ ] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
