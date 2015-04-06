@@ -36,6 +36,8 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
+Last week I was deathly ill, so this week is the same plan.
+
 This week:
 
 1. [ ] Getting tests passing for `multi-stage` and `npm@3`
