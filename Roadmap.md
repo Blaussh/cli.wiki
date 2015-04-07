@@ -30,7 +30,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-0. bug fixing and robustness improvements 
+* bug fixing and robustness improvements 
 1. [ ] more git & GitHub consistency fixes
 2. [ ] [#7699](https://github.com/npm/npm/issues/7699) Fix the `npm-registry-couchapp` test failures caused by the interaction between io.js / Node.js 0.12's keep-alive agent and CouchDB. This will help get npm passing correctly on Travis.
 3. [ ] [#5082](https://github.com/npm/npm/issues/5082): Get a handle on what's happening with `fstream`, `fstream-ignore`, `fstream-npm`, and `node-tar` to identify and fix the likely race condition that is causing npm to intermittently fail to include `index.js` on package publish for some users.
