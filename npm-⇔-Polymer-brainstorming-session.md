@@ -1,3 +1,5 @@
+Present: Laurie, Addy, Mat Scales
+
 Also carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
 
 **The top level concerns for Polymer use of npm are:**
@@ -60,4 +62,6 @@ Interested in current thinking here as notes weren't detailed.
 * Current timeline for 3: felt like its 2 weeks out for a while. Ripped out the installer and changed it completely. Every edge-case is coming back because the installer doesn't know why it did that so we're reimplementing a lot. Maybe a month or two for a beta. 
 * 2 has issues around ember-cli and yeoman given these tools try to run npm in parallel with itself. 3 helps a lot there because it works out in advance what its going to do there and whether its going to be troublesome. Cache operations are a TODO but will be atomic. We think they'll get rid of 99% of the issues we see there. 3rd thing likely to do is turn npm into more of an API. This is at least 6 months away.
 * Icon assets: 
+* JSPM: useful and clear declaration of use-cases not approached by npm. Whenever someone creates things like this helps inspire. The custom resolvers in JSPM are pretty clever and hard to get right.
 * Statements (open) about the narrow set of issues library authors care about is useful to npm. Helps us understand where we think we agree on that might not be the case.
+
