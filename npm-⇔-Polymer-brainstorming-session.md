@@ -44,8 +44,11 @@ Even with full deduping in npm@3, peer dependencies could be used for dependenci
 
 In Polymer land, we're being conservative with our approach to ES6 (for now) to avoid introducing additional tooling overhead to our userbase. That said, we are generally interested in support for client-side modules having a separate workflow with its own semantics. We're interested in transpilation steps having first-class support in packages, but mandating browser modules be written in ES6 might make things tricky. Addy shares concern that Forrest had about freezing out legacy module users in the short-term.
 
+> Laurie is on the same page. Baking in a transpilation step can be done in userland. On the wish list for now is a CDN-ified product where you can publish your module and they will make it available in multiple formats. Use whichever is convenient to you. (This reminds me of the dialect feature in Angular's proposal).
+
 ## 4. separate browser-development lifecycle
 
 > Allow packages for frameworks like Angular or Ember to specify a transpilation, minification, or bundling steps (for example -- work would be necessary to figure out the correct set of hook points). Keep those points undefined and undocumented for a while so we have freedom to decide on which approach works the best in practice.
 
 Interested in current thinking here as notes weren't detailed.
+
