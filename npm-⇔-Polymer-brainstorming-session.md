@@ -66,4 +66,8 @@ In Polymer land, we're being conservative with our approach to ES6 (for now) to 
 
 Publishing a thing that explicitly has a problem with X?
 
-> Mat: During publish, npm says that it has an issue with dep X. Laurie suggests npm is permissive, extremely so. They would likely never prevent publishing due to this type of restriction. One of the way they're trying to introduce restrictness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki.
+> Mat: During publish, npm says that it has an issue with dep X. Laurie suggests npm is permissive, extremely so. They would likely never prevent publishing due to this type of restriction. 
+
+## Ecosystems and gold standards
+
+One of the way they're trying to introduce restrictness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki. Laurie to send over examples of filters.
