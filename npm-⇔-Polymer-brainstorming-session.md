@@ -52,3 +52,8 @@ In Polymer land, we're being conservative with our approach to ES6 (for now) to 
 
 Interested in current thinking here as notes weren't detailed.
 
+
+## Notes
+
+* 3 actually makes some UX improvements. We have a progress bar now! 2 was procedural but helps with the user woes of not knowing how long something is going to take. 
+* Also on the wish-list: from MS was the idea of at least some OS-sensitive install process. So, if you have binaries installing from Windows instead of downloading the packages and running compilation steps you just get the right binaries instantly. Run the VMs in the sky doing the work.
