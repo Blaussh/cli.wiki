@@ -3,13 +3,15 @@ Also carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brain
 **The top level concerns for Polymer use of npm are:**
 
 * **Need for a flat directory structure.** HTML Imports are not package aware. Each package requires a convention to go get the correct path. 
-  * Rob's last conversation with Laurie suggested preference from npm was that we solve this with a post-install step. Current thinking?
+  * Rob's last conversation with Laurie suggested preference from npm was that we solve this with a post-install step. Current thinking? Isaac's thinking has evolved from there.
   * Related: Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there. In order for client-side build tools to be able to process packages fetched via npm, we need the flattened dependency tree to be serialized onto the file system. Since the current node_modules directory contains serialized representation of the node.js dependency tree which is not flat, it is not suitable for storage of the browser dependencies.
   * Why not scopes? Whether a dependency is used in the browser context or server context is a property of the package it is used in, not of the package that is being depended on. Take lodash for example. We don't want to have a browser version of lodash and server version of lodash, we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
 * **A resolver that is package aware and works with our ideal setup for Polymer elements**
 * **Namespace pollution concerns** - how much do scoped packages help with this?
 
 ## 2. `browserDependency` denotation in package.json
+
+> Declaring stuff as being in node_modules and requiring post-install steps would cause a little more friction than we would like. browserDeps makes sense on this front. But, Laurie feels it might intro dep hell. Multiple nested packages? Do they reinstall stuff to top-level packages? How does this work? This 
 
 Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
 
@@ -35,6 +37,8 @@ Polymer elements and Web Component packages tend to ship code that is only going
 What is the error condition story in npm@3? Error by default on incompatible packages?
 
 Even with full deduping in npm@3, peer dependencies could be used for dependencies like build and workflow tooling. Some machinery for ensuring browserDependencies and normal dependencies are in sync could cover use-cases like Template engines, where you have runtime and compiler dependency frustrations.
+
+> Laurie: full deduping in 3 is a good idea. Fixes Windows. Ability to fix anything else is accidental. Fixes flat deps until you have two modules that use conflicting versions in which case nests them. If you had a module requiring anything at a top level, it would break. If you like the idea of unrecoverable error conditions...you're in for a good time. We need dep resolution at a top-level that can solve this. What about prompts? Laurie: dangerous to assume a user will be watching and interacting. Things have an optional web component dep getting installed in contexts w/o browser contexts and it could break them totally. Interactive prompts are not good for other contexts. Pre-historic problem of a dep n levels down. A better resolved at the top level has to look like a sensible default. V10 in at a symlink. want v1, refer to it specifically further down the tree. If it turns out 10 is fine for requiring things that need v1, then you dont need to change anything at the root. At least have a mechanism for achieving success.
 
 ## 3. separate install flow for client side
 
