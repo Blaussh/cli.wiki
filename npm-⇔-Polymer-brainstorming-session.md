@@ -52,7 +52,7 @@ In Polymer land, we're being conservative with our approach to ES6 (for now) to 
 
 > Allow packages for frameworks like Angular or Ember to specify a transpilation, minification, or bundling steps (for example -- work would be necessary to figure out the correct set of hook points). Keep those points undefined and undocumented for a while so we have freedom to decide on which approach works the best in practice.
 
-> 
+> Laurie: the existing infra for this today is probably sufficient. NPM is trying to avoid adding too many things that are configurable. Increases the bar for learning. Probably going to avoid adding new lifecycle points due to complexity. Better way would be to turn npm into an API so you can ignore the things you don't want.
 
 ## Notes
 
@@ -70,4 +70,4 @@ Publishing a thing that explicitly has a problem with X?
 
 ## Ecosystems and gold standards
 
-One of the way they're trying to introduce restrictness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki. Laurie to send over examples of filters.
+One of the way they're trying to introduce restrict-ness is Ecosystems. Have a test that is run against a module. Will install on Windows for example. No way of knowing in advance today if something is going to break on a particular platform. Allows ES6? Will work with HTML Imports? Whatever programatically decided. Addy: examples for filters? Registry2 has a module that can take a module as input and can return yes or no. Any subset of the registry. Addy: We could easily use this for https://github.com/webcomponents/gold-standard/wiki. Laurie to send over examples of filters.
