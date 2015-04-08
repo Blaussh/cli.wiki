@@ -4,7 +4,7 @@ Also carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brain
 
 * Need for a flat directory structure. HTML Imports are not package aware. Each package requires a convention to go get the correct path. 
   * Rob's last conversation with Laurie suggested preference from npm was that we solve this with a post-install step. Current thinking?
-  * Related: Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there.
+  * Related: Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there. In order for client-side build tools to be able to process packages fetched via npm, we need the flattened dependency tree to be serialized onto the file system. Since the current node_modules directory contains serialized representation of the node.js dependency tree which is not flat, it is not suitable for storage of the browser dependencies.
   * Why not scopes? Whether a dependency is used in the browser context or server context is a property of the package it is used in, not of the package that is being depended on. Take lodash for example. We don't want to have a browser version of lodash and server version of lodash, we just want to specify if lodash is to be used in server or browser context (or both). We also need different dependency resolution algorithm for browser dependencies and scopes don't address this at all.
 * A resolver that is package aware and works with our ideal setup for Polymer elements
 * Namespace pollution concerns - how much do scoped packages help with this?
