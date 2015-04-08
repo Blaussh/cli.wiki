@@ -2,7 +2,9 @@ Also carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brain
 
 **The top level concerns for Polymer use of npm are:**
 
-* Need for a flat directory structure. HTML Imports are not package aware. Each package requires a convention to go get the correct path. Rob's last conversation with Laurie suggested preference from npm was that we solve this with a post-install step. Current thinking?
+* Need for a flat directory structure. HTML Imports are not package aware. Each package requires a convention to go get the correct path. 
+  * Rob's last conversation with Laurie suggested preference from npm was that we solve this with a post-install step. Current thinking?
+  * Related: Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there.
 * A resolver that is package aware and works with our ideal setup for Polymer elements
 * Namespace pollution concerns - how much do scoped packages help with this?
 
