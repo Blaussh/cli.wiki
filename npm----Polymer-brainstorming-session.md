@@ -1,0 +1,38 @@
+Carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session
+
+## 2. `browserDependency` denotation in package.json
+
+Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
+
+Polymer elements and Web Component packages tend to ship code that is only going to be used in the browser. This is similar to the use-case presented by Angular where they delineate two classes of code - one for the server-side and another for the client. We share the desire for `browserDependencies - a field of deps that could be installed flat with some level of user-facing warnings that avoid the resolution challenges developers face today.
+
+```js
+{
+  "name": "my-polymer-app",
+  "version": "1.0.0",
+  "devDependencies": {
+    "vulcanize": "^0.20.1"
+  },
+  "browserDependencies": {
+    "paper-elements": "^0.5.0",
+    "core-elements": ^0.5.0" 
+  }
+  ...
+}
+```
+
+### Other notes
+
+What is the error condition story in npm@3? Error by default on incompatible packages?
+
+Even with full deduping in npm@3, peer dependencies could be used for dependencies like build and workflow tooling. Some machinery for ensuring browserDependencies and normal dependencies are in sync could cover use-cases like Template engines, where you have runtime and compiler dependency frustrations.
+
+## 3. separate install flow for client side
+
+In Polymer land, we're being conservative with our approach to ES6 (for now) to avoid introducing additional tooling overhead to our userbase. That said, we are generally interested in support for client-side modules having a separate workflow with its own semantics. We're interested in transpilation steps having first-class support in packages, but mandating browser modules be written in ES6 might make things tricky. Addy shares concern that Forrest had about freezing out legacy module users in the short-term.
+
+## 4. separate browser-development lifecycle
+
+> Allow packages for frameworks like Angular or Ember to specify a transpilation, minification, or bundling steps (for example -- work would be necessary to figure out the correct set of hook points). Keep those points undefined and undocumented for a while so we have freedom to decide on which approach works the best in practice.
+
+Interested in current thinking here as notes weren't detailed.
