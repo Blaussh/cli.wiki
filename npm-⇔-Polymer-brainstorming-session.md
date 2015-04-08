@@ -63,6 +63,7 @@ In Polymer land, we're being conservative with our approach to ES6 (for now) to 
 * Icon assets: 
 * JSPM: useful and clear declaration of use-cases not approached by npm. Whenever someone creates things like this helps inspire. The custom resolvers in JSPM are pretty clever and hard to get right.
 * Statements (open) about the narrow set of issues library authors care about is useful to npm. Helps us understand where we think we agree on that might not be the case.
+* Ideal is still solving problems in userland and npm potentially absorbs it if the solution is the right one.
 
 Publishing a thing that explicitly has a problem with X?
 
