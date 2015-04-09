@@ -12,9 +12,7 @@ Also carrying on from: https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brain
 
 ## 2. `browserDependency` denotation in package.json
 
-> Declaring stuff as being in node_modules and requiring post-install steps would cause a little more friction than we would like. browserDeps makes sense on this front. But, Laurie feels it might intro dep hell. Multiple nested packages? Do they reinstall stuff to top-level packages? How does this work? This 
-
-Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
+> Declaring stuff as being in node_modules and requiring post-install steps would cause a little more friction than we would like. browserDeps makes sense on this front. But, Laurie feels it might intro dep hell. Multiple nested packages? Do they reinstall stuff to top-level packages? How does this work? Ideal scenario is a dependency graph that is disconnected from the other dependency graph in the project. 
 
 Polymer elements and Web Component packages tend to ship code that is only going to be used in the browser. This is similar to the use-case presented by Angular where they delineate two classes of code - one for the server-side and another for the client. We share the desire for `browserDependencies - a field of deps that could be installed flat with some level of user-facing warnings that avoid the resolution challenges developers face today.
 
