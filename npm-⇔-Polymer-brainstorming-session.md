@@ -31,6 +31,10 @@ Polymer elements and Web Component packages tend to ship code that is only going
 }
 ```
 
+### related
+
+Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there (Laurie expects this is how it will work in practice) - clarification: npm's registry and site teams report to Laurie. CLI team responsible to community. In order for client-side build tools to be able to process packages fetched via npm, we need the flattened dependency tree to be serialized onto the file system. Since the current node_modules directory contains serialized representation of the node.js dependency tree which is not flat, it is not suitable for storage of the browser dependencies.
+
 ### Other notes
 
 What is the error condition story in npm@3? Error by default on incompatible packages?
@@ -41,9 +45,7 @@ Even with full deduping in npm@3, peer dependencies could be used for dependenci
 
 > What about prompts? Laurie: dangerous to assume a user will be watching and interacting. Things have an optional web component dep getting installed in contexts w/o browser contexts and it could break them totally. Interactive prompts are not good for other contexts. Pre-historic problem of a dep n levels down. A better resolved at the top level has to look like a sensible default. V10 in at a symlink. want v1, refer to it specifically further down the tree. If it turns out 10 is fine for requiring things that need v1, then you dont need to change anything at the root. At least have a mechanism for achieving success.
 
-### related
 
-Angular were proposing a new directory called `browser_modules` is created as sibling of the node_modules directory and the flat dependency tree is serialized there (Laurie expects this is how it will work in practice) - clarification: npm's registry and site teams report to Laurie. CLI team responsible to community. In order for client-side build tools to be able to process packages fetched via npm, we need the flattened dependency tree to be serialized onto the file system. Since the current node_modules directory contains serialized representation of the node.js dependency tree which is not flat, it is not suitable for storage of the browser dependencies.
 
 ## 3. separate install flow for client side
 
