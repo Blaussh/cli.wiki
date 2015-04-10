@@ -45,3 +45,4 @@ This week:
 2. [ ] Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_
 3. [x] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
 4. [x] Fix #3675 & #5437– bundled deps not bundling dev deps that are also subdeps of other bundled deps.
+5. [x] Bonus! The spinner now spins during network activity
