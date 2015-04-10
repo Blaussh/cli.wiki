@@ -42,5 +42,6 @@ Last week I was deathly ill, so this week is the same plan.
 This week:
 
 1. [x] [hosted-git-info#6](https://github.com/npm/hosted-git-info/pull/6) & [#7873](https://github.com/npm/npm/pull/7873) Git and github consistency fixes, with that good ole endless chain of dependencies to update.
-1. [ ] Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_
-2. [x] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
+2. [ ] Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_
+3. [x] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
+4. [x] Fix #3675 & #5437– bundled deps not bundling dev deps that are also subdeps of other bundled deps.
