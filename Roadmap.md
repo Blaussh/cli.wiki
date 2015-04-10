@@ -46,3 +46,4 @@ This week:
 3. [x] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
 4. [x] Fix #3675 & #5437– bundled deps not bundling dev deps that are also subdeps of other bundled deps.
 5. [x] Bonus! The spinner now spins during network activity
+6. [x] Turns out that #7816 was fixed um, at some point. ;) (#7816 was a bug where some deeply nested modules weren't installed)
