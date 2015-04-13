@@ -37,13 +37,11 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-Last week I was deathly ill, so this week is the same plan.
+There's a lot here, PLUS, I'm in Oakland this week with the rest of the company so it may not be entirely plausible. But we'll see how much we can push through:
 
-This week:
-
-1. [x] [hosted-git-info#6](https://github.com/npm/hosted-git-info/pull/6) & [#7873](https://github.com/npm/npm/pull/7873) Git and github consistency fixes, with that good ole endless chain of dependencies to update.
-2. [ ] Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_
-3. [x] Verify the remaining tickets (many are complete) and fix quick-fix ones like the "linked git repo" ticket. (#7790)
-4. [x] Fix #3675 & #5437– bundled deps not bundling dev deps that are also subdeps of other bundled deps.
-5. [x] Bonus! The spinner now spins during network activity
-6. [x] Turns out that #7816 was fixed um, at some point. ;) (#7816 was a bug where some deeply nested modules weren't installed)
+1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_ 
+2. [ ] [#5090](https://github.com/npm/npm/issues/5090) `npm install` doesn't update changed git url dependencies. Unfortunately with git deps we have to essentially try to install them fresh every time.
+3. [ ] [#6926](https://github.com/npm/npm/issues/6926) Don't run "install"/"postinstall" lifecycle scripts until after dependencies are installed. _Missing this hasn't caused any issues due to the fact that all modules are extracted installed prior to running any install/postinstall scripts. Behavior around lifecycle ordering requires more discussion._
+4. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make sure the multi-stage installer correctly accounts for config options. _All of these should be accounted for, but I need to walk the checklist._
+5. [ ] [#6934](https://github.com/npm/npm/issues/6934) Implemented linked directory semantics. _We're missing some warnings currently. Plus further discussion is needed around unbuild behavior on linked deps._
+6. [ ] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
