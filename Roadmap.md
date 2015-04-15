@@ -40,7 +40,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 There's a lot here, PLUS, I'm in Oakland this week with the rest of the company so it may not be entirely plausible. But we'll see how much we can push through:
 
 1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_ 
-2. [ ] [#5090](https://github.com/npm/npm/issues/5090) `npm install` doesn't update changed git url dependencies. Unfortunately with git deps we have to essentially try to install them fresh every time.
+2. [x] [#5090](https://github.com/npm/npm/issues/5090) `npm install` doesn't update changed git url dependencies.
 3. [ ] [#6926](https://github.com/npm/npm/issues/6926) Don't run "install"/"postinstall" lifecycle scripts until after dependencies are installed. _Missing this hasn't caused any issues due to the fact that all modules are extracted installed prior to running any install/postinstall scripts. Behavior around lifecycle ordering requires more discussion._
 4. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make sure the multi-stage installer correctly accounts for config options. _(16/17) Need `npm install --link` handler_
 5. [x] [#6934](https://github.com/npm/npm/issues/6934) Implemented linked directory semantics. _We're missing some warnings currently. Plus further discussion is needed around unbuild behavior on linked deps._
