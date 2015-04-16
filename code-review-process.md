@@ -17,7 +17,7 @@ Patch review hours are between 2000Z-0200Z (10:00 a.m. PDT - 4:00 p.m. PDT) on w
 * PRs should include the why of the change, as well as the how if it's complicated enough that reading the code is unlikely to be enlightening
 * Keep commits compact enough that they can still be meaningfully reviewed – wait to squash until merging.
 * PRs that wait for more than two weeks for tests and required changes will be closed; open a new PR when you're ready for us to look at it again
-* Changes should pass the [`standard`](http://npm.im/) style checker, which will become a must once the whole npm code base has been converted to `standard` style.
+* Changes should pass the [`standard`](http://npm.im/standard) style checker, which will become a must once the whole npm code base has been converted to `standard` style.
 
 ### stuff to look for
 
