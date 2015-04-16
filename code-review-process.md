@@ -1,6 +1,6 @@
 ### code review hours
 
-Patch review hours are between 1700Z-0500Z (10:00 a.m. PDT - 4:00 p.m. PDT) on weekdays.
+Patch review hours are between 1700Z-2300Z (10:00 a.m. PDT - 4:00 p.m. PDT) on weekdays.
 
 ### the process
 
