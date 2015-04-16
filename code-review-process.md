@@ -19,11 +19,11 @@ Patch review hours are between 2000Z-0200Z (10:00 a.m. PDT - 4:00 p.m. PDT) on w
 * PRs that wait for more than two weeks for tests and required changes will be closed; open a new PR when you're ready for us to look at it again
 * Changes should pass the [`standard`](http://npm.im/) style checker, which will become a must once the whole npm code base has been converted to `standard` style.
 
-### Stuff to look for
+### stuff to look for
 
 You know, beyond the process stuff.
 
 * Tests for error conditions.
 * Explicit errors for bad user input.
 * Changes are relevant to purpose of the PR.
-* All asserts have labels
+* All asserts have labels.
