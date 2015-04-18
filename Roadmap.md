@@ -41,8 +41,11 @@ There's a lot here, PLUS, I'm in Oakland this week with the rest of the company 
 
 1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_ 
 2. [x] [#5090](https://github.com/npm/npm/issues/5090) `npm install` doesn't update changed git url dependencies.
-3. [ ] [#6926](https://github.com/npm/npm/issues/6926) Don't run "install"/"postinstall" lifecycle scripts until after dependencies are installed. _Missing this hasn't caused any issues due to the fact that all modules are extracted installed prior to running any install/postinstall scripts. Behavior around lifecycle ordering requires more discussion._
+3. [x] [#6926](https://github.com/npm/npm/issues/6926) Don't run "install"/"postinstall" lifecycle scripts until after dependencies are installed. _Missing this hasn't caused any issues due to the fact that all modules are extracted installed prior to running any install/postinstall scripts. Behavior around lifecycle ordering requires more discussion._
 4. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make sure the multi-stage installer correctly accounts for config options. _(16/17) Need `npm install --link` handler_
 5. [x] [#6934](https://github.com/npm/npm/issues/6934) Implemented linked directory semantics. _We're missing some warnings currently. Plus further discussion is needed around unbuild behavior on linked deps._
 6. [ ] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
 7. [x] Make global installs/uninstalls not waste time looking at other packages in the global tree
+8. [x] Fix outstanding dedupe bugs
+9. [x] [#5693](https://github.com/npm/npm/issues/5693) Not installing deps of deps from shrinkwrap
+10. [x] [#5779](https://github.com/npm/npm/issues/5779) Make `npm-shrinkwrap` idempotent. This means both deep sorting AND consistent _from fields.
