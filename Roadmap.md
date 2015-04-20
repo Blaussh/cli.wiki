@@ -32,8 +32,11 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 ##### supporting the release of npm private modules 
 
-1. [x] [#7699](https://github.com/npm/npm/issues/7699) ~~Fix the `npm-registry-couchapp` test failures caused by the interaction between io.js / Node.js 0.12's keep-alive agent and CouchDB. This will help get npm passing correctly on Travis.~~ (actually fixed by @smikes, thanks Sam)
-2. [ ] [#5082](https://github.com/npm/npm/issues/5082): Get a handle on what's happening with `fstream`, `fstream-ignore`, `fstream-npm`, and `node-tar` to identify and fix the likely race condition that is causing npm to intermittently fail to include `index.js` on package publish for some users.
+This week:
+1. [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(assisting @iarna)_
+2. [ ] Figuring out why some tests flap when run with tap on Node 0.8
+3. [ ] Reviewing and merging pending PRs on the npm repositories
+4. [ ] [#5082](https://github.com/npm/npm/issues/5082): Get a handle on what's happening with `fstream`, `fstream-ignore`, `fstream-npm`, and `node-tar` to identify and fix the likely race condition that is causing npm to intermittently fail to include `index.js` on package publish for some users.
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
