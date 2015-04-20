@@ -37,16 +37,6 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-There's a lot here, PLUS, I'm in Oakland this week with the rest of the company so it may not be entirely plausible. But we'll see how much we can push through:
-
 1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_ 
-2. [x] [#5090](https://github.com/npm/npm/issues/5090) `npm install` doesn't update changed git url dependencies.
-3. [x] [#6926](https://github.com/npm/npm/issues/6926) Reorder installation steps such that if A depends on B, we don't run A's lifecycles till B's have run first.
-4. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make `npm install --link` work
-5. [x] [#6934](https://github.com/npm/npm/issues/6934) Implemented linked directory semantics.
-6. [ ] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
-7. [x] Make global installs/uninstalls not waste time looking at other packages in the global tree
-8. [x] Fix outstanding dedupe bugs
-9. [x] [#5693](https://github.com/npm/npm/issues/5693) Not installing deps of deps from shrinkwrap
-10. [x] [#5779](https://github.com/npm/npm/issues/5779) Make `npm-shrinkwrap` idempotent. This means both deep sorting AND consistent _from fields.
-11. [x] Fix outstanding shrinkwrap bugs. Specifically: A) warnings during shrinkwraps left progress bar cruft on screen and B) `npm install modulename` when you had a shrinkwrap would remove any dev deps (and any other deps not in the shrinkwrap).
+2. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make `npm install --link` work
+3. [ ] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
