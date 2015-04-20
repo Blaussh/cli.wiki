@@ -49,3 +49,4 @@ There's a lot here, PLUS, I'm in Oakland this week with the rest of the company 
 8. [x] Fix outstanding dedupe bugs
 9. [x] [#5693](https://github.com/npm/npm/issues/5693) Not installing deps of deps from shrinkwrap
 10. [x] [#5779](https://github.com/npm/npm/issues/5779) Make `npm-shrinkwrap` idempotent. This means both deep sorting AND consistent _from fields.
+11. [x] Fix outstanding shrinkwrap bugs. Specifically: A) warnings during shrinkwraps left progress bar cruft on screen and B) `npm install modulename` when you had a shrinkwrap would remove any dev deps (and any other deps not in the shrinkwrap).
