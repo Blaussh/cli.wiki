@@ -26,16 +26,13 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-### team focus for the week of 2015-04-06
+### team focus for the week of 2015-04-27
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-##### supporting the release of npm private modules 
-
-1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(assisting @iarna)_
-2. [ ] Figuring out why some tests flap when run with tap on Node 0.8
+1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(on point this week)_
+2. [ ] Meeting with [@stefanpenner](https://github.com/stefanpenner) to discuss [`ember-cli`](http://npm.im/ember-cli) coördination
 3. [ ] Reviewing and merging pending PRs on the npm repositories
-4. [ ] [#5082](https://github.com/npm/npm/issues/5082): Get a handle on what's happening with `fstream`, `fstream-ignore`, `fstream-npm`, and `node-tar` to identify and fix the likely race condition that is causing npm to intermittently fail to include `index.js` on package publish for some users.
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
