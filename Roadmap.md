@@ -40,5 +40,15 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
 1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3` _(ongoing)_ 
+  a. [x] Got node test/run.js working
 2. [ ] [#6932](https://github.com/npm/npm/issues/6932) Make `npm install --link` work
-3. [ ] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
+3. [x] [#6942](https://github.com/npm/npm/issues/6942) Write action validator that checks permissions.
+4. [x] [2b51fce](https://github.com/npm/npm/commit/2b51fce) Eliminate stray progress bar display cruft
+5. [x] [844e72a](https://github.com/npm/npm/commit/844e72a) Rewrote shrinkwrap to not use `npm ls`. And other shrinkwrap improvements:
+  a. [x] [999be86](https://github.com/npm/npm/commit/999be86) Don't install missing modules from the shrinkwrap when explicitly installing modules (eg `npm install foo`)
+  b. [x] [19e9d6b](https://github.com/npm/npm/commit/19e9d6b) @thefourtheye gave us a fix to get fixing `test/run.js` working, which meant making the target directory if it doesn't exist when installing globally.
+  c. [x] [8369df9](https://github.com/npm/npm/commit/8369df9) Update fetch-package-metadata's tarball streamer, which is used to read shrinkwraps, to support ungzipped tars and plain JS files, just like cache/tar.
+6. [x] Fixes to read-package-tree's link marking:
+  a. [x] [e3d3721](https://github.com/npm/read-package-tree/commit/e3d3721) Folders should only be marked as links if they're symlinked deeper than the top of the tree.
+  b. [x] [38207e7](https://github.com/npm/read-package-tree/commit/38207e7) The path attribute we put on nodes should be based on the path passed in to read-package-tree, not off it's actual symlink-free name.
+
