@@ -39,4 +39,5 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 This week, [@othiym23](https://github.com/othiym23) and I are swapping our focuses. He's gonna dig into the `multi-stage` test suite and I'm gonna dig into outstanding git issues and handling pull requests.
 
 1. [ ] I'm working through the various high priorit [git issues](https://github.com/npm/npm/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Agit+label%3Anext-patch)– I've not dug in detail yet so I'm not sure how many we'll get fixed this week. But *some* of them.
-2. [ ] Manage [pull requests](https://github.com/npm/npm/pulls), which basically involves reviewing and getting pull requests into a shape we can accept them. Plus the purely mechanical act of merging them. 😜
+2. [ ] Meeting with @stefanpenner to discuss `ember-cli` coordination
+3. [ ] Manage [pull requests](https://github.com/npm/npm/pulls), which basically involves reviewing and getting pull requests into a shape we can accept them. Plus the purely mechanical act of merging them. 😜
