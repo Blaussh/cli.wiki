@@ -37,3 +37,5 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
 @iarna is on leave this week on account of recent nuptials. Congratulations to her!
+
+1. [x] Get married!
