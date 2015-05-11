@@ -36,6 +36,6 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-@iarna is on leave this week on account of recent nuptials. Congratulations to her!
+1. [ ] [#8055](https://github.com/npm/npm/issues/8055) [#8052](https://github.com/npm/npm/issues/8052) Isolating git support in npm and making update and outdated checking work well
 
-1. [x] Get married!
+2. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for multi-stage and npm@3
