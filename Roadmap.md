@@ -26,13 +26,11 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-### team focus for the week of 2015-05-04
+### team focus for the week of 2015-05-11
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1. [ ] [#8163](https://github.com/npm/npm/issues/8163) Remove npm's reliance on `delete` working on URL objects.
-2. [ ] [#8138](https://github.com/npm/npm/issues/8138) Make multi-stage work better with `ember-cli`-generated trees.
-3. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for `multi-stage` and `npm@3`
+(This week @npmjs, I'm talking to CLI candidates and figuring out how to permanently fix last week's JSONStream / jsonstream clusterfluff.)[https://twitter.com/othiym23/status/597923739850838016]
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
