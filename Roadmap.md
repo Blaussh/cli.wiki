@@ -30,7 +30,7 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-(This week @npmjs, I'm talking to CLI candidates and figuring out how to permanently fix last week's JSONStream / jsonstream clusterfluff.)[https://twitter.com/othiym23/status/597923739850838016]
+[This week @npmjs, I'm talking to CLI candidates and figuring out how to permanently fix last week's JSONStream / jsonstream clusterfluff.](https://twitter.com/othiym23/status/597923739850838016)
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
