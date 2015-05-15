@@ -11,7 +11,8 @@ npm has a weekly release schedule. The release managers publish new releases eve
     1. Ensures that the docs have been built correctly.
     2. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
     3. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described below).
-5. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>.
+5. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>. The box that indicates this is a pre-release version should be _checked_.
+6. The release manager edits the previous release(s) that were on testing, _unchecking_ the pre-release checkbox.
 6. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
 7. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
 8. If necessary, the release manager will set any other tags on the release (e.g. `v3.0-next`, `next`). *(The current release tags for npm can be found by running `npm dist-tags ls npm`.)*
