@@ -11,9 +11,11 @@ npm has a weekly release schedule. The release managers publish new releases eve
     1. Ensures that the docs have been built correctly.
     2. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
     3. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described below).
-5. *If the current branch is the stable branch for npm development,* the release manager runs [`make tag`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L175-L176), which promotes `vX.Y-next` to `latest`. Otherwise, the release manager will set the release tag for that branch appropriately.
-6. If necessary, the release manager will set any other tags on the release (e.g. `v3.0-next`, `next`). *(The current release tags for npm can be found by running `npm dist-tags ls npm`.)*
-7. Update the documentation from the [docs repo](https://github.com/npm/docs):
+5. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>.
+6. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
+7. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
+8. If necessary, the release manager will set any other tags on the release (e.g. `v3.0-next`, `next`). *(The current release tags for npm can be found by running `npm dist-tags ls npm`.)*
+9. Update the documentation from the [docs repo](https://github.com/npm/docs):
 
     ```sh
     git push origin +master:deploy-staging
@@ -26,7 +28,7 @@ npm has a weekly release schedule. The release managers publish new releases eve
     git commit -avm "emptiness" --allow-empty
     ```
 
-8. The release manager will tweet about the new release!
+10. The release manager tweets about the new release!
 
 ## Prereleases
 
@@ -48,4 +50,4 @@ Either way, one of the duties of the release manager is to ensure that the stabl
 
 ## Release managers
 
-Because [@othiym23](https://github.com/othiym23) volunteered to manage the changelog, he is the primary release manager for npm. npm is [@isaacs](https://github.com/isaacs)'s baby, and he still is very involved with the release process. [@domenic](https://github.com/domenic) and [@timoxley](https://github.com/timoxley) are also members of the npm core team, and may end up wearing the release manager hat from time to time. The [GitHub release list](https://github.com/npm/npm/releases) clearly indicates who was responsible for each release / who you should yell at if a really bad release still makes it to `latest` somehow.
+The current release manager is Forrest L Norvell / [@othiym23](https://github.com/othiym23), with assistance from Rebecca Turner / [@iarna](https://github.com/iarna).
