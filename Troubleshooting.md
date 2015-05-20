@@ -300,6 +300,18 @@ and it generally seems to work.
 
 See <https://github.com/npm/npm/issues/6641#issuecomment-72984009> for the history of this issue.
 
+### `npm` hangs on Windows at `addRemoteTarball`
+
+Check if you have two temp directories set in your `.npmrc`:
+
+```
+> npm config ls -l 
+```
+
+Look for lines defining the `tmp` config variable.  If you find more than one, remove all but one of them.
+
+See <https://github.com/npm/npm/issues/7590> for more about this unusual problem.
+
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache clean` and trying again.
