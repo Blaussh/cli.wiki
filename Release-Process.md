@@ -77,7 +77,7 @@ Before starting, make sure that you're working from a clone of Node.js where:
 
 Then:
 
-1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next).
+1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
 2. Run `make release`.
 3. Where `x.y.z` is the version to which npm is being upgraded, run:
 
