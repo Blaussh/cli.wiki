@@ -68,6 +68,41 @@ Then:
 5. In the body of the PR, link to the release notes for that version. If more than one version of npm has been released since the last time the Node.js team has landed an npm upgrade PR, include separate links for each release. If there's a significant change, like a security fix or something addressing a significant regression, leave a 1-sentence summary highlighting that change.
 6. Submit the PR. The CI bots for node will notify #libuv that the new PR has been submitted, so there's no need to notify anyone on the team that it's been created.
 
+### for io.js
+
+Before starting, make sure that you're working from a clone of Node.js where:
+
+* a remote named `upstream` points at `https://github.com/nodejs/io.js.git`
+* a remote named `npm` points at `git@github.com:npm/io.js.git`
+
+Then:
+
+1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next).
+2. Run `make release`.
+3. Where `x.y.z` is the version to which npm is being upgraded, run:
+
+   ```sh
+   cd /path/to/io.js
+   git checkout master && git fetch --all && git merge --ff-only upstream/master
+   git checkout -b npm-x.y.z
+   rm -rf deps/npm
+   cd deps
+   tar xfz /path/to/npm/release/npm-x.y.z.tgz
+   cd ..
+   git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
+   git cherry-pick 742b68d # apply @cjihrig's patch combining the changes to to get node-gyp working with io.js
+   git cherry-pick 71f9251 # apply @piscisaureus's patch with the Windows fixes to fix the DLL name issue
+   git cherry-pick 64d3210 # part 1 of @piscisaureus's delay-load hooks for node-gyp
+   git cherry-pick 0d6d3dd # part 2 of @piscisaureus's delay-load hooks for node-gyp
+   git fetch --all && git rebase --whitespace=fix upstream/master
+   git push npm npm-x.y.z
+   ```
+
+4. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is io.js/master.
+5. In the body of the PR, link to the release notes for that version.
+6. Submit the PR. The CI bots for node will notify #libuv that the new PR has been submitted, so there's no need to notify anyone on the team that it's been created.
+7. After @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
+
 ## Prereleases
 
 To allow for community testing (and to minimize the number of *oh oops guess we screwed that up gotta do another official release real quick* moments), a delay has been introduced between publishing a build of npm and labeling it the `latest` released version of npm.
