@@ -52,8 +52,8 @@ The following modules are dev dependencies that are maintained by npm:
 
 * https://github.com/npm/npm-registry-couchapp
 * https://github.com/npm/npm-registry-mock
-* https://github.com/isaacs/node-tap
 
 The following modules are dev dependencies and are maintained by npm employees:
 
+* https://github.com/isaacs/node-tap
 * https://github.com/iarna/require-inject
