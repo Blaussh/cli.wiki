@@ -5,7 +5,7 @@ This process was originally requested in [#5852](https://github.com/npm/npm/issu
 1. Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps.
 2. Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
 
-## Basic release process
+## Release process
 
 npm has a weekly release schedule. The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
 
