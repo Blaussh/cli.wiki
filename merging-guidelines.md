@@ -22,7 +22,7 @@ Further, if the commit is resolving an issue, make sure it has:
 
 Once that looks good we rebase again to clean up any whitespace errors that got committed:
 
-    git rebase --whitespace=fix
+    git rebase --whitespace=fix master
 
 Verify that tests pass with the change:
 
