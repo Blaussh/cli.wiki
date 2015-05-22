@@ -21,3 +21,8 @@ by default, this stops accidental merge commits from happening.
 And finally, this gets us refs for pull requests which makes them a lot easier to deal with:
 
     git config --add remote.origin.fetch +refs/pull/*/head:refs/remotes/upstream/pr/*
+
+Signing Key
+-----------
+
+You're also going to need a gpg key to sign releases with. We've been using https://keybase.io/ to store/verify our public keys.
