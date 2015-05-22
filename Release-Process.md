@@ -99,9 +99,15 @@ Then:
    ```
 
 4. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is io.js/master.
-5. In the body of the PR, link to the release notes for that version.
-6. Submit the PR. The CI bots for node will notify #libuv that the new PR has been submitted, so there's no need to notify anyone on the team that it's been created.
-7. After @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
+5. In the body of the PR, link to the release notes for that version. Also include
+
+    ```markdown
+    **r**: @Fishrock123
+    **r**: @chrisdickinson
+    ```
+
+to call in reviewers from the io.js side.
+6. After @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
 
 ## Prereleases
 
