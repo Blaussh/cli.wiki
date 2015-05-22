@@ -43,7 +43,7 @@ npm has a weekly release schedule. The release managers publish new releases eve
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
-* a remote named `upstream` points at `https://github.com/nodejs/node.git`
+* a remote named `upstream` points at `https://github.com/joyent/node.git`
 * a remote named `npm` points at `git@github.com:npm/node.git`
 
 Then:
