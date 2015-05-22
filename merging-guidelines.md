@@ -12,6 +12,14 @@ common to give more context to future code-archeologists.
 
     git rebase --interactive master
 
+Make sure each commit has a PR-URL line in its commit body pointing to this PR:
+
+    PR-URL: https://github.com/npm/REPO/pull/<prnum>
+
+Further, if the commit is resolving an issue, make sure it has:
+
+    Fixes: #<issuenum>
+
 Once that looks good we rebase again to clean up any whitespace errors that got committed:
 
     git rebase --whitespace=fix
