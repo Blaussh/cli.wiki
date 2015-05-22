@@ -25,5 +25,5 @@ If they don't pass, either fix the problem or pass it back to the comitter.
 If everything looks good:
 
     git checkout master
-    git merge pr/#####
+    git merge --ff-only pr/#####
     git push
