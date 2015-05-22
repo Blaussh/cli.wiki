@@ -4,7 +4,7 @@ This process was originally requested in [#5852](https://github.com/npm/npm/issu
 
 1. Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps. If some are ready, see the [merging guidelines](https://github.com/npm/npm/wiki/merging-guidelines) on how we approach that.
 2. Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
-
+3. Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
 
 ## Release process
 
