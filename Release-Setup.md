@@ -22,6 +22,10 @@ And finally, this gets us refs for pull requests which makes them a lot easier t
 
     git config --add remote.origin.fetch +refs/pull/*/head:refs/remotes/upstream/pr/*
 
+You'll also need a copy of the docs repo:
+
+    git clone git@github.com:npm/docs.git
+
 Signing Key
 -----------
 
