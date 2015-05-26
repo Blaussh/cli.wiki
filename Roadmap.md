@@ -26,13 +26,13 @@ The CLI team ships features when they're ready. The above is a rough guess at th
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
-### team focus for the week of 2015-05-18
+### team focus for the week of 2015-05-25
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1. hiring work necessary to add a new member to the team
-2. a high-importance bug fix (more details TBD)
-3. some mix of [#8138](https://github.com/npm/npm/issues/8138), [#7774](https://github.com/npm/npm/issues/7774), and dealing with mixed-case package names.
+1. Being rad at [JSConf](http://2015.jsconf.us/). Find me and say hello if you're there! I have stickers!
+2. Clearing up some inconsistencies in how npm handles auth on downloads.
+3. Updating this here roadmap to be in closer alignment with the team's goals over the next 6-18 months.
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
