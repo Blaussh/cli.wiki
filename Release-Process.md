@@ -92,7 +92,7 @@ Then:
    cd ..
    git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
    git cherry-pick 742b68d # apply @cjihrig's patch combining the changes to to get node-gyp working with io.js
-   git cherry-pick d144e96 # apply @piscisaureus patch combining changes to add delay-load hook to allow node.exe/iojs.exe to be renamed
+   git cherry-pick 3bda6cb # apply @piscisaureus patch combining changes enabling delay-load hook by default
    git fetch --all && git rebase --whitespace=fix upstream/master
    git push npm npm-x.y.z
    ```
