@@ -36,5 +36,4 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for multi-stage and npm@3
-2. [x] If all goes well, doing the release this week.
+1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for multi-stage and npm@3. I found a nasty bug pre-conference so I'm gonna be landing a fix for that early this week. You'll also find that the multi-stage branch now sports npm@3 style flat, deduped deps!
