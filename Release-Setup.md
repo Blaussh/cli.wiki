@@ -48,4 +48,4 @@ Similarly, for io.js:
 
 And in release-iojs:
 
-    git add remote upstream https://github.com/nodejs/io.js.git
+    git remote add upstream https://github.com/nodejs/io.js.git
