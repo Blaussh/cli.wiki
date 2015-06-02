@@ -30,3 +30,22 @@ Signing Key
 -----------
 
 You're also going to need a gpg key to sign releases with. We've been using https://keybase.io/ to store/verify our public keys.
+
+Setuping up for Node/io.js
+--------------------------
+
+To send pull requests with the new npm you'll need clones of node.js:
+
+    git clone git@github.com:npm/node.git -o npm release-node
+
+And in release-node:
+
+    git remote add upstream https://github.com/joyent/node.git
+
+Similarly, for io.js:
+
+    git clone git@github.com:npm/io.js.git -o npm release-iojs
+
+And in release-iojs:
+
+    git add remote upstream https://github.com/nodejs/io.js.git
