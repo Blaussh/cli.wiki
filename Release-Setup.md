@@ -20,7 +20,7 @@ by default, this stops accidental merge commits from happening.
 
 And finally, this gets us refs for pull requests which makes them a lot easier to deal with:
 
-    git config --add remote.origin.fetch "+refs/pull/*/head:refs/remotes/upstream/pr/*"
+    git config --add remote.origin.fetch "+refs/pull/*/head:refs/remotes/origin/pr/*"
 
 You'll also need a copy of the docs repo:
 
