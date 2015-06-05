@@ -107,8 +107,7 @@ Then:
     **r**: @chrisdickinson
     ```
 
-to call in reviewers from the io.js side.
-6. After @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
+to call in reviewers from the io.js side. Then, after @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
 
 ## Prereleases
 
