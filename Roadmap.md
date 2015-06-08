@@ -38,3 +38,10 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
 1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for multi-stage and npm@3. I found a nasty bug pre-conference so I'm gonna be landing a fix for that early this week. You'll also find that the multi-stage branch now sports npm@3 style flat, deduped deps!
+
+#### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+
+1. File issues for Windows test suite failures and tag them accordingly
+2. Look into improvements to release process
+3. Address some security-related issues
+4. Go to [NodeConf](http://nodeconf.com)!
