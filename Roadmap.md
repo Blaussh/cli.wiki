@@ -20,7 +20,7 @@ The npm CLI has a few large projects in the pipeline for the short to medium ter
   * what's the path to npm working with ES6 modules?
   * how can npm solve the components problem? or otherwise shipping HTML / CSS assets in a scalable way?
   * is there a general way to handle both browser and server apps? if not, how to flexibly support browser app workflows?
-  * specifically, how can npm (as a command-line tool) better support the [Angular](https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session), Cordova, Ember, and jQuery developer communities?
+  * specifically, how can npm (as a command-line tool) better support the [Angular](https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session), Cordova, React, Ember, and jQuery developer communities?
 
 The CLI team ships features when they're ready. The above is a rough guess at the order in which these features will land, although the testing rewrite will probably be spread over a long period, and the team reserves the right to pick off and implement bits and pieces of the above as needs arise.
 
