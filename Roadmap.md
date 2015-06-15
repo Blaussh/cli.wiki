@@ -37,7 +37,9 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1. [ ] [#7774](https://github.com/npm/npm/issues/7774) Getting tests passing for multi-stage and npm@3. I found a nasty bug pre-conference so I'm gonna be landing a fix for that early this week. You'll also find that the multi-stage branch now sports npm@3 style flat, deduped deps!
+1. Fixing the LAST THREE remaining failing tests in npm@3's test suite!! [#7774](https://github.com/npm/npm/issues/7774) This has been the albatross around my neck since late March!
+2. Attending CCSConf in New York this Thursday & Friday. Plus BrooklynJS this Thursday!
+3. [#8138](https://github.com/npm/npm/issues/8138) Fix the stack-overflow that shows up with freshly minted ember apps and npm@3. With this, all known npm@3 issues will be resolved!
 
 #### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
