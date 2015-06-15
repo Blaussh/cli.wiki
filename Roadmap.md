@@ -30,10 +30,9 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
  
 #### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1. Get a handle on the npm issue tracker, which has gone mildly feral
-2. [#8031](https://github.com/npm/npm/issues/8031) See if I can address #8031, and thus assuage the hopes and fears of @madarche
-3. update this page. :D 
-4. Talk to [@soldair](https://github.com/soldair) and [@bcoe](https://twitter.com/bcoe) about integration work for the orgs and teams APIs.
+1. The crowd at NodeConf has spoken: the upper part of this page has gotten out of date, and needs to be redone.
+2. Give some love to the issue tracker, which is still on fire.
+3. Deal with a couple of minor-impact but lingering security issues.
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
