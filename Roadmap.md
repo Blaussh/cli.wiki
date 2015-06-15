@@ -42,7 +42,6 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
-1. File issues for Windows test suite failures and tag them accordingly
-2. Look into improvements to release process
-3. Address some security-related issues
-4. Go to [NodeConf](http://nodeconf.com)!
+0. Tackle [#8031](https://github.com/npm/npm/issues/8031)
+0. File issues for Windows test suite failures and tag them accordingly
+0. Fix [#8380](https://github.com/npm/npm/issues/8380)
