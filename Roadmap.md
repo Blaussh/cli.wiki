@@ -2,11 +2,7 @@
 
 The npm CLI has a few large projects in the pipeline for the short to medium term:
 
-1. `npm@3`
-  1. break the install up into discrete phases ("multi-stage install"), figuring out as much about what's going to be installed before starting the actual installation process ("dependency tree realization")
-  2. new installs are flat / deduped by default, but the tooling will display the _logical_ tree of how the dependencies are interrelated, not the _physical_ tree of how they're laid out on disk.
-  3. ease working with shrinkwrap files
-  4. progress bars!
+
 2. npm cache rewrite
   1. make the cache content-addressable – shrinkwrap and other tools won't have to hit the network as often when installing
   2. make the cache a completely standalone API, exposed through its own package
