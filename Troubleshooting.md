@@ -83,16 +83,22 @@ If you installed npm with the node.js installer, after doing one of the previous
 
 #### A brief note on the built-in Windows configuration
 
-The Node installer installs, directly into the npm folder, a special piece of Windows-specific configuration that tells npm where to install global packages. When npm is used to install itself, it is supposed to copy this special `builtin` configuration into the new install. There was a bug in some versions of npm that kept this from working, so you may need to go in and fix that up by hand. If `%APPDATA%\npm\node_modules\npm\npmrc` does not exist, you'll need to create it yourself. (`%APPDATA%` defaults to `<X>:\Users\<user>\AppData\Roaming`). All you need to put in that file is:
+The Node installer installs, directly into the npm folder, a special piece of Windows-specific configuration that tells npm where to install global packages. When npm is used to install itself, it is supposed to copy this special `builtin` configuration into the new install. There was a bug in some versions of npm that kept this from working, so you may need to go in and fix that up by hand. Run the following command to see where npm will  install global packages to verify it is correct.
 
 ```ini
-prefix=${APPDATA}/npm
+npm config get prefix -g
+```
+
+If it isn't set to `<X>:\Users\<user>\AppData\Roaming\npm`, you can run the below command to correct it:
+
+```ini
+npm config set prefix '${APPDATA}/npm' -g
 ```
 
 Incidentally, if you would prefer that packages not be installed to your roaming profile (because you have a quota on your shared network, or it makes logging in or out from a domain sluggish), you can put it in your local app data instead:
 
 ```ini
-prefix=${LOCALAPPDATA}/npm
+npm config set prefix '${LOCALAPPDATA}/npm' -g
 ```
 
 ...as well as copying `%APPDATA%\npm` to `%LOCALAPPDATA%\npm` (and updating your `%PATH%`, of course).
