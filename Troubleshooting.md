@@ -85,19 +85,19 @@ If you installed npm with the node.js installer, after doing one of the previous
 
 The Node installer installs, directly into the npm folder, a special piece of Windows-specific configuration that tells npm where to install global packages. When npm is used to install itself, it is supposed to copy this special `builtin` configuration into the new install. There was a bug in some versions of npm that kept this from working, so you may need to go in and fix that up by hand. Run the following command to see where npm will  install global packages to verify it is correct.
 
-```ini
+```
 npm config get prefix -g
 ```
 
 If it isn't set to `<X>:\Users\<user>\AppData\Roaming\npm`, you can run the below command to correct it:
 
-```ini
+```
 npm config set prefix '${APPDATA}/npm' -g
 ```
 
 Incidentally, if you would prefer that packages not be installed to your roaming profile (because you have a quota on your shared network, or it makes logging in or out from a domain sluggish), you can put it in your local app data instead:
 
-```ini
+```
 npm config set prefix '${LOCALAPPDATA}/npm' -g
 ```
 
@@ -109,7 +109,7 @@ Everyone who works on npm knows that this process is complicated and fraught, an
 
 Reinstall npm:
 
-```
+```sh
 curl -L https://www.npmjs.org/install.sh | sh
 ```
 
