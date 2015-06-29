@@ -32,8 +32,8 @@ A sense of the team's tactical orientation can be seen by looking at the [`next-
 
 #### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1. 🌟 🌟Preparing to release a public beta of npm@3 🌟 🌟
-2. Nope, that’s probably it.
+1. Fixing bugs in the [3.0.1](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0.1) milestone
+2. npm@3.0.1 release
 
 #### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
