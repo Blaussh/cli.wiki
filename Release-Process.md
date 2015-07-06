@@ -50,7 +50,7 @@ Before starting, make sure that you're working from a clone of Node.js where:
 
 Then:
 
-1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next).
+1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
 2. Run `make release`.
 3. Where `x.y.z` is the version to which npm is being upgraded, run:
 
@@ -67,7 +67,7 @@ Then:
    git push npm npm-x.y.z
    ```
 
-4. Run `configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
+4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
 5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is nodejs/v0.12 (_not_ whatever it suggests as the default).
 6. In the body of the PR, link to the release notes for that version. If more than one version of npm has been released since the last time the Node.js team has landed an npm upgrade PR, include separate links for each release. If there's a significant change, like a security fix or something addressing a significant regression, leave a 1-sentence summary highlighting that change.
 7. Submit the PR. The CI bots for node will notify #libuv that the new PR has been submitted, so there's no need to notify anyone on the team that it's been created.
@@ -100,7 +100,7 @@ Then:
    git push npm npm-x.y.z
    ```
 
-4. Run `configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
+4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
 5. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is io.js/master.
 6. In the body of the PR, link to the release notes for that version. Also include
 
