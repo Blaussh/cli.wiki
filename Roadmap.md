@@ -1,41 +1,78 @@
-## team focus for the week of 2015-07-08:
- 
-#### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+# team focus for the week of 2015-07-08:
+## [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+1. Update this page (_finally_)
+2. Figure out how to make the CLI issue tracker dealable
+3. Make myself available to all the fine attendees of CascadiaJS
 
-0. Update this page (_finally_)
-0. Figure out how to make the CLI issue tracker dealable
-0. Make myself available to all the fine attendees of CascadiaJS
-
-#### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-
+## [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 1. Triage npm@3 bugs + features for this week
 2. DO them and release
 3. Continue working npm@3 issues
 
-#### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+## [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+1. Help Stephanie set up Windows
+2. Work with registry team on team / access API
 
-0. Help Stephanie set up Windows
-0. Work with registry team on team / access API
+# Road map
+## Goals
+- Consistency: when you run `npm install`, you'll get the same result every time, assuming your dependencies haven't changed. When you update `package.json` and push it, when your colleagues pull it down and run `npm install`, they get the same tree on disk that you did (again, assuming that no dependencies have been updated in the interim). `npm shrinkwrap` will do the same, only with stronger guarantees.
+- Robustness: npm does not crash inexplicably, and when it does fail, it gives clear, actionable feedback on what went wrong and what to do next. It handles edge cases gracefully, and as much as possible, avoids surprises.
+- Performance: modern webapps and the small module philosophy result in large, complicated installs. npm will perform these installs efficiently enough to be unobtrusive.
 
 ## Overview
-
-The npm CLI has a few large projects in the pipeline for the short to medium term:
-
-2. npm cache rewrite
-  1. make the cache content-addressable – shrinkwrap and other tools won't have to hit the network as often when installing
-  2. make the cache a completely standalone API, exposed through its own package
-  3. offline mode!
-3. rewrite the npm test suite [[strawman plan](https://github.com/npm/npm/wiki/rewriting-npm's-tests:-a-plan-maybe)]
-  1. make it possible to gauge coverage
-  2. merge legacy and tap tests
-  3. standardize how unit, functional, and integration tests should be written
-  4. classify and split apart tests into offline and online, slow and fast tests
-4. "solve the front-end tooling problem"
-  * what's the path to npm working with ES6 modules?
-  * how can npm solve the components problem? or otherwise shipping HTML / CSS assets in a scalable way?
-  * is there a general way to handle both browser and server apps? if not, how to flexibly support browser app workflows?
-  * specifically, how can npm (as a command-line tool) better support the [Angular](https://github.com/npm/npm/wiki/npm%E2%87%94Angular-brainstorming-session), Cordova, React, Ember, and jQuery developer communities?
-
-The CLI team ships features when they're ready. The above is a rough guess at the order in which these features will land, although the testing rewrite will probably be spread over a long period, and the team reserves the right to pick off and implement bits and pieces of the above as needs arise.
+The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
+
+## Areas of focus
+### Treat git dependencies like registry dependencies
+Front-end developers accustomed to Bower expect npm to treat git and registry dependencies the same way.
+- build lifecycle is applied to git dependencies before caching
+- semver range matching applied to git commitishes
+
+### Front-end asset installer
+To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
+- add new install step for guaranteed flat install
+- consistent and repeatable conflict resolution strategy
+- hook to call out to front-end packaging tools (browserify, webpack, atomify)
+
+### Content-addressable cache
+Caching dependencies by their content hash will allow npm to be faster, consume less bandwidth, and support offline operation more naturally.
+- package tarballs indexed by `shasum`
+- package metadata organized per registry
+- first-class offline support for `npm install`
+- add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
+
+### Usability assessment and UX overhaul
+npm's been around for a while now, and many of its underlying assumptions are now out of date.
+- assess overall usability and populate rest of this section
+- more actionable error messages
+- consistent use of error codes
+- iron out the lifecycle (i.e. resolve issues with prepublish on install)
+- documentation makes fewer assumptions about user knowledge of POSIX
+- better information architecture in documentation
+
+### Revamped test suite
+The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
+- remaining legacy tests converted into tap tests
+- `test/disabled` converted into tap tests
+- coverage / coveralls reporting
+- test suite passing consistently in continuous integration on Linux (Travis)
+- test suite passing (and as complete as possible) on Windows
+- test suite passing consistently in continuous integration on Windows (Appveyor)
+- tests separated into unit, functional (network-free), function (networked), and integration categories
+- improved integration with Node.js / io.js `test-ci` tasks
+
+### Standalone Windows installer
+Front-end developers and users in corporate environments are often unfamiliar with Node and npm, and just want a working installer for tooling.
+
+### Decomposed and decoupled internal APIs
+The current npm internal API and the architecture it supports make life difficult for other tools that want to use bits of npm's functionality themselves. It also makes testing npm unnecessarily difficult.
+- break down the npm configuration hairball
+- better separation of responsibilities between the cache, the registry client, and the installer
+- `npm-cache` becomes a standalone package
+- `npm-installer` becomes a standalone package
+- `npm-registry-client` becomes a per-registry object
+
+### ES2015 module cowpaths
+JavaScript almost has a standard module system. Once it has a module loader and support has landed in browsers, the JavaScript developer community will be able to consolidate on a single module syntax. The npm project has an opportunity to provide leadership here, and would be foolish not to take it.
