@@ -1,15 +1,16 @@
-# team focus for the week of 2015-07-08:
-## [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+# team focus
+## for the week of 2015-07-08:
+### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. Update this page (_finally_)
 2. Figure out how to make the CLI issue tracker dealable
 3. Make myself available to all the fine attendees of CascadiaJS
 
-## [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
+### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 1. Triage npm@3 bugs + features for this week
 2. DO them and release
 3. Continue working npm@3 issues
 
-## [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Help Stephanie set up Windows
 2. Work with registry team on team / access API
 
