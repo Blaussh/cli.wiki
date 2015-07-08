@@ -11,8 +11,7 @@
 3. Continue working npm@3 issues
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Help Stephanie set up Windows
-2. Work with registry team on team / access API
+1. Work with registry team on team / access API
 
 # Roadmap
 ## Goals
