@@ -30,6 +30,12 @@ Front-end developers accustomed to Bower expect npm to treat git and registry de
 - build lifecycle is applied to git dependencies before caching
 - semver range matching applied to git commitishes
 
+### Support new features on the primary npm registry
+The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
+- `npm access` / `npm team` supports editing user membership in organizations and teams, as well as granting access to packages
+- `npm registry` supports configuration for multiple registries
+- `npm adduser` and `npm login` are separate commands
+
 ### Front-end asset installer
 To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
 - add new install step for guaranteed flat install
@@ -41,6 +47,11 @@ npm users struggle to understand how to build native modules, and to figure out 
 - don't display build failures for `optionalDependencies`
 - improved presentation on build failures
 - remove dependency floating patches for npm for io.js
+
+### Improve npm performance
+Good performance is a feature. Bad performance is a bug. The new installer in `npm@3` is doing more, and so it's even more important to ensure that npm isn't doing unnecessary work, and is doing necessary work as efficiently as possible.
+- create a benchmark suite
+- profile benchmark suite and use that to populate the rest of this section
 
 ### Content-addressable cache
 Caching dependencies by their content hash will allow npm to be faster, consume less bandwidth, and support offline operation more naturally.
