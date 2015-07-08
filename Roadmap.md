@@ -1,16 +1,15 @@
-# Team focus
-## For the week of 2015-07-08:
-### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+# team focus for the week of 2015-07-08:
+## [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. Update this page (_finally_)
 2. Figure out how to make the CLI issue tracker dealable
 3. Make myself available to all the fine attendees of CascadiaJS
 
-### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
+## [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 1. Triage npm@3 bugs + features for this week
 2. DO them and release
 3. Continue working npm@3 issues
 
-### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+## [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Help Stephanie set up Windows
 2. Work with registry team on team / access API
 
@@ -48,6 +47,7 @@ npm users struggle to understand how to build native modules, and to figure out 
 - don't display build failures for `optionalDependencies`
 - improved presentation on build failures
 - remove dependency floating patches for npm for io.js
+- built-in support for precompiled dependencies
 
 ### Improve npm performance
 Good performance is a feature. Bad performance is a bug. The new installer in `npm@3` is doing more, and so it's even more important to ensure that npm isn't doing unnecessary work, and is doing necessary work as efficiently as possible.
@@ -70,6 +70,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - documentation makes fewer assumptions about user knowledge of POSIX
 - better information architecture in documentation
 - `npm doctor` for troubleshooting
+- `npm report` to streamline issue reporting
 - improved `npm ping`
 
 ### Revamped test suite
