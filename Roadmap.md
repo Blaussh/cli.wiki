@@ -12,7 +12,7 @@
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 0. Work with registry team on team / access API
-0. Review roadmap for potential and existing side projects
+0. Make sure lower-priority planned side projects are listed in roadmap for better visibility
 
 # Roadmap
 ## Goals
