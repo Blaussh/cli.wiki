@@ -1,7 +1,25 @@
+## team focus for the week of 2015-07-08:
+ 
+#### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+
+0. Update this page (_finally_)
+0. Figure out how to make the CLI issue tracker dealable
+0. Make myself available to all the fine attendees of CascadiaJS
+
+#### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
+
+1. Triage npm@3 bugs + features for this week
+2. DO them and release
+3. Continue working npm@3 issues
+
+#### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+
+0. Help Stephanie set up Windows
+0. Work with registry team on team / access API
+
 ## Overview
 
 The npm CLI has a few large projects in the pipeline for the short to medium term:
-
 
 2. npm cache rewrite
   1. make the cache content-addressable – shrinkwrap and other tools won't have to hit the network as often when installing
@@ -21,23 +39,3 @@ The npm CLI has a few large projects in the pipeline for the short to medium ter
 The CLI team ships features when they're ready. The above is a rough guess at the order in which these features will land, although the testing rewrite will probably be spread over a long period, and the team reserves the right to pick off and implement bits and pieces of the above as needs arise.
 
 A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
-
-### team focus for the week of 2015-06-15
- 
-#### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-
-1. The crowd at NodeConf has spoken: the upper part of this page has gotten out of date, and needs to be redone.
-2. Give some love to the issue tracker, which is still on fire.
-3. Deal with a couple of minor-impact but lingering security issues.
-
-#### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-
-1. Triage npm@3 bugs + features for this week
-2. DO them and release
-3. Continue working npm@3 issues
-
-#### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-
-0. Tackle [#8031](https://github.com/npm/npm/issues/8031)
-0. File issues for Windows test suite failures and tag them accordingly
-0. Fix [#8380](https://github.com/npm/npm/issues/8380)
