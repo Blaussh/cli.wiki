@@ -36,6 +36,12 @@ To be a good tool for web developers, npm needs to provide good tools for use in
 - consistent and repeatable conflict resolution strategy
 - hook to call out to front-end packaging tools (browserify, webpack, atomify)
 
+### Better native module build support
+npm users struggle to understand how to build native modules, and to figure out what to do when native modules fail to build.
+- don't display build failures for `optionalDependencies`
+- improved presentation on build failures
+- remove dependency floating patches for npm for io.js
+
 ### Content-addressable cache
 Caching dependencies by their content hash will allow npm to be faster, consume less bandwidth, and support offline operation more naturally.
 - package tarballs indexed by `shasum`
