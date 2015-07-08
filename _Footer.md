@@ -1,1 +1,1 @@
-<sub>npm likes that scarf – is it new?</sub>
+<sub>npm's got [that (n)pma](https://www.youtube.com/watch?v=YYjqY0Yg1kk)</sub>
