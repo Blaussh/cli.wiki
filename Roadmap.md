@@ -61,13 +61,15 @@ Caching dependencies by their content hash will allow npm to be faster, consume 
 - add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
 
 ### Usability assessment and UX overhaul
-npm's been around for a while now, and many of its underlying assumptions are now out of date.
+npm was written as a power tool for Node users. Its documentation and underlying assumptions are built around a deep well of POSIX knowledge. Its error messages presume users that are experienced Node developers. These assumptions made sense a few years ago, but as npm's audience has broadened, they've made npm harder to learn and harder to support.
 - assess overall usability and populate rest of this section
 - more actionable error messages
 - consistent use of error codes
 - iron out the lifecycle (i.e. resolve issues with prepublish on install)
 - documentation makes fewer assumptions about user knowledge of POSIX
 - better information architecture in documentation
+- `npm doctor` for troubleshooting
+- improved `npm ping`
 
 ### Revamped test suite
 The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
