@@ -1,5 +1,5 @@
-# team focus
-## for the week of 2015-07-08:
+# Team focus
+## For the week of 2015-07-08:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. Update this page (_finally_)
 2. Figure out how to make the CLI issue tracker dealable
