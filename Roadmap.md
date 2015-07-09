@@ -6,7 +6,7 @@
 3. Make myself available to all the fine attendees of CascadiaJS
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([Details](http://re-becca.org/2015/07/my-week-of-76-at-npm/))_
+_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-76-at-npm/))_
 
 1. Triage npm@3 bugs + features for this week
 2. DO them and release
