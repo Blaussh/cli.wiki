@@ -131,4 +131,4 @@ Either way, one of the duties of the release manager is to ensure that the stabl
 
 ## Release managers
 
-The current release manager is Forrest L Norvell / [@othiym23](https://github.com/othiym23), with assistance from Rebecca Turner / [@iarna](https://github.com/iarna).
+The current release managers are Forrest L Norvell / [@othiym23](https://github.com/othiym23), Rebecca Turner / [@iarna](https://github.com/iarna), and Kat Marchán / [@zkat](https://github.com/zkat).
