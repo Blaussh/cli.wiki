@@ -14,7 +14,7 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-76-at-npm
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 0. Work with registry team on team / access API
-0. Make sure lower-priority planned side projects are listed in roadmap for better visibility
+0. Fix [#8881](https://github.com/npm/npm/issues/8881), most likely by patching in support and then adding a deprecation warning
 
 # Tactical Roadmap
 
