@@ -24,7 +24,7 @@ The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
 For release the week of 7/13: 
 
-* [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules w/o a shrinkwrap. (Globals and locals w/ a shrinkwrap worked.)
+* [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules. (Globals and locals w/ a shrinkwrap worked.)
 * [v3.1.3](https://github.com/npm/npm/milestones/3.1.3) The regular release for the week of 7/13
 
 For release the week of 7/20:
