@@ -16,7 +16,21 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-76-at-npm
 0. Work with registry team on team / access API
 0. Make sure lower-priority planned side projects are listed in roadmap for better visibility
 
-# Roadmap
+# Tactical Roadmap
+
+## npm@3
+
+The immediate future of npm@3's beta can be tracked via milestones tagged to it.
+
+For release the week of 7/13: 
+
+* [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules w/o a shrinkwrap. (Globals and locals w/ a shrinkwrap worked.)
+* [v3.1.3](https://github.com/npm/npm/milestones/3.1.3) The regular release for the week of 7/13
+
+For release the week of 7/20:
+* [v3.1.4](https://github.com/npm/npm/milestones/3.1.4) Or maybe v3.2.0– tbd based on the semver characteristics of the things assigned to it.
+
+# Strategic Roadmap
 ## Goals
 - Consistency: when you run `npm install`, you'll get the same result every time, assuming your dependencies haven't changed. When you update `package.json` and push it, when your colleagues pull it down and run `npm install`, they get the same tree on disk that you did (again, assuming that no dependencies have been updated in the interim). `npm shrinkwrap` will do the same, only with stronger guarantees.
 - Robustness: npm does not crash inexplicably, and when it does fail, it gives clear, actionable feedback on what went wrong and what to do next. It handles edge cases gracefully, and as much as possible, avoids surprises.
