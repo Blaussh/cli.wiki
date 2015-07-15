@@ -1,9 +1,9 @@
 # Team focus
 ## For the week of 2015-07-13:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-1. Update this page (_finally_)
-2. Figure out how to make the CLI issue tracker dealable
-3. Make myself available to all the fine attendees of CascadiaJS
+1. finish updating the roadmap (which probably involves creating issues for a bunch of line items so the roadmap is tied to specific work items)
+2. pair with Kat on `npm team` and `npm access`
+3. reworking #cli-gh and the issue tracker in general to be less of a terrifying pain pipeline
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-npm/))_
