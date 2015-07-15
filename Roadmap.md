@@ -46,7 +46,7 @@ Front-end developers accustomed to Bower expect npm to treat git and registry de
 
 ### Support new features on the primary npm registry
 The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
-- [`#6418`](https://github.com/npm/npm/issues/6418): handle multiple packages exporting binaries in the same name
+- [`#6418`](https://github.com/npm/npm/issues/6418): handle multiple (scoped) packages exporting binaries in the same name
 - `npm access` / `npm team` supports editing user membership in organizations and teams, as well as granting access to packages
 - `npm registry` supports configuration for multiple registries
 - `npm adduser` and `npm login` are separate commands
@@ -91,6 +91,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - `npm doctor` for troubleshooting
 - `npm report` to streamline issue reporting
 - improved `npm ping`
+- [`#5999`](https://github.com/npm/npm/issues/5999): make out-of-date depdencies cause `npm outdated` to return non-zero
 
 ### Revamped test suite
 The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
