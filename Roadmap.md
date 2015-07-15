@@ -79,6 +79,8 @@ Caching dependencies by their content hash will allow npm to be faster, consume 
 - package metadata organized per registry
 - first-class offline support for `npm install`
 - add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
+- [`#3581`](https://github.com/npm/npm/issues/3581): Ensure that shrinkwrap file is written consistently.
+- Maybe also allow users to decide which fields are included in `npm-shrinkwrap.json`, e.g. not including (or maybe even rewriting) `resolved` tarballs.
 
 ### Usability assessment and UX overhaul
 npm was written as a power tool for Node users. Its documentation and underlying assumptions are built around a deep well of POSIX knowledge. Its error messages presume users that are experienced Node developers. These assumptions made sense a few years ago, but as npm's audience has broadened, they've made npm harder to learn and harder to support.
