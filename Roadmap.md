@@ -116,5 +116,9 @@ The current npm internal API and the architecture it supports make life difficul
 - `npm-installer` becomes a standalone package
 - `npm-registry-client` becomes a per-registry object
 
+### Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work
+We have a lot of top-level sections that deal with dependency handling, which makes it difficult to deal with new dependency types and also leads to a combinatorial explosion of types (e.g. how do we handle optional `devDependencies`?) that is difficult to read and difficult to explain.
+- [`#7864`](https://github.com/npm/npm/issues/7864): Support `optionalDevDependencies`.
+
 ### ES2015 module cowpaths
 JavaScript almost has a standard module system. Once it has a module loader and support has landed in browsers, the JavaScript developer community will be able to consolidate on a single module syntax. The npm project has an opportunity to provide leadership here, and would be foolish not to take it.
