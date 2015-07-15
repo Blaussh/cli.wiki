@@ -16,6 +16,7 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-np
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 0. Work with registry team on team / access API
 0. Fix [#8881](https://github.com/npm/npm/issues/8881), most likely by patching in support and then adding a deprecation warning
+0. Next 2.x release
 
 # Tactical Roadmap
 
