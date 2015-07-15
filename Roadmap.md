@@ -46,6 +46,7 @@ Front-end developers accustomed to Bower expect npm to treat git and registry de
 
 ### Support new features on the primary npm registry
 The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
+- [`#6418`](https://github.com/npm/npm/issues/6418): handle multiple packages exporting binaries in the same name
 - `npm access` / `npm team` supports editing user membership in organizations and teams, as well as granting access to packages
 - `npm registry` supports configuration for multiple registries
 - `npm adduser` and `npm login` are separate commands
