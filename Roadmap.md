@@ -7,30 +7,25 @@
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-npm/))_
-
 1. Working on the [v3.1.3](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.1.3+is%3Aissue) issues (as of this writing): [#8891](https://github.com/npm/npm/issues/8891) npm rm -g <module>  misbehaving if <module> was a symlink, [#8874](https://github.com/npm/npm/issues/8874) linking scoped modules fails, [#8812](https://github.com/npm/npm/issues/8812) improve progress bar, [#8701](https://github.com/npm/npm/issues/8701) improve permission validation on windows
 2. Triaging [v3.x](https://github.com/npm/npm/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3A3.x+is%3Aissue+) issues for [next week](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.1.4) (tentatively v3.1.4).
 3. Release and other issue support.
 
-
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-0. Work with registry team on team / access API
-0. Fix [#8881](https://github.com/npm/npm/issues/8881), most likely by patching in support and then adding a deprecation warning
-0. Next 2.x release
+1. Work with registry team on team / access API
+2. Fix [#8881](https://github.com/npm/npm/issues/8881), most likely by patching in support and then adding a deprecation warning
+3. Next 2.x release
 
 # Tactical Roadmap
-
 ## npm@3
-
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 7/13: 
-
-* [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules. (Globals and locals w/ a shrinkwrap worked.)
-* [v3.1.3](https://github.com/npm/npm/milestones/3.1.3) The regular release for the week of 7/13
+For release the week of 7/13:
+- [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules. (Globals and locals w/ a shrinkwrap worked.)
+- [v3.1.3](https://github.com/npm/npm/milestones/3.1.3) The regular release for the week of 7/13
 
 For release the week of 7/20:
-* [v3.1.4](https://github.com/npm/npm/milestones/3.1.4) Or maybe v3.2.0– tbd based on the semver characteristics of the things assigned to it.
+- [v3.1.4](https://github.com/npm/npm/milestones/3.1.4) Or maybe v3.2.0– tbd based on the semver characteristics of the things assigned to it.
 
 # Strategic Roadmap
 ## Goals
@@ -66,7 +61,11 @@ npm users struggle to understand how to build native modules, and to figure out 
 - don't display build failures for `optionalDependencies`
 - improved presentation on build failures
 - remove dependency floating patches for npm for io.js
-- built-in support for precompiled dependencies
+- [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
+
+### Integration with non-Node runtimes
+npm users want to install modules that depend on locally-installed binaries that aren't Node.
+- [`#7864`](https://github.com/npm/npm/issues/7864): binDependencies (for installing non-node runtimes)
 
 ### Improve npm performance
 Good performance is a feature. Bad performance is a bug. The new installer in `npm@3` is doing more, and so it's even more important to ensure that npm isn't doing unnecessary work, and is doing necessary work as efficiently as possible.
