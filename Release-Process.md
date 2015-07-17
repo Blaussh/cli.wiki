@@ -4,6 +4,7 @@ If you've never done a release you may want to start by looking at [Release Setu
 
 ## Before the release
 
+0. Create (or reuse) a `2.x-release` or `3.x-release` branch to merge all changes into before finally releasing it to the respective target branch (so you can rebase/rewrite/etc in a safe sandbox)
 1. Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps. If some are ready, see the [merging guidelines](https://github.com/npm/npm/wiki/merging-guidelines) on how we approach that.
 2. Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
 3. Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
@@ -12,8 +13,9 @@ If you've never done a release you may want to start by looking at [Release Setu
 
 npm has a weekly release schedule. The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
 
-1. The release manager ensures that all tests are passing for the branch. *(TBD: CI should take care of this for us.)*
+1. The release manager ensures that all tests are passing for the release branch. *(TBD: CI should take care of this for us.)*
 2. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes.
+0. The release manager merges all the changes into the respective target branch, from the release branch.
 3. The release manager runs [`npm version minor` or `npm version patch`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
 4. The release manager runs [`make publish`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L178-L183) on the branch. This:
     1. Ensures that the docs have been built correctly.
@@ -27,6 +29,8 @@ npm has a weekly release schedule. The release managers publish new releases eve
 9. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
 
     ```sh
+    git fetch --all
+    git reset --hard origin/master
     git push origin +master:deploy-staging
     git push origin +master:deploy-production
     ```
