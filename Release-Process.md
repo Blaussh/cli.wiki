@@ -24,7 +24,7 @@ npm has a weekly release schedule. The release managers publish new releases eve
 6. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
 7. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
 8. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
-9. Update the documentation from the [docs repo](https://github.com/npm/docs):
+9. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
 
     ```sh
     git push origin +master:deploy-staging
