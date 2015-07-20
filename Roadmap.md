@@ -7,6 +7,7 @@
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-720-at-npm/))_
+
 1. Triaging the weeks [v3.x](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x+is%3Aissue) issues into the up coming release buckets.
 2. Working on the [v3.2.0](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x-next+is%3Aissue) issues. See the tactical roadmap below for details.
 3. Creating the issues I've promised various folks in prior meetings and elsewhere.
