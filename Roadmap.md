@@ -1,9 +1,9 @@
 # Team focus
-## For the week of 2015-07-13:
+## For the week of 2015-07-20:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-1. finish updating the roadmap (which probably involves creating issues for a bunch of line items so the roadmap is tied to specific work items)
-2. pair with Kat on `npm team` and `npm access`
-3. reworking #cli-gh and the issue tracker in general to be less of a terrifying pain pipeline
+1. continue updating the roadmap to tie to actual issues and PRs
+2. discuss the possibility of getting `npm@1.4.29` into a new Node 0.10 release to deal with scoped package confusion
+3. confer with Node / io LTS teams and figure out the CLI’s role in supporting LTS / its own LTS plan
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-npm/))_
