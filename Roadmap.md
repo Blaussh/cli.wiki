@@ -6,10 +6,10 @@
 3. confer with Node / io LTS teams and figure out the CLI’s role in supporting LTS / its own LTS plan
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-npm/))_
-1. Working on the [v3.1.3](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.1.3+is%3Aissue) issues (as of this writing): [#8891](https://github.com/npm/npm/issues/8891) npm rm -g <module>  misbehaving if <module> was a symlink, [#8874](https://github.com/npm/npm/issues/8874) linking scoped modules fails, [#8812](https://github.com/npm/npm/issues/8812) improve progress bar, [#8701](https://github.com/npm/npm/issues/8701) improve permission validation on windows
-2. Triaging [v3.x](https://github.com/npm/npm/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3A3.x+is%3Aissue+) issues for [next week](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.1.4) (tentatively v3.1.4).
-3. Release and other issue support.
+_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-720-at-npm/))_
+1. Triaging the weeks [v3.x](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x+is%3Aissue) issues into the up coming release buckets.
+2. Working on the [v3.2.0](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x-next+is%3Aissue) issues. See the tactical roadmap below for details.
+3. Creating the issues I've promised various folks in prior meetings and elsewhere.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Work with registry team on team / access API
