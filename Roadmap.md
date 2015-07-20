@@ -20,12 +20,11 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-713-at-np
 ## npm@3
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 7/13:
-- [v3.1.2](https://github.com/npm/npm/milestones/3.1.2) An out of sequence patch due to v3.1.1 having been released unable to install local modules. (Globals and locals w/ a shrinkwrap worked.)
-- [v3.1.3](https://github.com/npm/npm/milestones/3.1.3) The regular release for the week of 7/13
-
 For release the week of 7/20:
-- [v3.1.4](https://github.com/npm/npm/milestones/3.1.4) Or maybe v3.2.0– tbd based on the semver characteristics of the things assigned to it.
+- [v3.2.0](https://github.com/npm/npm/milestones/3.x-next) [#8921](https://github.com/npm/npm/issues/8921) obey arch/os restrictions, [#8761](https://github.com/npm/npm/issues/8761) make sure publish output is clean, [#8706](https://github.com/npm/npm/issues/8706) start adding facilities to get better diagnostics from run away loops, [#8704](https://github.com/npm/npm/issues/8704) add option to disable progress bar, [#8637](https://github.com/npm/npm/issues/8637) don't allow modules to be directly installed in themselves.
+
+For release the week of 7/27:
+- [v3.2.1](https://github.com/npm/npm/milestones/3.x-next-next) is a bunch of smaller bug fixes. There'll be more I'm sure, plus the I fully expect [#8706](https://github.com/npm/npm/issues/8706) to carry over for a while.
 
 # Strategic Roadmap
 ## Goals
