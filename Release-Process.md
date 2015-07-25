@@ -47,6 +47,16 @@ npm has a weekly release schedule. The release managers publish new releases eve
 
 10. The release manager tweets about the new release!
 
+## Update the milestones
+
+_FRIDAY_
+
+1. Rename the _`x`.x-next_ milestone to the actual version number released
+2. Rename the _`x`.x-next-next_ milestone to _`x`.x-next_
+3. Create a new _`x`.x-next-next_ milestone with a due date two weeks out
+4. Go into this week's milestone and close and thank all of the issues / prs that landed this week. Move any that didn't land into the _`x`.x-next_ milestone
+5. Go to the [milestones](https://github.com/npm/npm/milestones) screen and close the now fully completed milestone for this week.
+
 ## upstreaming the releases to Node.js and io.js
 
 _FRIDAY_
