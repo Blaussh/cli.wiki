@@ -49,7 +49,7 @@ npm has a weekly release schedule. The release managers publish new releases eve
 
 ## upstreaming the releases to Node.js and io.js
 
-__FRIDAY__
+_FRIDAY_
 
 ### for Node.js
 
