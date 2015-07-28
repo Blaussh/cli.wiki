@@ -64,6 +64,11 @@ npm users struggle to understand how to build native modules, and to figure out 
 - remove dependency floating patches for npm for io.js
 - [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
 
+### Refinements to shrinkwrap
+
+- [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
+
+
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
 - [`#7864`](https://github.com/npm/npm/issues/7864): binDependencies (for installing non-node runtimes)
