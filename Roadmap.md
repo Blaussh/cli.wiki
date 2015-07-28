@@ -90,7 +90,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - iron out the lifecycle (i.e. resolve issues with prepublish on install)
 - documentation makes fewer assumptions about user knowledge of POSIX
 - better information architecture in documentation
-- `npm doctor` for troubleshooting
+- [#6756](https://github.com/npm/npm/issues/6756) `npm doctor` for troubleshooting
 - `npm report` to streamline issue reporting
 - improved `npm ping`
 - [`#5999`](https://github.com/npm/npm/issues/5999): make out-of-date depdencies cause `npm outdated` to return non-zero
