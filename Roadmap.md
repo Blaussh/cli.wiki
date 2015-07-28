@@ -95,6 +95,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - improved `npm ping`
 - [`#5999`](https://github.com/npm/npm/issues/5999): make out-of-date depdencies cause `npm outdated` to return non-zero
 - [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
+- [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
 
 ### Revamped test suite
 The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
