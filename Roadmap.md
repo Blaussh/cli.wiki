@@ -6,11 +6,13 @@
 3. confer with Node / io LTS teams and figure out the CLI’s role in supporting LTS / its own LTS plan
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-720-at-npm/))_
+_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-npm/))_
 
-1. Triaging the weeks [v3.x](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x+is%3Aissue) issues into the up coming release buckets.
-2. Working on the [v3.2.0](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x-next+is%3Aissue) issues. See the tactical roadmap below for details.
-3. Creating the issues I've promised various folks in prior meetings and elsewhere.
+1. Triaging [v3.x](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x+is%3Aissue) issues for next weeks release
+2. Completing [this weeks](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x-next+is%3Aissue) issues. (This has gotten its way up to 9 items, so I may be reconsidering some of them. =D
+3. File an issue on npm/issue-tracker to discuss how `npm ls` should work
+4. Make an issue to track discussion of how deprecation warnings are handled
+
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Work with registry team on team / access API
@@ -21,11 +23,11 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-720-at-np
 ## npm@3
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 7/20:
-- [v3.2.0](https://github.com/npm/npm/milestones/3.x-next) [#8921](https://github.com/npm/npm/issues/8921) obey arch/os restrictions, [#8761](https://github.com/npm/npm/issues/8761) make sure publish output is clean, [#8706](https://github.com/npm/npm/issues/8706) start adding facilities to get better diagnostics from run away loops, [#8704](https://github.com/npm/npm/issues/8704) add option to disable progress bar, [#8637](https://github.com/npm/npm/issues/8637) don't allow modules to be directly installed in themselves.
-
 For release the week of 7/27:
-- [v3.2.1](https://github.com/npm/npm/milestones/3.x-next-next) is a bunch of smaller bug fixes. There'll be more I'm sure, plus the I fully expect [#8706](https://github.com/npm/npm/issues/8706) to carry over for a while.
+- [v3.2.1](https://github.com/npm/npm/milestones/3.x-next) is a bunch of smaller bug fixes. There'll be more I'm sure, plus the I fully expect [#8706](https://github.com/npm/npm/issues/8706) to carry over for a while.
+
+For release the week of 8/3:
+- [v3.2.2](https://github.com/npm/npm/milestones/3.x-next) _(to be summarized)_
 
 # Strategic Roadmap
 ## Goals
