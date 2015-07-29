@@ -1,5 +1,5 @@
 # Team focus
-## For the week of 2015-07-20:
+## For the week of 2015-07-27:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. continue updating the roadmap to tie to actual issues and PRs
 2. discuss the possibility of getting `npm@1.4.29` into a new Node 0.10 release to deal with scoped package confusion
