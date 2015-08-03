@@ -27,7 +27,7 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-np
 3. Next 2.x release
 
 # Tactical Roadmap
-## npm@3
+## `npm@3`
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
 For release the week of 7/27:
@@ -35,6 +35,9 @@ For release the week of 7/27:
 
 For release the week of 8/3:
 - [v3.2.2](https://github.com/npm/npm/milestones/3.x-next) _(to be summarized)_
+
+## `npm@2`
+The `npm@2` release series has been relatively quiet over the last few weeks as work proceeds on CLI support for the upcoming team and organization support on the primary npm registry.
 
 # Strategic Roadmap
 ## Goals
