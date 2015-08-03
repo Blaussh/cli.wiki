@@ -22,9 +22,11 @@ _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-np
 
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Work with registry team on team / access API
-2. Fix [#8881](https://github.com/npm/npm/issues/8881), most likely by patching in support and then adding a deprecation warning
-3. Next 2.x release
+0. Finish up Orgs/Teams API
+0. Finish up tests for [#8841](https://github.com/npm/npm/issues/8841)
+0. Next 2.x release
+0. Go to [WaffleJS](https://wafflejs.com/)
+0. Go to Node.js contributor summit (Thursday/Friday)
 
 # Tactical Roadmap
 ## `npm@3`
