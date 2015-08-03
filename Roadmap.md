@@ -1,9 +1,16 @@
 # Team focus
-## For the week of 2015-07-27:
+## For the week of 2015-08-03:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-1. continue updating the roadmap to tie to actual issues and PRs
-2. discuss the possibility of getting `npm@1.4.29` into a new Node 0.10 release to deal with scoped package confusion
-3. confer with Node / io LTS teams and figure out the CLI’s role in supporting LTS / its own LTS plan
+1. attend the Node.js / io.js [contributor summit](https://github.com/nodejs/summit/issues/1) at Mozilla SF Thu-Fri
+3. take my hacked-up solution for not sending incorrect headers to GitHub servers and push it into a branch, and either fix it or hand it to kat to fix
+4. convert PRs [`#2999`](http://github.com/npm/npm/pull/2999), [`#5610`](http://github.com/npm/npm/pull/5610), [`#6744`](http://github.com/npm/npm/pull/6744), [`#7611`](http://github.com/npm/npm/pull/7611), and [`#7627`](http://github.com/npm/npm/pull/7627) to roadmap items and closed them out (due to staleness)
+5. add section to road map for trust and provenance for packages
+6. file `npm/registry-relational` (internal registry component) feature request for ability to do ad hoc reports on package.json metadata to analyze usage patterns
+7. schedule an `npm@3` prepostmortem
+8. file an issue to prioritize releasing `npm@1.4.29`, erroring on attempts to install scoped packages
+9. negotiate a new release of Node 0.10 containing `npm@1.4.29` when it lands
+10. spec out splitting apart unit / integration / integration + network tests + defining what a useful CI test suite is
+11. spec out using containers to create a baseline environment for benchmarking and performance testing
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-npm/))_
