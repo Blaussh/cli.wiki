@@ -3,7 +3,7 @@
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. attend the Node.js / io.js [contributor summit](https://github.com/nodejs/summit/issues/1) at Mozilla SF Thu-Fri
 3. take my hacked-up solution for not sending incorrect headers to GitHub servers and push it into a branch, and either fix it or hand it to kat to fix
-4. convert PRs [`#2999`](http://github.com/npm/npm/pull/2999), [`#5610`](http://github.com/npm/npm/pull/5610), [`#6744`](http://github.com/npm/npm/pull/6744), [`#7611`](http://github.com/npm/npm/pull/7611), and [`#7627`](http://github.com/npm/npm/pull/7627) to roadmap items and closed them out (due to staleness)
+4. convert PRs [`#2999`](http://github.com/npm/npm/pull/2999), [`#5610`](http://github.com/npm/npm/pull/5610), [`#6744`](http://github.com/npm/npm/pull/6744), [`#7611`](http://github.com/npm/npm/pull/7611), and [`#7627`](http://github.com/npm/npm/pull/7627) to road map items and close them out (due to staleness)
 5. add section to road map for trust and provenance for packages
 6. file `npm/registry-relational` (internal registry component) feature request for ability to do ad hoc reports on package.json metadata to analyze usage patterns
 7. schedule an `npm@3` prepostmortem
