@@ -116,6 +116,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
 - [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
 - [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
+- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish. Add output of the manifest to `npm pack -l`.
 
 ### Revamped test suite
 The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
