@@ -77,9 +77,9 @@ npm users struggle to understand how to build native modules, and to figure out 
 - improved presentation on build failures
 - remove dependency floating patches for npm for io.js
 - [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
+- [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
 
 ### Refinements to shrinkwrap
-
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
 
 
@@ -127,8 +127,9 @@ The team and project collaborators need to feel more confident in npm's quality 
 - tests separated into unit, functional (network-free), function (networked), and integration categories
 - improved integration with Node.js / io.js `test-ci` tasks
 
-### Standalone Windows installer
-Front-end developers and users in corporate environments are often unfamiliar with Node and npm, and just want a working installer for tooling.
+### Improved Windows integration
+- standalone installer: Front-end developers and users in corporate environments are often unfamiliar with Node and npm, and just want a working installer for tooling.
+- [`#6413`](https://github.com/npm/npm/issues/6413) Upgrading npm on Windows should not cause it to start putting packages in a new and bad place.
 
 ### Decomposed and decoupled internal APIs
 The current npm internal API and the architecture it supports make life difficult for other tools that want to use bits of npm's functionality themselves. It also makes testing npm unnecessarily difficult.
