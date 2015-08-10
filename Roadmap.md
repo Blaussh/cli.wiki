@@ -13,7 +13,7 @@
 11. spec out using containers to create a baseline environment for benchmarking and performance testing
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-npm/))_
+_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-npm/))_
 
 1. Writing tests for [#9198](https://github.com/npm/npm/pull/9198) and summary of current behavior of `gently-rm`
 2. Symlink cycles need to stop exploding npm@3 [#9223](https://github.com/npm/npm/issues/9223)
