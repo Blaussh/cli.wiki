@@ -32,11 +32,11 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-np
 ## `npm@3`
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 7/27:
-- [v3.2.1](https://github.com/npm/npm/milestones/3.x-next) is a bunch of smaller bug fixes. There'll be more I'm sure, plus the I fully expect [#8706](https://github.com/npm/npm/issues/8706) to carry over for a while.
+For release the week of 8/10:
+- [v3.2.3](https://github.com/npm/npm/milestones/3.x-next) _(tb summarized)
 
 For release the week of 8/3:
-- [v3.2.2](https://github.com/npm/npm/milestones/3.x-next) _(to be summarized)_
+- [v3.2.4](https://github.com/npm/npm/milestones/3.x-next-next) _(triage tbd)_
 
 ## `npm@2`
 The `npm@2` release series has been relatively quiet over the last few weeks as work proceeds on CLI support for the upcoming team and organization support on the primary npm registry.
