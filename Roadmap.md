@@ -20,6 +20,9 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-np
 3. Let's extract npm@3's tree post-processor for use by npm-init [#8176](https://github.com/npm/npm/issues/8716)
 4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
 
+_Next weeks 1-2-3:_
+
+1. To be filled in as we add stuff to this list
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 0. Finish up Orgs/Teams API
