@@ -1,5 +1,5 @@
 # Team focus
-## For the week of 2015-08-03:
+## For the week of 2015-08-10:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 1. attend the Node.js / io.js [contributor summit](https://github.com/nodejs/summit/issues/1) at Mozilla SF Thu-Fri
 3. take my hacked-up solution for not sending incorrect headers to GitHub servers and push it into a branch, and either fix it or hand it to kat to fix
@@ -15,10 +15,10 @@
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/07/my-week-of-727-at-npm/))_
 
-1. Triaging [v3.x](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x+is%3Aissue) issues for next weeks release
-2. Completing [this weeks](https://github.com/npm/npm/issues?q=is%3Aopen+milestone%3A3.x-next+is%3Aissue) issues. (This has gotten its way up to 9 items, so I may be reconsidering some of them. =D
-3. File an issue on npm/issue-tracker to discuss how `npm ls` should work
-4. Make an issue to track discussion of how deprecation warnings are handled
+1. Writing tests for [#9198](https://github.com/npm/npm/pull/9198) and summary of current behavior of `gently-rm`
+2. Symlink cycles need to stop exploding npm@3 [#9223](https://github.com/npm/npm/issues/9223)
+3. Let's extract npm@3's tree post-processor for use by npm-init [#8176](https://github.com/npm/npm/issues/8716)
+4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
 
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
