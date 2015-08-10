@@ -25,11 +25,9 @@ _Next weeks 1-2-3:_
 1. To be filled in as we add stuff to this list
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-0. Finish up Orgs/Teams API
-0. Finish up tests for [#8841](https://github.com/npm/npm/issues/8841)
-0. Next 2.x release
-0. Go to [WaffleJS](https://wafflejs.com/)
-0. Go to Node.js contributor summit (Thursday/Friday)
+0. Wrap up manpages, tests, and completions for Teens & Orcs
+0. Sit w/ npm support team to write usage docs
+0. Release new npm version with Teens and Orcs support.
 
 # Tactical Roadmap
 ## `npm@3`
