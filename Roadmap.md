@@ -2,28 +2,26 @@
 ## For the week of 2015-08-10:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
-  - create `next` and `after` buckets to add to the tactical road map
-  - convert PRs #2999, #5610, #6744, #7611, #7627 to roadmap items and close them out (due to staleness)
-  - break areas of focus out to separate pages with a list from `/Roadmap`
-  - create an issue label for each area of focus
-  - attach label to issues (creating issues for each label)
+- create `next` and `after` buckets to add to the tactical road map
+- convert PRs #2999, #5610, #6744, #7611, #7627 to roadmap items and close them out (due to staleness)
+- break areas of focus out to separate pages with a list from `/Roadmap`
+- create an issue label for each area of focus
+- attach label to issues (creating issues for each label)
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-npm/))_
-
 1. Writing tests for [#9198](https://github.com/npm/npm/pull/9198) and summary of current behavior of `gently-rm`
 2. Symlink cycles need to stop exploding npm@3 [#9223](https://github.com/npm/npm/issues/9223)
 3. Let's extract npm@3's tree post-processor for use by npm-init [#8176](https://github.com/npm/npm/issues/8716)
 4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
 
 _Next weeks 1-2-3:_
-
 1. To be filled in as we add stuff to this list
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-0. Wrap up manpages, tests, and completions for Teens & Orcs
-0. Sit w/ npm support team to write usage docs
-0. Release new npm version with Teens and Orcs support.
+1. Wrap up manpages, tests, and completions for Teens & Orcs
+2. Sit w/ npm support team to write usage docs
+3. Release new npm version with Teens and Orcs support.
 
 # Tactical Roadmap
 ## `npm@3`
@@ -46,8 +44,6 @@ The `npm@2` release series has been relatively quiet over the last few weeks as 
 
 ## Overview
 The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
-
-A sense of the team's tactical orientation can be seen by looking at the [`next-patch`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-patch), [`next-minor`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-minor), and [`next-major`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Anext-major) labels on the issue tracker. Those labels are aspirational expressions of intent, not commitments. They mean that one or more team members has agreed that those issues should be addressed as soon as is practicable. Issues are assigned to each label by likely semver impact, and not by urgency or priority.
 
 ## Areas of focus
 ### Treat git dependencies like registry dependencies
@@ -113,7 +109,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
 - [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
 - [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
-- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish. Add output of the manifest to `npm pack -l`.
+- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish. Add output of the manifest to`npm pack -l`.
 - [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
 - [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
 
