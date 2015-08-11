@@ -15,7 +15,7 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-np
 3. Let's extract npm@3's tree post-processor for use by npm-init [#8176](https://github.com/npm/npm/issues/8716)
 4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
 
-_Next weeks 1-2-3:_
+_Next week's 1-2-3:_
 1. To be filled in as we add stuff to this list
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
@@ -73,8 +73,14 @@ npm users struggle to understand how to build native modules, and to figure out 
 - [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
 - [`#8411`](https://github.com/npm/npm/issues/8411): don't rename gypfiles `binding.gyp` when packing
 
-### Refinements to shrinkwrap
+### Refinements to shrinkwrap and `bundledDependencies`
+When an application is ready for deployment, or when a library with many dependencies (like Hapi) is published for downstream use, it's often useful to take more control over dependency versioning than is available when using semver ranges, even with helpful shortcuts like `^` or `~` involved.
+
+The two ways to handle this right now are shrinkwrap and `bundledDependencies`. Both have been improved in `npm@3`, but both still have rough patches, and it's not clear where the division of responsibilities is between them.
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
+
+### Simplify working with `package.json`
+- [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
 
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
@@ -109,7 +115,7 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
 - [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
 - [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
-- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish. Add output of the manifest to`npm pack -l`.
+- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish`. Add output of the manifest to `npm pack -l`.
 - [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
 - [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
 
