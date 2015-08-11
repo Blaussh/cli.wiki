@@ -30,9 +30,9 @@ _Next weeks 1-2-3:_
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
 For release the week of 8/10:
-- [v3.2.3](https://github.com/npm/npm/milestones/3.x-next) _(tb summarized)
+- [v3.2.3](https://github.com/npm/npm/milestones/3.x-next) _(tb summarized)_
 
-For release the week of 8/3:
+For release the week of 8/17:
 - [v3.2.4](https://github.com/npm/npm/milestones/3.x-next-next) _(triage tbd)_
 
 ## `npm@2`
@@ -75,10 +75,10 @@ npm users struggle to understand how to build native modules, and to figure out 
 - remove dependency floating patches for npm for io.js
 - [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
 - [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
+- [`#8411`](https://github.com/npm/npm/issues/8411): don't rename gypfiles `binding.gyp` when packing
 
 ### Refinements to shrinkwrap
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
-
 
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
@@ -114,6 +114,13 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
 - [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
 - [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish. Add output of the manifest to `npm pack -l`.
+- [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
+- [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
+
+### Linting
+description TK
+- [`#8339`](https://github.com/npm/npm/issues/8339): warn when package size is over a given size
+- [`#7269`](https://github.com/npm/npm/issues/7269): warn on unpublishable name
 
 ### Revamped test suite
 The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
@@ -137,6 +144,7 @@ The current npm internal API and the architecture it supports make life difficul
 - `npm-cache` becomes a standalone package
 - `npm-installer` becomes a standalone package
 - `npm-registry-client` becomes a per-registry object
+- [`#8091`](https://github.com/npm/npm/issues/8091): only print the `run-script` banner to TTYs
 
 ### Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work
 We have a lot of top-level sections that deal with dependency handling, which makes it difficult to deal with new dependency types and also leads to a combinatorial explosion of types (e.g. how do we handle optional `devDependencies`?) that is difficult to read and difficult to explain.
@@ -144,3 +152,7 @@ We have a lot of top-level sections that deal with dependency handling, which ma
 
 ### ES2015 module cowpaths
 JavaScript almost has a standard module system. Once it has a module loader and support has landed in browsers, the JavaScript developer community will be able to consolidate on a single module syntax. The npm project has an opportunity to provide leadership here, and would be foolish not to take it.
+
+### Significant defects
+Some bugs are big enough to fix and important enough that they belong in here.
+- [`#6855`](https://github.com/npm/npm/issues/6855): Clean out `$TMPDIR` after installs.
