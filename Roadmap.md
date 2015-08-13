@@ -79,6 +79,10 @@ When an application is ready for deployment, or when a library with many depende
 The two ways to handle this right now are shrinkwrap and `bundledDependencies`. Both have been improved in `npm@3`, but both still have rough patches, and it's not clear where the division of responsibilities is between them.
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
 
+### Refinements to `npm link` / `npm install --link` and local dependencies
+Linking packages under development and local dependencies are two different ways for developers to work on multiple packages simultaneously.
+- Support converting a linked module into a local module, and vice versa.
+
 ### Simplify working with `package.json`
 - [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
 
@@ -118,6 +122,9 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish`. Add output of the manifest to `npm pack -l`.
 - [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
 - [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
+- [`#6350`](https://github.com/npm/npm/issues/6350): always write a full `npm-debug.log`
+- [`#6274`](https://github.com/npm/npm/issues/6274): remove `npm tag` in `npm@4.x`
+- [`#6053`](https://github.com/npm/npm/issues/6053): `npm-exec` for the love of god, Montresor!
 
 ### Linting
 description TK
