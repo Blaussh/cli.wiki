@@ -100,7 +100,7 @@ Good performance is a feature. Bad performance is a bug. The new installer in `n
 ### Content-addressable cache
 Caching dependencies by their content hash will allow npm to be faster, consume less bandwidth, and support offline operation more naturally.
 - package tarballs indexed by `shasum`
-- package metadata organized per registry
+- [`#5610`](https://github.com/npm/npm/pull/5610): package metadata organized per registry
 - first-class offline support for `npm install`
 - add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
 - [`#3581`](https://github.com/npm/npm/issues/3581): Ensure that shrinkwrap file is written consistently.
