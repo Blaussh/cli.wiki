@@ -86,6 +86,7 @@ Linking packages under development and local dependencies are two different ways
 
 ### Simplify working with `package.json`
 - [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
+- [`#9270`](https://github.com/npm/npm/issues/9270): better support for custom `npm init` wizards
 
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
