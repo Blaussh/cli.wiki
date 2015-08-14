@@ -258,7 +258,7 @@ If this does not fix the problem, then you may have an SSL-intercepting proxy.
 
 ### SSL-intercepting proxy
 
-Unsolved. See 
+Unsolved. See https://github.com/npm/npm/issues/9282
 
 ### Not found / Server error
 
