@@ -106,16 +106,21 @@ Caching dependencies by their content hash will allow npm to be faster, consume 
 - [`#3581`](https://github.com/npm/npm/issues/3581): Ensure that shrinkwrap file is written consistently.
 - Maybe also allow users to decide which fields are included in `npm-shrinkwrap.json`, e.g. not including (or maybe even rewriting) `resolved` tarballs.
 
+### Supportability
+- [`#6744`](https://github.com/npm/npm/pull/6744): put `npm-debug.log` into the cache, instead of the current working directory
+- [`#6350`](https://github.com/npm/npm/issues/6350): always write a full `npm-debug.log`
+- [`#7611`](https://github.com/npm/npm/pull/7611): `npm report` to streamline issue reporting
+- [`#6756`](https://github.com/npm/npm/issues/6756): `npm doctor` for troubleshooting
+- [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
+- more actionable error messages
+- consistent use of error codes
+
 ### Usability assessment and UX overhaul
 npm was written as a power tool for Node users. Its documentation and underlying assumptions are built around a deep well of POSIX knowledge. Its error messages presume users that are experienced Node developers. These assumptions made sense a few years ago, but as npm's audience has broadened, they've made npm harder to learn and harder to support.
 - assess overall usability and populate rest of this section
-- more actionable error messages
-- consistent use of error codes
 - iron out the lifecycle (i.e. resolve issues with prepublish on install)
 - documentation makes fewer assumptions about user knowledge of POSIX
 - better information architecture in documentation
-- [#6756](https://github.com/npm/npm/issues/6756) `npm doctor` for troubleshooting
-- `npm report` to streamline issue reporting
 - improved `npm ping`
 - [`#5999`](https://github.com/npm/npm/issues/5999): make out-of-date depdencies cause `npm outdated` to return non-zero
 - [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
@@ -123,8 +128,6 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
 - [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish`. Add output of the manifest to `npm pack -l`.
 - [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
-- [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
-- [`#6350`](https://github.com/npm/npm/issues/6350): always write a full `npm-debug.log`
 - [`#6274`](https://github.com/npm/npm/issues/6274): remove `npm tag` in `npm@4.x`
 - [`#6053`](https://github.com/npm/npm/issues/6053): `npm-exec` for the love of god, Montresor!
 
