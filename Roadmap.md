@@ -128,6 +128,9 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#6274`](https://github.com/npm/npm/issues/6274): remove `npm tag` in `npm@4.x`
 - [`#6053`](https://github.com/npm/npm/issues/6053): `npm-exec` for the love of god, Montresor!
 
+### Trust and provenance
+The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.
+
 ### Linting
 description TK
 - [`#8339`](https://github.com/npm/npm/issues/8339): warn when package size is over a given size
