@@ -335,3 +335,4 @@ See <https://github.com/npm/npm/issues/7590> for more about this unusual problem
 ### Other
 
 * Some strange issues can be resolved by simply running `npm cache clean` and trying again.
+* If you are having trouble with `npm install`, use the `-verbose` option to have more details.
