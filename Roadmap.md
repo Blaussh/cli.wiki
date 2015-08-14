@@ -16,7 +16,7 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-np
 4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
 
 _Next week's 1-2-3:_
-1. To be filled in as we add stuff to this list
+1. Comment on [#9227](https://github.com/npm/npm/pull/9227) and [#9240](https://github.com/npm/npm/pull/9240)
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Wrap up manpages, tests, and completions for Teens & Orcs
