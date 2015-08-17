@@ -1,5 +1,5 @@
 # Team focus
-## For the week of 2015-08-10:
+## For the week of 2015-08-17:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
 - create `next` and `after` buckets to add to the tactical road map
