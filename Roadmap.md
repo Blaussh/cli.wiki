@@ -9,14 +9,18 @@ get this page functional:
 - attach label to issues (creating issues for each label)
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-810-at-npm/))_
-1. Writing tests for [#9198](https://github.com/npm/npm/pull/9198) and summary of current behavior of `gently-rm`
-2. Symlink cycles need to stop exploding npm@3 [#9223](https://github.com/npm/npm/issues/9223)
-3. Let's extract npm@3's tree post-processor for use by npm-init [#8176](https://github.com/npm/npm/issues/8716)
-4. Plus some misc small things– accepting a patch, renaming a label, triaging next week.
+_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-817-at-npm/))_
+
+1. Comment on [#9227](https://github.com/npm/npm/pull/9227) and [#9240](https://github.com/npm/npm/pull/9240)
+2. Fix the Travis builds for 3.x
+3. Fix `npm --update` [#9095](https://github.com/npm/npm/issues/9095)
+4. Make install order even more consistent ([#8995](https://github.com/npm/npm/issues/8995), [#9274](https://github.com/npm/npm/pull/9274))
+5. `package.bin` can be a scalar in addition to an array and npm@3 needs to not crash when it is [#9187](https://github.com/npm/npm/issues/9187)
+6. `npm install x` w/o a `package.json` doesn't include `x` in the output. `npm ls` after one of these installs doesn't get the logical tree. Maybe some other things. Fix these! [#9113](https://github.com/npm/npm/issues/9113)
 
 _Next week's 1-2-3:_
-1. Comment on [#9227](https://github.com/npm/npm/pull/9227) and [#9240](https://github.com/npm/npm/pull/9240)
+Short week! I'm starting a drive across country!!
+1. Put together some basic benchmarks for ongoing performance monitoring.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Wrap up manpages, tests, and completions for Teens & Orcs
@@ -27,11 +31,11 @@ _Next week's 1-2-3:_
 ## `npm@3`
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 8/10:
-- [v3.2.3](https://github.com/npm/npm/milestones/3.x-next) _(tb summarized)_
-
 For release the week of 8/17:
-- [v3.2.4](https://github.com/npm/npm/milestones/3.x-next-next) _(triage tbd)_
+- [v3.3.1](https://github.com/npm/npm/milestones/3.x-next)
+
+For release of the week of 8/24:
+- [v3.3.2](https://github.com/npm/npm/milestones/3.x-next-next) Maybe tie a bow on the last of our blockers? Maybe? Maybe?
 
 ## `npm@2`
 The `npm@2` release series has been relatively quiet over the last few weeks as work proceeds on CLI support for the upcoming team and organization support on the primary npm registry.
