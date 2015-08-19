@@ -116,6 +116,7 @@ Caching dependencies by their content hash will allow npm to be faster, consume 
 - [`#7611`](https://github.com/npm/npm/pull/7611): `npm report` to streamline issue reporting
 - [`#6756`](https://github.com/npm/npm/issues/6756): `npm doctor` for troubleshooting
 - [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
+- [`#9342`](https://github.com/npm/npm/issues/9342): add Fastly POP code and IP address to `npm ping` output
 - more actionable error messages
 - consistent use of error codes
 
@@ -176,4 +177,5 @@ JavaScript almost has a standard module system. Once it has a module loader and 
 
 ### Significant defects
 Some bugs are big enough to fix and important enough that they belong in here.
+- [`#5082`](https://github.com/npm/npm/issues/5082): npm loses `index.js` on publish sometimes, for reasons known only to the spirit world.
 - [`#6855`](https://github.com/npm/npm/issues/6855): Clean out `$TMPDIR` after installs.
