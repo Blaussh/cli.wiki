@@ -23,9 +23,8 @@ Short week! I'm starting a drive across country!!
 1. Put together some basic benchmarks for ongoing performance monitoring.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Wrap up manpages, tests, and completions for Teens & Orcs
-2. Sit w/ npm support team to write usage docs
-3. Release new npm version with Teens and Orcs support.
+1. Finish up testing and fixing [#8841](https://github.com/npm/npm/pulls/8841)
+2. Work with other teams on fixing Teens and Orcs things
 
 # Tactical Roadmap
 ## `npm@3`
