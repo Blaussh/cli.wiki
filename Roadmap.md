@@ -77,6 +77,9 @@ npm users struggle to understand how to build native modules, and to figure out 
 - [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
 - [`#8411`](https://github.com/npm/npm/issues/8411): don't rename gypfiles `binding.gyp` when packing
 
+### `npm search` is a pile of smoldering debris
+- [`#6016`](https://github.com/npm/npm/issues/6016): `npm search` blows up on resource-constrained machines
+
 ### Refinements to shrinkwrap and `bundledDependencies`
 When an application is ready for deployment, or when a library with many dependencies (like Hapi) is published for downstream use, it's often useful to take more control over dependency versioning than is available when using semver ranges, even with helpful shortcuts like `^` or `~` involved.
 
