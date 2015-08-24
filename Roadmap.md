@@ -2,15 +2,15 @@
 ## For the week of 2015-08-17:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
-- create `next` and `after` buckets to add to the tactical road map
-- convert PRs #2999, #5610, #6744, #7611, #7627 to roadmap items and close them out (due to staleness)
-- break areas of focus out to separate pages with a list from `/Roadmap`
-- create an issue label for each area of focus
-- attach label to issues (creating issues for each label)
+1. Get npm dependencies passing reliably under Travis.
+2. Handle this week's `npm@3` release, because [@iarna](https://github.com/iarna) will be on the road.
+3. Create `next` and `after` buckets to add to the tactical road map.
+4. Break areas of focus out to separate pages with a list from `/Roadmap`.
+5. Create an issue label for each area of focus.
+6. Attach label to issues (creating issues for each label).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-817-at-npm/))_
-
 1. Comment on [#9227](https://github.com/npm/npm/pull/9227) and [#9240](https://github.com/npm/npm/pull/9240)
 2. Fix the Travis builds for 3.x
 3. Fix `npm --update` [#9095](https://github.com/npm/npm/issues/9095)
@@ -18,9 +18,7 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-817-at-np
 5. `package.bin` can be a scalar in addition to an array and npm@3 needs to not crash when it is [#9187](https://github.com/npm/npm/issues/9187)
 6. `npm install x` w/o a `package.json` doesn't include `x` in the output. `npm ls` after one of these installs doesn't get the logical tree. Maybe some other things. Fix these! [#9113](https://github.com/npm/npm/issues/9113)
 
-_Next week's 1-2-3:_
-Short week! I'm starting a drive across country!!
-
+_Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
 1. Put together some basic benchmarks for ongoing performance monitoring.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
