@@ -20,6 +20,7 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-817-at-np
 
 _Next week's 1-2-3:_
 Short week! I'm starting a drive across country!!
+
 1. Put together some basic benchmarks for ongoing performance monitoring.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
