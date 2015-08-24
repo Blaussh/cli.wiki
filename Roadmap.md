@@ -179,6 +179,10 @@ We have a lot of top-level sections that deal with dependency handling, which ma
 ### ES2015 module cowpaths
 JavaScript almost has a standard module system. Once it has a module loader and support has landed in browsers, the JavaScript developer community will be able to consolidate on a single module syntax. The npm project has an opportunity to provide leadership here, and would be foolish not to take it.
 
+### Footguns
+There's no reason for these issues to exist. Either they're glaring usability faults, or they're issues that are easy to trigger and hard to spot.
+- [`#8784`](https://github.com/npm/npm/issues/8784): Space between `npm unpublish package @version` causes a very bad thing to happen
+
 ### Significant defects
 Some bugs are big enough to fix and important enough that they belong in here.
 - [`#5082`](https://github.com/npm/npm/issues/5082): npm loses `index.js` on publish sometimes, for reasons known only to the spirit world.
