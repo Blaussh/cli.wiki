@@ -91,6 +91,7 @@ Linking packages under development and local dependencies are two different ways
 - Support converting a linked module into a local module, and vice versa.
 
 ### Simplify working with `package.json`
+- [`#3995`](https://github.com/npm/npm/issues/3995): add a way to manipulate dependencies from the command line
 - [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
 - [`#9270`](https://github.com/npm/npm/issues/9270): better support for custom `npm init` wizards
 
@@ -109,6 +110,7 @@ Caching dependencies by their content hash will allow npm to be faster, consume 
 - [`#5610`](https://github.com/npm/npm/pull/5610): package metadata organized per registry
 - first-class offline support for `npm install`
 - add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
+- [`#3141`](https://github.com/npm/npm/issues/3141): cause install to error when installed package no longer matches shasum in shrinkwrap
 - [`#3581`](https://github.com/npm/npm/issues/3581): Ensure that shrinkwrap file is written consistently.
 - Maybe also allow users to decide which fields are included in `npm-shrinkwrap.json`, e.g. not including (or maybe even rewriting) `resolved` tarballs.
 
