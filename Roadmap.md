@@ -59,7 +59,7 @@ The npm registry and www teams are adding a bunch of interesting and useful new 
 - [`#6418`](https://github.com/npm/npm/issues/6418): handle multiple (scoped) packages exporting binaries in the same name
 - `npm access` / `npm team` supports editing user membership in organizations and teams, as well as granting access to packages
 - `npm registry` supports configuration for multiple registries
-- `npm adduser` and `npm login` are separate commands
+- [`#4151`](https://github.com/npm/npm/issues/4151): `npm adduser` and `npm login` are separate commands
 
 ### Front-end asset installer
 To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
