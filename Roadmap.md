@@ -15,7 +15,7 @@ _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-824-at-np
 _Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
 
 1. Put together some basic benchmarks for ongoing performance monitoring.
-2. Usher https://github.com/npm/npm/pull/9227 through
+2. Usher PR [#9227](https://github.com/npm/npm/pull/9227) through 
 3. Driving across the country!
 
 _Next week's 1-2-3:_ 
