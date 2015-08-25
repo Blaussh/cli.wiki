@@ -10,16 +10,14 @@ get this page functional:
 6. Attach label to issues (creating issues for each label).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-817-at-npm/))_
-1. Comment on [#9227](https://github.com/npm/npm/pull/9227) and [#9240](https://github.com/npm/npm/pull/9240)
-2. Fix the Travis builds for 3.x
-3. Fix `npm --update` [#9095](https://github.com/npm/npm/issues/9095)
-4. Make install order even more consistent ([#8995](https://github.com/npm/npm/issues/8995), [#9274](https://github.com/npm/npm/pull/9274))
-5. `package.bin` can be a scalar in addition to an array and npm@3 needs to not crash when it is [#9187](https://github.com/npm/npm/issues/9187)
-6. `npm install x` w/o a `package.json` doesn't include `x` in the output. `npm ls` after one of these installs doesn't get the logical tree. Maybe some other things. Fix these! [#9113](https://github.com/npm/npm/issues/9113)
-
+_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-825-at-npm/))_
 _Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
 1. Put together some basic benchmarks for ongoing performance monitoring.
+2. Usher https://github.com/npm/npm/pull/9227 through
+3. Driving across the country!
+
+_Next week's 1-2-3:_ 
+1. Driving across the country!
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 1. Finish up testing and fixing [#8841](https://github.com/npm/npm/pulls/8841)
