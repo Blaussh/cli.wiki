@@ -1,5 +1,5 @@
 # Team focus
-## For the week of 2015-08-17:
+## For the week of 2015-08-24:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
 1. Get npm dependencies passing reliably under Travis.
@@ -10,7 +10,7 @@ get this page functional:
 6. Attach label to issues (creating issues for each label).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-825-at-npm/))_
+_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-824-at-npm/))_
 _Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
 1. Put together some basic benchmarks for ongoing performance monitoring.
 2. Usher https://github.com/npm/npm/pull/9227 through
