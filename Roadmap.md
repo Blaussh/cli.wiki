@@ -13,6 +13,7 @@ get this page functional:
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 _([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-824-at-npm/))_
 _Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
+
 1. Put together some basic benchmarks for ongoing performance monitoring.
 2. Usher https://github.com/npm/npm/pull/9227 through
 3. Driving across the country!
@@ -21,8 +22,11 @@ _Next week's 1-2-3:_
 1. Driving across the country!
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Finish up testing and fixing [#8841](https://github.com/npm/npm/pulls/8841)
-2. Work with other teams on fixing Teens and Orcs things
+
+1. Write tests for #8841 (finally)
+2. npm/issue-tracket#164
+3. Figure out if there's anything else that needs fixing CLI-side for T&O
+4. npm 2.x release
 
 # Tactical Roadmap
 ## `npm@3`
