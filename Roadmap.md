@@ -2,6 +2,7 @@
 ## For the week of 2015-08-24:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
+
 1. Get npm dependencies passing reliably under Travis.
 2. Handle this week's `npm@3` release, because [@iarna](https://github.com/iarna) will be on the road.
 3. Create `next` and `after` buckets to add to the tactical road map.
