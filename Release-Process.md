@@ -101,7 +101,7 @@ Then:
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
-* a remote named `upstream` points at `https://github.com/nodejs/io.js.git`
+* a remote named `upstream` points at `https://github.com/nodejs/node.git`
 * a remote named `npm` points at `git@github.com:npm/io.js.git`
 
 Then:
@@ -121,12 +121,15 @@ Then:
    git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
    git cherry-pick 742b68d # apply @cjihrig's patch combining the changes to to get node-gyp working with io.js
    git cherry-pick 3bda6cb # apply @piscisaureus patch combining changes enabling delay-load hook by default
+   git cherry-pick e52f963 # apply @rvagg's patch that checks for runtime compatibility for node-gyp
+   git cherry-pick 902c9ca # apply @rvagg's patch to make node-gyp aware of nightly, next-nightly, and rc
+   git cherry-pick 9f727f5 # apply @rvagg's patch to improve RC build detection
    git fetch --all && git rebase --whitespace=fix upstream/master
    git push npm npm-x.y.z
    ```
 
 4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
-5. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is io.js/master.
+5. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is node/master.
 6. In the body of the PR, link to the release notes for that version. Also include
 
     ```markdown
