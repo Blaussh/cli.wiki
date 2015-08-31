@@ -53,6 +53,7 @@ Front-end developers accustomed to Bower expect npm to treat git and registry de
 - [`#3014`](https://github.com/npm/npm/issues/3014), [`#3328`](https://github.com/npm/npm/issues/3328), [`#3347`](https://github.com/npm/npm/issues/3347), [`#3442`](https://github.com/npm/npm/issues/3442), [`#3511`](https://github.com/npm/npm/issues/3511), [`#4527`](https://github.com/npm/npm/issues/4527), [`#5826`](https://github.com/npm/npm/issues/5826): semver range matching applied to git commitishes
 - [`#9395`](https://github.com/npm/npm/issues/9395): Handle changes to upstream refs on conflict.
 - [`#8480`](https://github.com/npm/npm/issues/8380): Bitbucket breaks because of the way that npm handles upstream auth tokens.
+- [`#8055`](https://github.com/npm/npm/issues/8055): Be more intelligent about rebuilding cached git dependencies.
 
 ### Support new features on the primary npm registry
 The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
@@ -60,6 +61,7 @@ The npm registry and www teams are adding a bunch of interesting and useful new 
 - `npm access` / `npm team` supports editing user membership in organizations and teams, as well as granting access to packages
 - `npm registry` supports configuration for multiple registries
 - [`#4151`](https://github.com/npm/npm/issues/4151): `npm adduser` and `npm login` are separate commands
+- [`#6804`](https://github.com/npm/npm/issues/6804): `npm info @scope` should give a more intelligible error message and not discard the error returned by the registry for something that looks like a valid scope name.
 
 ### Front-end asset installer
 To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
@@ -76,6 +78,7 @@ npm users struggle to understand how to build native modules, and to figure out 
 - [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
 - [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
 - [`#8411`](https://github.com/npm/npm/issues/8411): don't rename gypfiles `binding.gyp` when packing
+- [`#7479`](https://github.com/npm/npm/issues/7479): Document `--node-gyp`.
 
 ### `npm search` is a pile of smoldering debris
 - [`#6016`](https://github.com/npm/npm/issues/6016): `npm search` blows up on resource-constrained machines
@@ -85,6 +88,7 @@ When an application is ready for deployment, or when a library with many depende
 
 The two ways to handle this right now are shrinkwrap and `bundledDependencies`. Both have been improved in `npm@3`, but both still have rough patches, and it's not clear where the division of responsibilities is between them.
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
+- [`#6801`](https://github.com/npm/npm/issues/6801): shrinkwrapping an optional dependency turns it into a required dependency.
 
 ### Refinements to `npm link` / `npm install --link` and local dependencies
 Linking packages under development and local dependencies are two different ways for developers to work on multiple packages simultaneously.
@@ -95,6 +99,7 @@ Linking packages under development and local dependencies are two different ways
 - [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
 - [`#9270`](https://github.com/npm/npm/issues/9270): better support for custom `npm init` wizards
 - [`#8315`](https://github.com/npm/npm/issues/8315): error when `bundledDependencies` is out of sync with `dependencies`.
+- [`#7184`](https://github.com/npm/npm/issues/7184): `files` stanza has some nondeterministic behavior, and is also underdocumented, undertested, and underspecified.
 
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
@@ -142,6 +147,8 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#6053`](https://github.com/npm/npm/issues/6053): `npm-exec` for the love of god, Montresor!
 - [`#8316`](https://github.com/npm/npm/issues/8316): `npm ls` output is not always easy to decipher because it lacks context about where in the tree the dependency is missing
 - [`#9421`](https://github.com/npm/npm/issues/9421): Nested `npm run` calls don't need to reprint the error banner for each nested invocation.
+- [`#8310`](https://github.com/npm/npm/issues/8310): `--color=false`
+- should stay set in `postInstall`
 
 ### Trust and provenance
 The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.
@@ -192,3 +199,8 @@ Some bugs are big enough to fix and important enough that they belong in here.
 - [`#6855`](https://github.com/npm/npm/issues/6855): Clean out `$TMPDIR` after installs.
 - [`2866`](https://github.com/npm/npm/issues/2866): npm doesn't support certain (badly-behaved) proxies that don't implement HTTP `CONNECT`
 - [`#8614`](https://github.com/npm/npm/issues/8614): npm doesn't pack scoped bundledDependencies properly (at least in `npm@2`)
+- [`#8231`](https://github.com/npm/npm/issues/8231): npm nukes dist-tags even when a new one doesn't get se
+- [`#8166`](https://github.com/npm/npm/issues/8166): `graceful-fs` is sometimes not capturing EMFILE -- maybe fixed in `npm@2.12.0`?
+- [`#7843`](https://github.com/npm/npm/issues/7843): `package.json` on registry is sometimes different from `package.json` in package tarball, and THEY SHOULD BE THE SAME.
+- [`#7175`](https://github.com/npm/npm/issues/7175): `npm rebuild` should not bail out when the rebuild of an optional dependency fails.
+- [`#6867`](https://github.com/npm/npm/issues/6867): Can't un-deprecate a deprecated package because deprecate currently requires a non-blank deprecation message
