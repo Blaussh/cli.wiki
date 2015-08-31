@@ -2,7 +2,6 @@
 ## For the week of 2015-08-24:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
-
 1. Get npm dependencies passing reliably under Travis.
 2. Handle this week's `npm@3` release, because [@iarna](https://github.com/iarna) will be on the road.
 3. Create `next` and `after` buckets to add to the tactical road map.
@@ -11,19 +10,15 @@ get this page functional:
 6. Attach label to issues (creating issues for each label).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-824-at-npm/))_
-_Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
-
+_([This week's focus blog post](http://re-becca.org/2015/08/my-week-of-824-at-npm/))_ _Next week's 1-2-3:_ Short week! I'm starting a drive across country!!
 1. Put together some basic benchmarks for ongoing performance monitoring.
-2. Usher PR [#9227](https://github.com/npm/npm/pull/9227) through 
+2. Usher PR [#9227](https://github.com/npm/npm/pull/9227) through
 3. Driving across the country!
 
-_Next week's 1-2-3:_ 
-
+_Next week's 1-2-3:_
 1. Driving across the country!
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-
 1. Write tests for #8841 (finally)
 2. npm/issue-tracket#164
 3. Figure out if there's anything else that needs fixing CLI-side for T&O
@@ -99,6 +94,7 @@ Linking packages under development and local dependencies are two different ways
 - [`#3995`](https://github.com/npm/npm/issues/3995): add a way to manipulate dependencies from the command line
 - [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
 - [`#9270`](https://github.com/npm/npm/issues/9270): better support for custom `npm init` wizards
+- [`#8315`](https://github.com/npm/npm/issues/8315): error when `bundledDependencies` is out of sync with `dependencies`.
 
 ### Integration with non-Node runtimes
 npm users want to install modules that depend on locally-installed binaries that aren't Node.
