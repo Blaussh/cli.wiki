@@ -34,18 +34,18 @@ You're also going to need a gpg key to sign releases with. We've been using http
 Setuping up for Node/io.js
 --------------------------
 
-To send pull requests with the new npm you'll need clones of node.js:
+To send pull requests with the new npm you'll need clones of the legacy Node.js:
 
-    git clone git@github.com:npm/node.git -o npm release-node
+    git clone git@github.com:npm/node.git -o npm release-node-legacy
 
-And in release-node:
+And in `release-node-legacy`:
 
-    git remote add upstream https://github.com/joyent/node.git
+    git remote add upstream git@github.com:nodejs/node-v0.x-archive.git
 
-Similarly, for io.js:
+Similarly, for converged Node / io.js:
 
-    git clone git@github.com:npm/io.js.git -o npm release-iojs
+    git clone git@github.com:npm/io.js.git -o npm release-node
 
 And in release-iojs:
 
-    git remote add upstream https://github.com/nodejs/io.js.git
+    git remote add upstream https://github.com/nodejs/node.git
