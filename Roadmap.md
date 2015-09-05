@@ -88,7 +88,7 @@ When an application is ready for deployment, or when a library with many depende
 
 The two ways to handle this right now are shrinkwrap and `bundledDependencies`. Both have been improved in `npm@3`, but both still have rough patches, and it's not clear where the division of responsibilities is between them.
 - [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
-- [`#6801`](https://github.com/npm/npm/issues/6801): shrinkwrapping an optional dependency turns it into a required dependency.
+- [`#2679`](https://github.com/npm/npm/issues/2679) [`#6801`](https://github.com/npm/npm/issues/6801): shrinkwrapping an optional dependency turns it into a required dependency.
 
 ### Refinements to `npm link` / `npm install --link` and local dependencies
 Linking packages under development and local dependencies are two different ways for developers to work on multiple packages simultaneously.
