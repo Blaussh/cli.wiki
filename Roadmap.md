@@ -68,7 +68,7 @@ To be a good tool for web developers, npm needs to provide good tools for use in
 - add new install step for guaranteed flat install
 - consistent and repeatable conflict resolution strategy
 - hook to call out to front-end packaging tools (browserify, webpack, atomify)
-- @seldo really wants `npm clone`, which is a way to download a tarball, unpack it, and stop
+- [`#9456`](https://github.com/npm/npm/issues/9456): @seldo really wants `npm clone`, which is a way to download a tarball, unpack it, and stop
 
 ### Better native module build support
 npm users struggle to understand how to build native modules, and to figure out what to do when native modules fail to build.
