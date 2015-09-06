@@ -1,5 +1,5 @@
 # Team focus
-## For the week of 2015-09-01:
+## For the week of 2015-08-31:
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 get this page functional:
 1. Get npm dependencies passing reliably under Travis.
