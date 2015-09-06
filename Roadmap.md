@@ -149,6 +149,9 @@ npm was written as a power tool for Node users. Its documentation and underlying
 - [`#9421`](https://github.com/npm/npm/issues/9421): Nested `npm run` calls don't need to reprint the error banner for each nested invocation.
 - [`#8310`](https://github.com/npm/npm/issues/8310): `--color=false`
 - should stay set in `postInstall`
+- Fold repeated error messages from multiple modules that are the same into a single entry with a list of modules. (Ie, engine failures when using `-rc` releases.)
+- When errors are downgraded to warnings they should maintain similar messaging to `lib/utils/error-handler.js`.
+- When identifying _errors_ installing modules, it would be helpful to include the full logical require path(s) of the module. (The issue this fixes: You require `a` which requires `b` which can't be installed in this version of node, but there's a newer version of `b` available that `a` needs to be updated to use. If we just report "error installing b@1.2.0" you don't know where to start. We need to report "b@1.2.0 required by a@1.3.0 required by TOP" somewhere.
 
 ### Trust and provenance
 The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.
