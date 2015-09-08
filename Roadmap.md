@@ -1,7 +1,11 @@
 # Team focus
-## For the week of 2015-08-31:
+
+## For the week of 2015-09-08:
+
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
+
 get this page functional:
+
 1. Get npm dependencies passing reliably under Travis.
 2. Handle this week's `npm@3` release, because [@iarna](https://github.com/iarna) will be on the road.
 3. Create `next` and `after` buckets to add to the tactical road map.
@@ -11,9 +15,12 @@ get this page functional:
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1. Driving across the country!
+1. [#9394](https://github.com/npm/npm/issues/9394) Earlier fix to not remove symlinks that we don't own results in Windows cmd shims not being removed. (Caused by [#9198](https://github.com/npm/npm/pull/9198))
+2. [#8826](https://github.com/npm/npm/issues/8826) Performance testing!! I've got a list of tests I want to run, so we'll get these into a pull request along with some baseline numbers and further steps.
+3. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
+
 1. Write tests for #8841 (finally)
 2. npm/issue-tracket#164
 3. Figure out if there's anything else that needs fixing CLI-side for T&O
