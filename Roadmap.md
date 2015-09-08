@@ -31,10 +31,10 @@ get this page functional:
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
 For release the week of 8/17:
-- [v3.3.3](https://github.com/npm/npm/milestones/3.x-next)
+- [v3.3.3](https://github.com/npm/npm/milestones/3.x-next) Maybe finish off the last blockers to making 3.x stable? Maybe maybe?
 
 For release of the week of 8/24:
-- [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next) Maybe tie a bow on the last of our blockers? Maybe? Maybe?
+- [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next)
 
 ## `npm@2`
 The `npm@2` release series has been relatively quiet over the last few weeks as work proceeds on CLI support for the upcoming team and organization support on the primary npm registry.
