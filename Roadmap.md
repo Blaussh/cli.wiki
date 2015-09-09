@@ -30,10 +30,10 @@ get this page functional:
 ## `npm@3`
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 8/17:
+For release the week of 9/8:
 - [v3.3.3](https://github.com/npm/npm/milestones/3.x-next) Maybe finish off the last blockers to making 3.x stable? Maybe maybe?
 
-For release of the week of 8/24:
+For release of the week of 9/14:
 - [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next)
 
 ## `npm@2`
