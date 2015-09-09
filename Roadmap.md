@@ -12,10 +12,10 @@
 3. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Write tests for #8841 (finally)
-2. npm/issue-tracket#164
-3. Figure out if there's anything else that needs fixing CLI-side for T&O
-4. npm 2.x release
+0. Land graceful-fs patches for node's sake
+0. Find ways to follow the node development firehose
+0. Take care of writing tests + reviewing remaining PRs for this week
+0. npm 2.x release
 
 # Tactical Roadmap
 ## `npm@3`
