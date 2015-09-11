@@ -43,26 +43,9 @@ The npm CLI team ships features when they're ready. npm is a popular open-source
 - <a name="treat-git-dependencies-like-registry-dependencies"></a>[[Treat git dependencies like registry dependencies.|Roadmap-area-of-focus:-git]]
 - <a name="support-new-features-on-the-primary-npm-registry"></a>[[Support new features on the primary npm registry.|Roadmap-area-of-focus:-registry]]
 - <a name="front-end-asset-installer"></a>[[Front-end asset installer.|Roadmap-area-of-focus:-browser-dependencies]]
-
-### Better native module build support
-npm users struggle to understand how to build native modules, and to figure out what to do when native modules fail to build.
-- don't display build failures for `optionalDependencies`
-- improved presentation on build failures
-- remove dependency floating patches for npm for io.js
-- [`#6437`](https://github.com/npm/npm/issues/6437): built-in support for precompiled dependencies
-- [`#6529`](https://github.com/npm/npm/issues/6529): allow installation without invoking the native build process to support multi-platform deploys
-- [`#8411`](https://github.com/npm/npm/issues/8411): don't rename gypfiles `binding.gyp` when packing
-- [`#7479`](https://github.com/npm/npm/issues/7479): Document `--node-gyp`.
-
-### `npm search` is a pile of smoldering debris
-- [`#6016`](https://github.com/npm/npm/issues/6016): `npm search` blows up on resource-constrained machines
-
-### Refinements to shrinkwrap and `bundledDependencies`
-When an application is ready for deployment, or when a library with many dependencies (like Hapi) is published for downstream use, it's often useful to take more control over dependency versioning than is available when using semver ranges, even with helpful shortcuts like `^` or `~` involved.
-
-The two ways to handle this right now are shrinkwrap and `bundledDependencies`. Both have been improved in `npm@3`, but both still have rough patches, and it's not clear where the division of responsibilities is between them.
-- [`#6566`](https://github.com/npm/npm/issues/6566): shrinkwrap and `npm update` should play more nicely together.
-- [`#2679`](https://github.com/npm/npm/issues/2679) [`#6801`](https://github.com/npm/npm/issues/6801): shrinkwrapping an optional dependency turns it into a required dependency.
+- <a name="better-native-module-build-support"></a>[[Better native module build support.|Roadmap-area-of-focus:-native-modules]]
+- <a name="npm-search-is-a-pile-of-smoldering-debris"></a>[[`npm search` is a pile of smoldering debris.|Roadmap-area-of-focus:-search]]
+- <a name="refinements-to-shrinkwrap-and-bundleddependencies"></a>[[Refinements to shrinkwrap and `bundledDependencies`.|Roadmap-area-of-focus:-bundling]]
 
 ### Refinements to `npm link` / `npm install --link` and local dependencies
 Linking packages under development and local dependencies are two different ways for developers to work on multiple packages simultaneously.
