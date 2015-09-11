@@ -42,13 +42,7 @@ The npm CLI team ships features when they're ready. npm is a popular open-source
 ## Areas of focus
 - <a name="treat-git-dependencies-like-registry-dependencies"></a>[[Treat git dependencies like registry dependencies.|Roadmap-area-of-focus:-git]]
 - <a name="support-new-features-on-the-primary-npm-registry"></a>[[Support new features on the primary npm registry.|Roadmap-area-of-focus:-registry]]
-
-### Front-end asset installer
-To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
-- add new install step for guaranteed flat install
-- consistent and repeatable conflict resolution strategy
-- hook to call out to front-end packaging tools (browserify, webpack, atomify)
-- [`#9456`](https://github.com/npm/npm/issues/9456): @seldo really wants `npm clone`, which is a way to download a tarball, unpack it, and stop
+- <a name="front-end-asset-installer"></a>[[Front-end asset installer.|Roadmap-area-of-focus:-browser-dependencies]]
 
 ### Better native module build support
 npm users struggle to understand how to build native modules, and to figure out what to do when native modules fail to build.
