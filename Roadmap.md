@@ -12,10 +12,10 @@
 3. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-0. Land graceful-fs patches for node's sake
-0. Find ways to follow the node development firehose
-0. Take care of writing tests + reviewing remaining PRs for this week
-0. npm 2.x release
+1. Land graceful-fs patches for node's sake
+2. Find ways to follow the node development firehose
+3. Take care of writing tests + reviewing remaining PRs for this week
+4. npm 2.x release
 
 # Tactical Roadmap
 ## `npm@3`
@@ -40,13 +40,7 @@ The `npm@2` release series has been relatively quiet over the last few weeks as 
 The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
 
 ## Areas of focus
-### Treat git dependencies like registry dependencies
-Front-end developers accustomed to Bower expect npm to treat git and registry dependencies the same way.
-- [`#3055`](https://github.com/npm/npm/issues/3055), [`#7040`](https://github.com/npm/npm/issues/7040), [`#7627`](https://github.com/npm/npm/pull/7627), [`#8725`](https://github.com/npm/npm/pull/8725): build lifecycle is applied to git dependencies before caching
-- [`#3014`](https://github.com/npm/npm/issues/3014), [`#3328`](https://github.com/npm/npm/issues/3328), [`#3347`](https://github.com/npm/npm/issues/3347), [`#3442`](https://github.com/npm/npm/issues/3442), [`#3511`](https://github.com/npm/npm/issues/3511), [`#4527`](https://github.com/npm/npm/issues/4527), [`#5826`](https://github.com/npm/npm/issues/5826): semver range matching applied to git commitishes
-- [`#9395`](https://github.com/npm/npm/issues/9395): Handle changes to upstream refs on conflict.
-- [`#8480`](https://github.com/npm/npm/issues/8380): Bitbucket breaks because of the way that npm handles upstream auth tokens.
-- [`#8055`](https://github.com/npm/npm/issues/8055): Be more intelligent about rebuilding cached git dependencies.
+- <a name="treat-git-dependencies-like-registry-dependencies" href="roadmap-focus-git.md">Treat git dependencies like registry dependencies.</a>
 
 ### Support new features on the primary npm registry
 The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
