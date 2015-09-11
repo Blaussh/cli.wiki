@@ -40,8 +40,8 @@ The `npm@2` release series has been relatively quiet over the last few weeks as 
 The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
 
 ## Areas of focus
-- <a name="treat-git-dependencies-like-registry-dependencies" href="Roadmap-area-of-focus:-git">Treat git dependencies like registry dependencies.</a>
-- <a name="support-new-features-on-the-primary-npm-registry" href="Roadmap-area-of-focus:-registry">Support new features on the primary npm registry.</a>
+- <a name="treat-git-dependencies-like-registry-dependencies"></a> [Treat git dependencies like registry dependencies.](Roadmap-area-of-focus:-git)
+- <a name="support-new-features-on-the-primary-npm-registry"></a> [Support new features on the primary npm registry.](Roadmap-area-of-focus:-registry)
 
 ### Front-end asset installer
 To be a good tool for web developers, npm needs to provide good tools for use in building web sites, but at the same time should prioritize supporting existing workflows and being agnostic about how front-end applications are bundled and deployed.
