@@ -46,69 +46,13 @@ The npm CLI team ships features when they're ready. npm is a popular open-source
 - <a name="better-native-module-build-support"></a>[[Better native module build support.|Roadmap-area-of-focus:-native-modules]]
 - <a name="npm-search-is-a-pile-of-smoldering-debris"></a>[[`npm search` is a pile of smoldering debris.|Roadmap-area-of-focus:-search]]
 - <a name="refinements-to-shrinkwrap-and-bundleddependencies"></a>[[Refinements to shrinkwrap and `bundledDependencies`.|Roadmap-area-of-focus:-bundling]]
-
-### Refinements to `npm link` / `npm install --link` and local dependencies
-Linking packages under development and local dependencies are two different ways for developers to work on multiple packages simultaneously.
-- Support converting a linked module into a local module, and vice versa.
-
-### Simplify working with `package.json`
-- [`#3995`](https://github.com/npm/npm/issues/3995): add a way to manipulate dependencies from the command line
-- [`#9230`](https://github.com/npm/npm/issues/): add an `npm sync` command
-- [`#9270`](https://github.com/npm/npm/issues/9270): better support for custom `npm init` wizards
-- [`#8315`](https://github.com/npm/npm/issues/8315): error when `bundledDependencies` is out of sync with `dependencies`.
-- [`#7184`](https://github.com/npm/npm/issues/7184): `files` stanza has some nondeterministic behavior, and is also underdocumented, undertested, and underspecified.
-
-### Integration with non-Node runtimes
-npm users want to install modules that depend on locally-installed binaries that aren't Node.
-- [`#7864`](https://github.com/npm/npm/issues/7864): binDependencies (for installing non-node runtimes)
-
-### Improve npm performance
-Good performance is a feature. Bad performance is a bug. The new installer in `npm@3` is doing more, and so it's even more important to ensure that npm isn't doing unnecessary work, and is doing necessary work as efficiently as possible.
-- create a benchmark suite
-- profile benchmark suite and use that to populate the rest of this section
-
-### Content-addressable cache
-Caching dependencies by their content hash will allow npm to be faster, consume less bandwidth, and support offline operation more naturally.
-- package tarballs indexed by `shasum`
-- [`#5610`](https://github.com/npm/npm/pull/5610): package metadata organized per registry
-- first-class offline support for `npm install`
-- add `shasum` to `npm-shrinkwrap.json` to allow shrinkwrapped installs to minimize bandwidth usage
-- [`#3141`](https://github.com/npm/npm/issues/3141): cause install to error when installed package no longer matches shasum in shrinkwrap
-- [`#3581`](https://github.com/npm/npm/issues/3581): Ensure that shrinkwrap file is written consistently.
-- Maybe also allow users to decide which fields are included in `npm-shrinkwrap.json`, e.g. not including (or maybe even rewriting) `resolved` tarballs.
-
-### Supportability
-- [`#6744`](https://github.com/npm/npm/pull/6744): put `npm-debug.log` into the cache, instead of the current working directory
-- [`#6350`](https://github.com/npm/npm/issues/6350): always write a full `npm-debug.log`
-- [`#5214`](https://github.com/npm/npm/issues/5214) [`#7611`](https://github.com/npm/npm/pull/7611): `npm report` to streamline issue reporting
-- [`#6756`](https://github.com/npm/npm/issues/6756): `npm doctor` for troubleshooting
-- [`#6972`](https://github.com/npm/npm/issues/6972): indicate which registry an error happened against
-- [`#9342`](https://github.com/npm/npm/issues/9342): add Fastly POP code and IP address to `npm ping` output
-- more actionable error messages
-- consistent use of error codes
-
-### Usability assessment and UX overhaul
-npm was written as a power tool for Node users. Its documentation and underlying assumptions are built around a deep well of POSIX knowledge. Its error messages presume users that are experienced Node developers. These assumptions made sense a few years ago, but as npm's audience has broadened, they've made npm harder to learn and harder to support.
-- assess overall usability and populate rest of this section
-- iron out the lifecycle (i.e. resolve issues with prepublish on install)
-- documentation makes fewer assumptions about user knowledge of POSIX
-- better information architecture in documentation
-- improved `npm ping`
-- [`#5999`](https://github.com/npm/npm/issues/5999): make out-of-date depdencies cause `npm outdated` to return non-zero
-- [`#4564`](https://github.com/npm/npm/issues/4564): Change where globally installed modules are put on Windows to match the expectations of Windows administrators.
-- [`#6582`](https://github.com/npm/npm/issues/6582): npm should at least warn when publishing and a `files` entry matches no files.
-- [`#6363`](https://github.com/npm/npm/issues/6363): Local packages need refinement to be useful enough for general use.
-- [`#6351`](https://github.com/npm/npm/issues/6351): Add support for `--dry-run` to `npm pack` and `npm publish`. Add output of the manifest to `npm pack -l`.
-- [`#7255`](https://github.com/npm/npm/issues/7255): don't allow npm to overwrite or shadow system commands
-- [`#6274`](https://github.com/npm/npm/issues/6274): remove `npm tag` in `npm@4.x`
-- [`#6053`](https://github.com/npm/npm/issues/6053): `npm-exec` for the love of god, Montresor!
-- [`#8316`](https://github.com/npm/npm/issues/8316): `npm ls` output is not always easy to decipher because it lacks context about where in the tree the dependency is missing
-- [`#9421`](https://github.com/npm/npm/issues/9421): Nested `npm run` calls don't need to reprint the error banner for each nested invocation.
-- [`#8310`](https://github.com/npm/npm/issues/8310): `--color=false`
-- should stay set in `postInstall`
-- Fold repeated error messages from multiple modules that are the same into a single entry with a list of modules. (Ie, engine failures when using `-rc` releases.)
-- When errors are downgraded to warnings they should maintain similar messaging to `lib/utils/error-handler.js`.
-- When identifying _errors_ installing modules, it would be helpful to include the full logical require path(s) of the module. (The issue this fixes: You require `a` which requires `b` which can't be installed in this version of node, but there's a newer version of `b` available that `a` needs to be updated to use. If we just report "error installing b@1.2.0" you don't know where to start. We need to report "b@1.2.0 required by a@1.3.0 required by TOP" somewhere.
+- <a name="refinements-to-npm-link--npm-install---link-and-local-dependencies"></a>[[Refinements to `npm link` / `npm install --link` and local dependencies.|Roadmap-area-of-focus:-link]]
+- <a name="simplify-working-with-packagejson"></a>[[Simplify working with `package.json`.|Roadmap-area-of-focus:-package-json]]
+- <a name="integration-with-non-node-runtimes"></a>[[Integration with non-Node runtimes.|Roadmap-area-of-focus:-non-node]]
+- <a name="improve-npm-performance"></a>[[Improve npm's performance.|Roadmap-area-of-focus:-performance]]
+- <a name="content-addressable-cache"></a>[[Rewrite npm's cache to be content-addressable.|Roadmap-area-of-focus:-cache]]
+- <a name="supportability"></a>[[Improve supportability.|Roadmap-area-of-focus:-supportability]]
+- <a name="usability-assessment-and-ux-overhaul"></a>[[Assess npm's usability and overhaul its user experience.|Roadmap-area-of-focus:-ux]]
 
 ### Trust and provenance
 The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.
