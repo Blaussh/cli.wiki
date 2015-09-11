@@ -40,7 +40,7 @@ The `npm@2` release series has been relatively quiet over the last few weeks as 
 The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
 
 ## Areas of focus
-- <a name="treat-git-dependencies-like-registry-dependencies" href="roadmap-focus-git.md">Treat git dependencies like registry dependencies.</a>
+- <a name="treat-git-dependencies-like-registry-dependencies" href="roadmap-focus-git">Treat git dependencies like registry dependencies.</a>
 
 ### Support new features on the primary npm registry
 The npm registry and www teams are adding a bunch of interesting and useful new features to the registry, and the CLI is going to add features to allow users to take advantage of those features directly from the command line.
