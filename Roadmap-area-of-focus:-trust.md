@@ -1,0 +1,2 @@
+# Trust and provenance
+The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.

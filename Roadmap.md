@@ -53,59 +53,12 @@ The npm CLI team ships features when they're ready. npm is a popular open-source
 - <a name="content-addressable-cache"></a>[[Rewrite npm's cache to be content-addressable.|Roadmap-area-of-focus:-cache]]
 - <a name="supportability"></a>[[Improve supportability.|Roadmap-area-of-focus:-supportability]]
 - <a name="usability-assessment-and-ux-overhaul"></a>[[Assess npm's usability and overhaul its user experience.|Roadmap-area-of-focus:-ux]]
-
-### Trust and provenance
-The npm team and the user community agree that it would be valuable to have some way of preventing the publishing of malicious code on the registry. While it's not sufficient, a good first step is supporting signed packages with some means of validating the identity of signers. About the only firm requirement thus far is that it not require GnuPG / PGP, as this is more or less incompatible with the goal of getting all package publishers using signing without making it more difficult for new publishers to get up and running with npm.
-
-### Linting
-description TK
-- [`#8339`](https://github.com/npm/npm/issues/8339): warn when package size is over a given size
-- [`#7269`](https://github.com/npm/npm/issues/7269): warn on unpublishable name
-
-### Revamped test suite
-The team and project collaborators need to feel more confident in npm's quality when developing and releasing new versions of npm. Downstream packagers of npm need a test suite that is better suited to the needs of large-scale continuous integration and testing on Windows.
-- remaining legacy tests converted into tap tests
-- `test/disabled` converted into tap tests
-- coverage / coveralls reporting
-- test suite passing consistently in continuous integration on Linux (Travis)
-- test suite passing (and as complete as possible) on Windows
-- test suite passing consistently in continuous integration on Windows (Appveyor)
-- tests separated into unit, functional (network-free), function (networked), and integration categories
-- improved integration with Node.js / io.js `test-ci` tasks
-
-### Improved Windows integration
-- standalone installer: Front-end developers and users in corporate environments are often unfamiliar with Node and npm, and just want a working installer for tooling.
-- [`#6413`](https://github.com/npm/npm/issues/6413) Upgrading npm on Windows should not cause it to start putting packages in a new and bad place.
-
-### Decomposed and decoupled internal APIs
-The current npm internal API and the architecture it supports make life difficult for other tools that want to use bits of npm's functionality themselves. It also makes testing npm unnecessarily difficult.
-- break down the npm configuration hairball
-- better separation of responsibilities between the cache, the registry client, and the installer
-- `npm-cache` becomes a standalone package
-- `npm-installer` becomes a standalone package
-- `npm-registry-client` becomes a per-registry object
-- [`#8091`](https://github.com/npm/npm/issues/8091): only print the `run-script` banner to TTYs
-
-### Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work
-We have a lot of top-level sections that deal with dependency handling, which makes it difficult to deal with new dependency types and also leads to a combinatorial explosion of types (e.g. how do we handle optional `devDependencies`?) that is difficult to read and difficult to explain.
-- [`#7864`](https://github.com/npm/npm/issues/7864): Support `optionalDevDependencies`.
-
-### ES2015 module cowpaths
-JavaScript almost has a standard module system. Once it has a module loader and support has landed in browsers, the JavaScript developer community will be able to consolidate on a single module syntax. The npm project has an opportunity to provide leadership here, and would be foolish not to take it.
-- [`#9459`](https://github.com/npm/npm/issues/9459): npm should support a conventional entry point for webpack / ES2015+ modules / other module loaders.
-
-### Footguns
-There's no reason for these issues to exist. Either they're glaring usability faults, or they're issues that are easy to trigger and hard to spot.
-- [`#8784`](https://github.com/npm/npm/issues/8784): Space between `npm unpublish package @version` causes a very bad thing to happen
-
-### Significant defects
-Some bugs are big enough to fix and important enough that they belong in here.
-- [`#5082`](https://github.com/npm/npm/issues/5082): npm loses `index.js` on publish sometimes, for reasons known only to the spirit world.
-- [`#6855`](https://github.com/npm/npm/issues/6855): Clean out `$TMPDIR` after installs.
-- [`2866`](https://github.com/npm/npm/issues/2866): npm doesn't support certain (badly-behaved) proxies that don't implement HTTP `CONNECT`
-- [`#8614`](https://github.com/npm/npm/issues/8614): npm doesn't pack scoped bundledDependencies properly (at least in `npm@2`)
-- [`#8231`](https://github.com/npm/npm/issues/8231): npm nukes dist-tags even when a new one doesn't get se
-- [`#8166`](https://github.com/npm/npm/issues/8166): `graceful-fs` is sometimes not capturing EMFILE -- maybe fixed in `npm@2.12.0`?
-- [`#7843`](https://github.com/npm/npm/issues/7843): `package.json` on registry is sometimes different from `package.json` in package tarball, and THEY SHOULD BE THE SAME.
-- [`#7175`](https://github.com/npm/npm/issues/7175): `npm rebuild` should not bail out when the rebuild of an optional dependency fails.
-- [`#6867`](https://github.com/npm/npm/issues/6867): Can't un-deprecate a deprecated package because deprecate currently requires a non-blank deprecation message
+- <a name="trust-and-provenance"></a>[[Package trust and provenance.|Roadmap-area-of-focus:-trust]]
+- <a name="linting"></a>[[Check packages for lint.|Roadmap-area-of-focus:-lint]]
+- <a name="revamped-test-suite"></a>[[Simplify and consolidate npm's tests.|Roadmap-area-of-focus:-tests]]
+- <a name="improved-windows-integration"></a>[[Continue to improve npm on Windows.|Roadmap-area-of-focus:-windows]]
+- <a name="decomposed-and-decoupled-internal-apis"></a>[[Decouple and decompose npm's internal APIs into standalone packages.|Roadmap-area-of-focus:-api]]
+- <a name="rethink-how-dependencies--devdependencies--optionaldependencies--peerdependencies--bundleddependencies--browserdependencies--work"></a>[[Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work.|Roadmap-area-of-focus:-dependency-hell]]
+- <a name="es2015-module-cowpaths"></a>[[Support the new ECMAScript module system.|Roadmap-area-of-focus:-es-modules]]
+- <a name="footguns"></a>[[Footguns.|Roadmap-area-of-focus:-footguns]]
+- <a name="significant-defects"></a>[[Big bugs.|Roadmap-area-of-focus:-big-bugs]]
