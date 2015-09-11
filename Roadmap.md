@@ -1,71 +1,120 @@
-# Team focus
-## For the week of 2015-09-08:
+# The npm CLI road map
+
+## Team focus for the week of 2015-09-08
+
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-1. Bootstrap the `next` and `later` sections of the tactical roadmap.
-2. Update npm's [release process](https://github.com/npm/npm/wiki/Release-Process) to reflect what the team is actually doing.
-3. Break this road map into smaller pieces.
-4. More banging on Travis (I'd love to get tests passing reliably for at least npm).
+
+1.  Bootstrap the `next` and `later` sections of the tactical roadmap.
+2.  Update npm's [release process](https://github.com/npm/npm/wiki/Release-Process) to reflect what
+    the team is actually doing.
+3.  Break this road map into smaller pieces.
+4.  More banging on Travis (I'd love to get tests passing reliably for at least
+    npm).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-1. [#9394](https://github.com/npm/npm/issues/9394) Earlier fix to not remove symlinks that we don't own results in Windows cmd shims not being removed. (Caused by [#9198](https://github.com/npm/npm/pull/9198))
-2. [#8826](https://github.com/npm/npm/issues/8826) Performance testing!! I've got a list of tests I want to run, so we'll get these into a pull request along with some baseline numbers and further steps.
-3. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
+
+1.  [#9394](https://github.com/npm/npm/issues/9394) Earlier fix to not remove
+    symlinks that we don't own results in Windows cmd shims not being removed.
+    (Caused by [#9198](https://github.com/npm/npm/pull/9198))
+2.  [#8826](https://github.com/npm/npm/issues/8826) Performance testing!! I've
+    got a list of tests I want to run, so we'll get these into a pull request
+    along with some baseline numbers and further steps.
+3.  [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your
+    node_modules not cause npm@3 to error out.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-1. Land graceful-fs patches for node's sake
-2. Find ways to follow the node development firehose
-3. Take care of writing tests + reviewing remaining PRs for this week
-4. npm 2.x release
+
+1.  Land graceful-fs patches for node's sake
+2.  Find ways to follow the node development firehose
+3.  Take care of writing tests + reviewing remaining PRs for this week
+4.  npm 2.x release
 
 # Tactical Roadmap
+
+npm is currently supporting two release series. `npm@2` is the current stable
+release series, and will be supported for the Node 0.12 and 4 (maybe: read on)
+LTS releases. `npm@3` is nearing the end of its beta test, and the current goal
+for the CLI team is to include it in Node 5 (and, if the timing lines up, Node
+4).
+
+## `npm@2`
+
+The `npm@2` release series has been relatively quiet over the last few weeks as
+work proceeds on CLI support for the upcoming team and organization support on
+the primary npm registry.
+
 ## `npm@3`
+
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
 For release the week of 9/8:
-- [v3.3.3](https://github.com/npm/npm/milestones/3.x-next) Maybe finish off the last blockers to making 3.x stable? Maybe maybe?
+
+-  [v3.3.3](https://github.com/npm/npm/milestones/3.x-next) Maybe finish off
+   the last blockers to making 3.x stable? Maybe maybe?
 
 For release of the week of 9/14:
-- [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next)
 
-## `npm@2`
-The `npm@2` release series has been relatively quiet over the last few weeks as work proceeds on CLI support for the upcoming team and organization support on the primary npm registry.
+-  [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next)
 
 # Strategic Roadmap
+
 ## Goals
-- Consistency: when you run `npm install`, you'll get the same result every time, assuming your dependencies haven't changed. When you update `package.json` and push it, when your colleagues pull it down and run `npm install`, they get the same tree on disk that you did (again, assuming that no dependencies have been updated in the interim). `npm shrinkwrap` will do the same, only with stronger guarantees.
-- Robustness: npm does not crash inexplicably, and when it does fail, it gives clear, actionable feedback on what went wrong and what to do next. It handles edge cases gracefully, and as much as possible, avoids surprises.
-- Performance: modern webapps and the small module philosophy result in large, complicated installs. npm will perform these installs efficiently enough to be unobtrusive.
+
+- Consistency: when you run `npm install`, you'll get the same result every
+  time, assuming your dependencies haven't changed. When you update
+  `package.json` and push it, when your colleagues pull it down and run `npm
+  install`, they get the same tree on disk that you did (again, assuming that
+  no dependencies have been updated in the interim). `npm shrinkwrap` will do
+  the same, only with stronger guarantees.
+- Robustness: npm does not crash inexplicably, and when it does fail, it gives
+  clear, actionable feedback on what went wrong and what to do next. It handles
+  edge cases gracefully, and as much as possible, avoids surprises.
+- Performance: modern webapps and the small module philosophy result in large,
+  complicated installs. npm will perform these installs efficiently enough to
+  be unobtrusive.
 
 ## Overview
-The npm CLI team ships features when they're ready. npm is a popular open-source project, and as such has [many outstanding feature requests](https://github.com/npm/npm/labels/feature-request). The core team can't possibly get to all of them, and so this page is a distillation of what [@othiym23](https://github.com/othiym23), the team lead, believes are the most important product enhancements and pieces of technical debt to address over the next 6-18 months.
+
+The npm CLI team ships features when they're ready. npm is a popular
+open-source project, and as such has [many outstanding feature
+requests](https://github.com/npm/npm/labels/feature-request). The core team
+can't possibly get to all of them, and so this page is a distillation of what
+[@othiym23](https://github.com/othiym23), the team lead, believes are the most
+important product enhancements and pieces of technical debt to address over the
+next 6-18 months.
 
 ## Areas of focus
-1. npm for front-end developers
-  - <a name="treat-git-dependencies-like-registry-dependencies"></a>[[Treat git dependencies like registry dependencies.|Roadmap-area-of-focus:-git]]
-  - <a name="front-end-asset-installer"></a>[[Front-end asset installer.|Roadmap-area-of-focus:-browser-dependencies]]
-  - <a name="es2015-module-cowpaths"></a>[[Support the new ECMAScript module system.|Roadmap-area-of-focus:-es-modules]]
 
-2. platform integration
-  - <a name="better-native-module-build-support"></a>[[Better native module build support.|Roadmap-area-of-focus:-native-modules]]
-  - <a name="integration-with-non-node-runtimes"></a>[[Integration with non-Node runtimes.|Roadmap-area-of-focus:-non-node]]
-  - <a name="improved-windows-integration"></a>[[Continue to improve npm on Windows.|Roadmap-area-of-focus:-windows]]
+### npm for front-end developers
 
-3. Maintenance, internals, and technical debt
-  - <a name="content-addressable-cache"></a>[[Rewrite npm's cache to be content-addressable.|Roadmap-area-of-focus:-cache]]
-  - <a name="support-new-features-on-the-primary-npm-registry"></a>[[Support new features on the primary npm registry.|Roadmap-area-of-focus:-registry]]
-  - <a name="npm-search-is-a-pile-of-smoldering-debris"></a>[[`npm search` is a pile of smoldering debris.|Roadmap-area-of-focus:-search]]
-  - <a name="improve-npm-performance"></a>[[Improve npm's performance.|Roadmap-area-of-focus:-performance]]
-  - <a name="supportability"></a>[[Improve supportability.|Roadmap-area-of-focus:-supportability]]
-  - <a name="revamped-test-suite"></a>[[Simplify and consolidate npm's tests.|Roadmap-area-of-focus:-tests]]
-  - <a name="footguns"></a>[[Footguns.|Roadmap-area-of-focus:-footguns]]
-  - <a name="significant-defects"></a>[[Big bugs.|Roadmap-area-of-focus:-big-bugs]]
+- <a name="treat-git-dependencies-like-registry-dependencies"></a>[[Treat git dependencies like registry dependencies.|Roadmap-area-of-focus:-git]]
+- <a name="front-end-asset-installer"></a>[[Front-end asset installer.|Roadmap-area-of-focus:-browser-dependencies]]
+- <a name="es2015-module-cowpaths"></a>[[Support the new ECMAScript module system.|Roadmap-area-of-focus:-es-modules]]
 
-4. Architecture, user experience, and design
-  - <a name="usability-assessment-and-ux-overhaul"></a>[[Assess npm's usability and overhaul its user experience.|Roadmap-area-of-focus:-ux]]
-  - <a name="refinements-to-shrinkwrap-and-bundleddependencies"></a>[[Refinements to shrinkwrap and `bundledDependencies`.|Roadmap-area-of-focus:-bundling]]
-  - <a name="refinements-to-npm-link--npm-install---link-and-local-dependencies"></a>[[Refinements to `npm link` / `npm install --link` and local dependencies.|Roadmap-area-of-focus:-link]]
-  - <a name="simplify-working-with-packagejson"></a>[[Simplify working with `package.json`.|Roadmap-area-of-focus:-package-json]]
-  - <a name="trust-and-provenance"></a>[[Package trust and provenance.|Roadmap-area-of-focus:-trust]]
-  - <a name="linting"></a>[[Check packages for lint.|Roadmap-area-of-focus:-lint]]
-  - <a name="decomposed-and-decoupled-internal-apis"></a>[[Decouple and decompose npm's internal APIs into standalone packages.|Roadmap-area-of-focus:-api]]
-  - <a name="rethink-how-dependencies--devdependencies--optionaldependencies--peerdependencies--bundleddependencies--browserdependencies--work"></a>[[Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work.|Roadmap-area-of-focus:-dependency-hell]]
+### Platform integration
+
+- <a name="better-native-module-build-support"></a>[[Better native module build support.|Roadmap-area-of-focus:-native-modules]]
+- <a name="integration-with-non-node-runtimes"></a>[[Integration with non-Node runtimes.|Roadmap-area-of-focus:-non-node]]
+- <a name="improved-windows-integration"></a>[[Continue to improve npm on Windows.|Roadmap-area-of-focus:-windows]]
+
+### Architecture, user experience, and design
+
+- <a name="usability-assessment-and-ux-overhaul"></a>[[Assess npm's usability and overhaul its user experience.|Roadmap-area-of-focus:-ux]]
+- <a name="refinements-to-shrinkwrap-and-bundleddependencies"></a>[[Refinements to shrinkwrap and `bundledDependencies`.|Roadmap-area-of-focus:-bundling]]
+- <a name="refinements-to-npm-link--npm-install---link-and-local-dependencies"></a>[[Refinements to `npm link` / `npm install --link` and local dependencies.|Roadmap-area-of-focus:-link]]
+- <a name="simplify-working-with-packagejson"></a>[[Simplify working with `package.json`.|Roadmap-area-of-focus:-package-json]]
+- <a name="trust-and-provenance"></a>[[Package trust and provenance.|Roadmap-area-of-focus:-trust]]
+- <a name="linting"></a>[[Check packages for lint.|Roadmap-area-of-focus:-lint]]
+- <a name="decomposed-and-decoupled-internal-apis"></a>[[Decouple and decompose npm's internal APIs into standalone packages.|Roadmap-area-of-focus:-api]]
+- <a name="rethink-how-dependencies--devdependencies--optionaldependencies--peerdependencies--bundleddependencies--browserdependencies--work"></a>[[Rethink how `dependencies` / `devDependencies` / `optionalDependencies` / `peerDependencies` / `bundledDependencies` / `browserDependencies`  work.|Roadmap-area-of-focus:-dependency-hell]]
+
+### Maintenance, internals, and technical debt
+
+- <a name="content-addressable-cache"></a>[[Rewrite npm's cache to be content-addressable.|Roadmap-area-of-focus:-cache]]
+- <a name="support-new-features-on-the-primary-npm-registry"></a>[[Support new features on the primary npm registry.|Roadmap-area-of-focus:-registry]]
+- <a name="npm-search-is-a-pile-of-smoldering-debris"></a>[[`npm search` is a pile of smoldering debris.|Roadmap-area-of-focus:-search]]
+- <a name="improve-npm-performance"></a>[[Improve npm's performance.|Roadmap-area-of-focus:-performance]]
+- <a name="supportability"></a>[[Improve supportability.|Roadmap-area-of-focus:-supportability]]
+- <a name="revamped-test-suite"></a>[[Simplify and consolidate npm's tests.|Roadmap-area-of-focus:-tests]]
+- <a name="footguns"></a>[[Footguns.|Roadmap-area-of-focus:-footguns]]
+- <a name="significant-defects"></a>[[Big bugs.|Roadmap-area-of-focus:-big-bugs]]
