@@ -51,14 +51,13 @@ the primary npm registry.
 
 The immediate future of npm@3's beta can be tracked via milestones tagged to it.
 
-For release the week of 9/8:
+For release the week of 9/14:
 
--  [v3.3.3](https://github.com/npm/npm/milestones/3.x-next) Maybe finish off
-   the last blockers to making 3.x stable? Maybe maybe?
+-  [v3.3.4](https://github.com/npm/npm/milestones/3.x-next) A couple of small quality of life patches
 
-For release of the week of 9/14:
+For release of the week of 9/21:
 
--  [v3.3.4](https://github.com/npm/npm/milestones/3.x-next-next)
+-  [v3.3.5](https://github.com/npm/npm/milestones/3.x-next-next) Probably new exciting bug reports as we promote npm@3 forward!
 
 # Strategic Roadmap
 
