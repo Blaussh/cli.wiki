@@ -1,6 +1,6 @@
 # The npm CLI road map
 
-## Team focus for the week of 2015-09-08
+## Team focus for the week of 2015-09-14
 
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
@@ -13,14 +13,18 @@
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-1.  [#9394](https://github.com/npm/npm/issues/9394) Earlier fix to not remove
-    symlinks that we don't own results in Windows cmd shims not being removed.
-    (Caused by [#9198](https://github.com/npm/npm/pull/9198))
-2.  [#8826](https://github.com/npm/npm/issues/8826) Performance testing!! I've
-    got a list of tests I want to run, so we'll get these into a pull request
-    along with some baseline numbers and further steps.
-3.  [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your
-    node_modules not cause npm@3 to error out.
+Previously completed…
+
+1. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
+2. [#9480](https://github.com/npm/npm/pull/9480) Merged pull request for better error messages when a dependency URL is invalid.
+3. [#9585](https://github.com/npm/npm/pull/9585) Prepared a pull request of updates for the week
+
+For the remainder of the week:
+
+1. Promote 3.3.3 to npm stable!! Probably almost surely!
+2. Put together a project plan, or at least, notes that will lead to a project plan for a UX overhaul of the CLI.
+3. Create anew a starter perf project for npm. This was previously lost in a poorly thought out `git clean`, but this time, THIS TIME, it will exist as an independent repo to make testing different versions easier.
+3. Create a roadmap item for refactoring the installer to take its configuration (3.7 on the roadmap) and tie it back to [#8725](https://github.com/npm/npm/pull/8725).
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
