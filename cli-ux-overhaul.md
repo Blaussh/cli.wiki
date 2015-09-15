@@ -20,7 +20,7 @@ Look at what we're outputting and make this more consistent. Document a standard
 
 Standardize how we report warnings.
 
-errors:
+### errors:
 
 Break out errors into categories as discussed in https://gist.github.com/chrisdickinson/a22d1f7c9876b24ce9a6
 Find a way of doing more concise error output. This definitely includes the whole thing of moving the npm-debug.log around.
