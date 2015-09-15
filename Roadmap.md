@@ -28,9 +28,9 @@ For the remainder of the week:
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
-1.  Land graceful-fs patches for node's sake
-2.  Find ways to follow the node development firehose
-3.  Take care of writing tests + reviewing remaining PRs for this week
+1.  [#9558](https://github.com/npm/npm/pull/9558) Land a fix for `npm deprecate` not working on scoped packages.
+2.  node LTS stuff!
+3.  Look into node onboarding
 4.  npm 2.x release
 
 # Tactical Roadmap
