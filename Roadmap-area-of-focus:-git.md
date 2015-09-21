@@ -5,3 +5,4 @@ Front-end developers accustomed to Bower expect npm to treat git and registry de
 - [`#9395`](https://github.com/npm/npm/issues/9395): Handle changes to upstream refs on conflict.
 - [`#8480`](https://github.com/npm/npm/issues/8380): Bitbucket breaks because of the way that npm handles upstream auth tokens.
 - [`#8055`](https://github.com/npm/npm/issues/8055): Be more intelligent about rebuilding cached git dependencies.
+- [`#1876`](https://github.com/npm/npm/issues/1876): Initialize git submodules as part of installing from git.
