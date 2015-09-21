@@ -45,13 +45,20 @@ npm -v
 
 ### Upgrading on *nix (OSX, Linux, etc.)
 
-You can upgrade to the latest version of npm using:
+**IMPORTANT**: If you're running versions of npm older than `npm@1.4` and want to upgrade to `npm@3`, which is the latest stable release series, you'll need to run two commands instead of one:
+
+_(You may need to prefix these commands with `sudo`, especially on Linux, or OS X if you installed Node using its default installer.)_
+
+```
+npm install -g npm@2
+npm install -g npm@latest
+```
+
+Otherwise, you can upgrade to the latest version of npm using:
 
 ```
 npm install -g npm@latest
 ```
-
-Note: You may need to prefix this command with `sudo`
 
 ### Upgrading on Windows
 _Microsoft wrote a small command line tool to automate the steps below. [You can go and download it here](https://github.com/felixrieseberg/npm-windows-upgrade) - or stick with the manual path outlined below._
