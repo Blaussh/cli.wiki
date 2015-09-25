@@ -7,3 +7,4 @@ The current npm internal API and the architecture it supports make life difficul
 - `npm-installer` becomes a standalone package
 - `npm-registry-client` becomes a per-registry object
 - [`#8091`](https://github.com/npm/npm/issues/8091): only print the `run-script` banner to TTYs
+- `npm-package-arg` and `realize-package-data` need refactoring to differentiate between "here is a blob that someone gave me on the command line, figure out what bits it is" and "here's a thing I KNOW is a name, and here is a thing I KNOW is a version/tag/local part". Because these are conflated, error messages are less clear than they need to be and much pointless string concatenation is happening.
