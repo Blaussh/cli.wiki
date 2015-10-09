@@ -78,18 +78,18 @@ Then:
 
 1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
 2. Run `make release`.
-3. Where `x.y.z` is the version to which npm is being upgraded, run:
+3. Where `x.y.z` is the version to which npm is being upgraded, and `<branch>` is either `master` (for `3.x`) or `4.x` (for `2.x` LTS releases) run:
 
    ```sh
    cd /path/to/node
-   git checkout master && git fetch --all && git merge --ff-only upstream/master
+   git checkout <branch> && git fetch --all && git merge --ff-only upstream/<branch>
    git checkout -b npm-x.y.z
    rm -rf deps/npm
    cd deps
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
    cd ..
-   git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
-   git fetch --all && git rebase --whitespace=fix upstream/master
+   git add -A deps/npm && git commit -m "deps: upgrade npm ('in LTS' if 2.x) to x.y.z"
+   git fetch --all && git rebase --whitespace=fix upstream/<branch>
    git push npm npm-x.y.z
    ```
 
