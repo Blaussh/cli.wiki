@@ -6,10 +6,18 @@ If you've never done a release you may want to start by looking at [Release Setu
 
 _WEDNESDAY_
 
-0. Create (or reuse) a `2.x-release` or `3.x-release` branch to merge all changes into before finally releasing it to the respective target branch (so you can rebase/rewrite/etc in a safe sandbox)
-1. Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps. If some are ready, see the [merging guidelines](https://github.com/npm/npm/wiki/merging-guidelines) on how we approach that.
-2. Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
-3. Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
+* Create (or reuse) a `2.x-release` or `3.x-release` branch to merge all changes into before finally releasing it to the respective target branch (so you can rebase/rewrite/etc in a safe sandbox)
+
+We stagger releases between dependency upgrades and pull requests on mainline. The following steps depend on whether it's a PR or a dependency week:
+
+If it's a PR week:
+
+* Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps. If some are ready, see the [merging guidelines](https://github.com/npm/npm/wiki/merging-guidelines) on how we approach that.
+
+If it's a dependencies week:
+
+* Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
+* Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
 
 ## Release process
 
@@ -57,15 +65,13 @@ _FRIDAY_
 4. Go into this week's milestone and close and thank all of the issues / prs that landed this week. Move any that didn't land into the _`x`.x-next_ milestone
 5. Go to the [milestones](https://github.com/npm/npm/milestones) screen and close the now fully completed milestone for this week.
 
-## upstreaming the releases to Node.js and io.js
+## upstreaming the releases to Node
 
 _FRIDAY_
 
-### for Node.js
-
 Before starting, make sure that you're working from a clone of Node.js where:
 
-* a remote named `upstream` points at `https://github.com/joyent/node.git`
+* a remote named `upstream` points at `https://github.com/nodejs/node.git`
 * a remote named `npm` points at `git@github.com:npm/node.git`
 
 Then:
@@ -75,43 +81,7 @@ Then:
 3. Where `x.y.z` is the version to which npm is being upgraded, run:
 
    ```sh
-   cd /path/to/nodejs
-   git checkout v0.12 && git fetch --all && git merge --ff-only upstream/v0.12
-   git checkout -b npm-x.y.z
-   rm -rf deps/npm
-   cd deps
-   tar xfz /path/to/npm/release/npm-x.y.z.tgz
-   cd ..
-   git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
-   git fetch --all && git rebase --whitespace=fix upstream/v0.12
-   git push npm npm-x.y.z
-   ```
-
-4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
-5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is nodejs/v0.12 (_not_ whatever it suggests as the default).
-6. In the body of the PR, link to the release notes for that version. If more than one version of npm has been released since the last time the Node.js team has landed an npm upgrade PR, include separate links for each release. If there's a significant change, like a security fix or something addressing a significant regression, leave a 1-sentence summary highlighting that change. Also include
-
-    ```markdown
-    **r**: @jasnell
-    ```
-
-7. Submit the PR. The CI bots for node will notify #libuv that the new PR has been submitted, so there's no need to notify anyone on the team that it's been created.
-
-### for io.js
-
-Before starting, make sure that you're working from a clone of Node.js where:
-
-* a remote named `upstream` points at `https://github.com/nodejs/node.git`
-* a remote named `npm` points at `git@github.com:npm/io.js.git`
-
-Then:
-
-1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
-2. Run `make release`.
-3. Where `x.y.z` is the version to which npm is being upgraded, run:
-
-   ```sh
-   cd /path/to/io.js
+   cd /path/to/node
    git checkout master && git fetch --all && git merge --ff-only upstream/master
    git checkout -b npm-x.y.z
    rm -rf deps/npm
@@ -119,17 +89,12 @@ Then:
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
    cd ..
    git add -A deps/npm && git commit -m "deps: upgrade to npm x.y.z"
-   git cherry-pick 742b68d # apply @cjihrig's patch combining the changes to to get node-gyp working with io.js
-   git cherry-pick 3bda6cb # apply @piscisaureus patch combining changes enabling delay-load hook by default
-   git cherry-pick e52f963 # apply @rvagg's patch that checks for runtime compatibility for node-gyp
-   git cherry-pick 902c9ca # apply @rvagg's patch to make node-gyp aware of nightly, next-nightly, and rc
-   git cherry-pick 9f727f5 # apply @rvagg's patch to improve RC build detection
    git fetch --all && git rebase --whitespace=fix upstream/master
    git push npm npm-x.y.z
    ```
 
 4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
-5. Go to [the npm fork of io.js](https://github.com/npm/io.js) and create a pull request, ensuring that the base of the PR is node/master.
+5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
 6. In the body of the PR, link to the release notes for that version. Also include
 
     ```markdown
@@ -137,7 +102,7 @@ Then:
     **r**: @chrisdickinson
     ```
 
-to call in reviewers from the io.js side. Then, after @iojs/collaborators have had a chance to review the PR, ping @othiym23 (if he's not running the release) and have him merge the signed-off on PR.
+to call in reviewers from the Node side.
 
 ## Prereleases
 
