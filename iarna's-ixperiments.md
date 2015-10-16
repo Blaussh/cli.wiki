@@ -1,0 +1,10 @@
+If you watch the npm repository you may have noticed branches appearing that are flagged as experiments. These are just little changes I've made to try out and see how I like them. Sometimes we'll fold them into future releases, sometimes they exist purely for my own amusement. They're often missing little details like tests or documentation.
+
+So without further ado:
+
+* [https://github.com/npm/npm/tree/iarna/experiment/no-flat](no-flat) - Adds `--no-flat` and `--partial-flat` command line options to `install`, which create an `npm@2` style and an `npm@3` global's style install respectively.
+* [https://github.com/npm/npm/tree/iarna/experiment/requiresafe](requiresafe) - Adds a validation step that submits your `package.json` and `npm-shrinkwrap.json` to Lyft for validation using their requiresafe service.
+* [https://github.com/npm/npm/tree/iarna/experiment/limit-concurrent-downloads](limit-concurrent-downloads) - Limits concurrent downloads to 10 at a time. Also limits concurrent actions (eg extract, lifecycles, etc) to 10 at a time.
+* [https://github.com/npm/npm/tree/iarna/experiment/install-as-if-this-is-fresh-and-there-is-no-node_modules-yet](install-as-if-this-is-fresh-and-there-is-no-node_modules-yet) - Does what it says on the tin. Definitely doesn't work (yet) if any of your modules include bundled dependencies.
+* [https://github.com/npm/npm/tree/iarna/experiment/disable-networking](disable-networking) - Adds `--no-network` which makes any attempts to fetch anything that's not already in the cache fail. Things that _are_ in the cache automatically 304.
+* [https://github.com/npm/npm/tree/iarna/experiment-bundle-compat](bundle-compat) - Installs bundled dependencies ONLY in the way that `--partial-flat` would above, for compatibility with older 1.x versions of npm (such as those included with 0.8).
