@@ -28,10 +28,10 @@ For the remainder of the week:
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
-1.  [#9558](https://github.com/npm/npm/pull/9558) Land a fix for `npm deprecate` not working on scoped packages.
-2.  node LTS stuff!
-3.  Look into node onboarding
-4.  npm 2.x release
+1.  Work on [NodeFest Tokyo](http://nodefest.jp/2015/) and [play.node](http://nodeconf.kr) talk.
+2.  Address security issue
+3.  [#9443](https://github.com/npm/npm/pull/9443) write tests for `npm it` command
+4.  start poking at rearchitecting `npm-registry-client` and related systems
 
 # Tactical Roadmap
 
