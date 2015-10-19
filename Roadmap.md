@@ -4,6 +4,9 @@
 
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
+1. `npm@1.4.29`: The "cannot install `reactjs/reactivex` for `angular-2`" issues were a tipping point for me.
+2. administrivia: Get through everything assigned to me in Worktime.
+3. road map: Work on making this page closer to a live tool.
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
