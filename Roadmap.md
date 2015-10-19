@@ -1,30 +1,16 @@
 # The npm CLI road map
 
-## Team focus for the week of 2015-09-14
+## Team focus for the week of 2015-10-19
 
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1.  Bootstrap the `next` and `later` sections of the tactical roadmap.
-2.  Update npm's [release process](https://github.com/npm/npm/wiki/Release-Process) to reflect what
-    the team is actually doing.
-3.  Break this road map into smaller pieces.
-4.  More banging on Travis (I'd love to get tests passing reliably for at least
-    npm).
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
-Previously completed…
-
-1. [#9285](https://github.com/npm/npm/issues/9285) Make misc cruft in your node_modules not cause npm@3 to error out.
-2. [#9480](https://github.com/npm/npm/pull/9480) Merged pull request for better error messages when a dependency URL is invalid.
-3. [#9585](https://github.com/npm/npm/pull/9585) Prepared a pull request of updates for the week
-
-For the remainder of the week:
-
-1. Promote 3.3.3 to npm stable!! Probably almost surely!
-2. Put together a project plan, or at least, notes that will lead to a project plan for a UX overhaul of the CLI.
-3. Create anew a starter perf project for npm. This was previously lost in a poorly thought out `git clean`, but this time, THIS TIME, it will exist as an independent repo to make testing different versions easier.
-3. Create a roadmap item for refactoring the installer to take its configuration (3.7 on the roadmap) and tie it back to [#8725](https://github.com/npm/npm/pull/8725).
+1. [#3310](https://github.com/nodejs/node/pull/3310) [#9982](https://github.com/npm/npm/pull/9982) Ongoing npm@3 in node stuff
+2. [#9703](https://github.com/npm/npm/issues/9703) Bugs: Shrinkwrap not doing the right thing
+3. [#9929](https://github.com/npm/npm/pull/9929) Upgrades refactor: Figure out whats up with inconsistent travis results
+4. Working on my Nodevember talk on how the installer works and where its complicated.
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
@@ -41,23 +27,23 @@ LTS releases. `npm@3` is nearing the end of its beta test, and the current goal
 for the CLI team is to include it in Node 5 (and, if the timing lines up, Node
 4).
 
+## `npm@3`
+
+For release the week of 10/19:
+
+-  [v3.3.9](https://github.com/npm/npm/milestones/next-3) A couple of
+  shrinkwrap related fixes, and a revision to how module updates are
+  implemented internally to produce more consistent results.
+
+For release of the week of 10/26:
+
+-  [v3.3.10](https://github.com/npm/npm/milestones/next-next-3) TBD
+
 ## `npm@2`
 
 The `npm@2` release series has been relatively quiet over the last few weeks as
 work proceeds on CLI support for the upcoming team and organization support on
 the primary npm registry.
-
-## `npm@3`
-
-The immediate future of npm@3's beta can be tracked via milestones tagged to it.
-
-For release the week of 9/14:
-
--  [v3.3.4](https://github.com/npm/npm/milestones/3.x-next) A couple of small quality of life patches
-
-For release of the week of 9/21:
-
--  [v3.3.5](https://github.com/npm/npm/milestones/3.x-next-next) Probably new exciting bug reports as we promote npm@3 forward!
 
 # Strategic Roadmap
 
