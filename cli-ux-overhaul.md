@@ -23,9 +23,9 @@ Look at what we're outputting and make this more consistent. Document a standard
 }
 ```
 
-There should be some form of machine readable progress indicator output.
+**There should be some form of machine readable progress indicator output.**
 
-Standardize how we report warnings.
+**Standardize how we report warnings.**
 
 ### errors:
 
@@ -43,6 +43,6 @@ With `--json` errors should should follow the normal output style:
 
 ### misc:
 
-* npmo needs better UX for setting up npm cli particularly, an installer for npm and its config for windows
+* **npmo needs better UX for setting up npm cli particularly, an installer for npm and its config for windows**
 
-* consider rethinking the `latest` tag and what this means across npm install / npm outdated / npm update
+* **consider rethinking the `latest` tag and what this means across npm install / npm outdated / npm update**
