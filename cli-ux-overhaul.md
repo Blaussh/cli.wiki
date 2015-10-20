@@ -23,6 +23,8 @@ Look at what we're outputting and make this more consistent. Document a standard
 }
 ```
 
+There should be some form of machine readable progress indicator output.
+
 Standardize how we report warnings.
 
 ### errors:
