@@ -112,3 +112,4 @@ next 6-18 months.
 1.  <a name="revamped-test-suite"></a>[[Simplify and consolidate npm's tests.|Roadmap-area-of-focus:-tests]]
 1.  <a name="footguns"></a>[[Footguns.|Roadmap-area-of-focus:-footguns]]
 1.  <a name="significant-defects"></a>[[Big bugs.|Roadmap-area-of-focus:-big-bugs]]
+1. Transactional installs.
