@@ -89,6 +89,9 @@ Then:
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
    cd ..
    git add -A deps/npm && git commit -m "deps: upgrade npm ('in LTS' if 2.x) to x.y.z"
+   mv .gitignore gitignore
+   git status # make sure nothing from npm shows up
+   mv gitignore .gitignore
    git fetch --all && git rebase --whitespace=fix upstream/<branch>
    git push npm npm-x.y.z
    ```
