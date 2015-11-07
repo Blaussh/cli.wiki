@@ -17,36 +17,27 @@
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
-1.  Work on [NodeFest Tokyo](http://nodefest.jp/2015/) and [play.node](http://nodeconf.kr) talk.
-2.  Address security issue
-3.  [#9443](https://github.com/npm/npm/pull/9443) write tests for `npm it` command
-4.  start poking at rearchitecting `npm-registry-client` and related systems
+_Kat is currently on the road, speaking at [NodeFest in Tokyo](http://nodefest.jp/2015/) and [PlayNode in Seoul](http://playnode.io/)!_
 
 # Tactical Roadmap
 
-npm is currently supporting two release series. `npm@2` is the current stable
-release series, and will be supported for the Node 0.12 and 4 (maybe: read on)
-LTS releases. `npm@3` is nearing the end of its beta test, and the current goal
-for the CLI team is to include it in Node 5 (and, if the timing lines up, Node
-4).
+npm is currently supporting two release series. `npm@3` is the current stable release series, and is included with Node.js 5. `npm@2` is the legacy / long-term support release series, and will be supported for the Node.js 0.10, 0.12 and 4 LTS releases.
+
+The CLI team is currently forecasting that `npm@4` will be released sometime in the first quarter of 2016. It shouldn't be as large or disruptive a release as `npm@3`, being mostly intended to include a few small changes that are nonetheless breaking.
 
 ## `npm@3`
 
-For release the week of 10/19:
+For release the week of 11/9:
 
--  [v3.3.9](https://github.com/npm/npm/milestones/next-3) A couple of
-  shrinkwrap related fixes, and a revision to how module updates are
-  implemented internally to produce more consistent results.
+-  [v3.3.9](https://github.com/npm/npm/milestones/next-3)
 
-For release of the week of 10/26:
+For release of the week of 11/16:
 
 -  [v3.3.10](https://github.com/npm/npm/milestones/next-next-3) TBD
 
 ## `npm@2`
 
-The `npm@2` release series has been relatively quiet over the last few weeks as
-work proceeds on CLI support for the upcoming team and organization support on
-the primary npm registry.
+`npm@2` is mostly in maintenance mode, having received only dependency upgrades for the last few releases.
 
 # Strategic Roadmap
 

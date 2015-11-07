@@ -1,14 +1,34 @@
-This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), which has a discussion that will be interesting to anybody reading this page.
-
 If you've never done a release you may want to start by looking at [Release Setup](https://github.com/npm/npm/wiki/Release-Setup).
 
-## Before the release
+The CLI supports two release series:
+  * [`npm@3` (`master`)](https://github.com/npm/npm): The latest stable release.
+  * [`npm@2` (`2.x`)](https://github.com/npm/npm/tree/2.x): npm's current long-term support (LTS) release, supported for the benefit of the [Node.js LTS working group](https://github.com/nodejs/LTS/).
 
-_WEDNESDAY_
+## Monday: Planning the release
 
-* Create (or reuse) a `2.x-release` or `3.x-release` branch to merge all changes into before finally releasing it to the respective target branch (so you can rebase/rewrite/etc in a safe sandbox)
+The CLI team meets every Monday at 15:00:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meeting is a Google Hangout attended by the CLI team and other interested stakeholders from npm, Inc., and is open to other interested parties. Please let [forrest@npmjs.com](mailto:forrest@npmjs.com) know if you're interested in joining before 12:00:00 US/Pacific.
 
-We stagger releases between dependency upgrades and pull requests on mainline. The following steps depend on whether it's a PR or a dependency week:
+This meeting's purpose is to determine what to include in that week's release, and typically has an agenda like the following:
+
+1. How many of the CLI team's [in-progress pull requests](https://github.com/npm/npm/pulls) will be ready to ship this week?
+2. Are there too many GitHub issues or pull requests assigned to team members?
+  * [Forrest Norvell](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aothiym23)
+  * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
+  * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
+3. On alternating weeks:
+  * Review available dependency upgrades (`npm outdated -l` against each supported release series (currently `master` and `2.x`)).
+  * Review [outstanding community pull requests](https://github.com/npm/npm/pulls) against `npm/npm`.
+4. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/npm/wiki/npm-maintained-dependencies).
+5. Does the team need to release a new `npm@2` (LTS) this week?
+6. What's going into this week's release?
+7. What does the team want to land in next week's release?
+8. Is there anything marketable in upcoming releases?
+
+## Tuesday: Preparing the release
+
+Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
+
+npm releases alternate between upgrading npm's bundled dependencies and landing pull requests. The following steps depend on whether it's a PR or a dependency week:
 
 If it's a PR week:
 
@@ -19,9 +39,13 @@ If it's a dependencies week:
 * Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
 * Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
 
-## Release process
+## Wednesday: Closing the release
 
-_THURSDAY_
+By Wednesday, at the end of the CLI team's work day, all of the team members have landed the work they intend to ship in that week's release on the release branch. Ideally, everything will have been reviewed by that point, so that on Thursday all that's left to do is the mechanical process of cutting the release. Sometimes things slip a little, but it's a bad idea to still be working on PRs on Thursday, so try to avoid it.
+
+All PRs intended for inclusion in a release should be put into the #npm channel on npm's Slack, along with the developer's judgment on whether this PR is intended for master, LTS, or both.
+
+## Thursday: Cutting the release
 
 npm has a weekly release schedule. The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
 
@@ -128,3 +152,5 @@ Either way, one of the duties of the release manager is to ensure that the stabl
 ## Release managers
 
 The current release managers are Forrest L Norvell / [@othiym23](https://github.com/othiym23), Rebecca Turner / [@iarna](https://github.com/iarna), and Kat Marchán / [@zkat](https://github.com/zkat).
+
+This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), which has a discussion that will be interesting to anybody reading this page.
