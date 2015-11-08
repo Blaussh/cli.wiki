@@ -1,4 +1,4 @@
-Like all of the npm CLI team's process, this page documents what we've put together to help us reach our own goals of consistently releasing high-quality software without giving up on the goal of maintaining a healthy work / life balance. Because the team serves the needs of the npm OSS community, our hope is that having this publicly documented will make it easier for you to contribute to the project in a way that suits you. This is a snapshot of process in progress, and we welcome your feedback and suggestions – in fact, this process was originally requested by [@timoxley](https://github.com/timoxley) in [#5852](https://github.com/npm/npm/issues/5852).
+Like all of the npm CLI team's process, this page documents what we've put together to help us reach our own goals of consistently releasing high-quality software without giving up on the goal of maintaining a healthy work / life balance. Because the team serves the needs of the npm OSS community, our hope is that having this publicly documented will make it easier for you to contribute to the project in a way that suits you. This is a snapshot of process in progress, and we welcome your feedback and suggestions – in fact, this process would not exist had it not been requested by [@timoxley](https://github.com/timoxley) in [#5852](https://github.com/npm/npm/issues/5852).
 
 ## The npm release train
 
@@ -17,14 +17,16 @@ There are two supported release branches for npm:
 Each release has a _release manager_, who is responsible for landing that release's pull requests and dependency upgrades, ensuring that the tests pass for the release branch, writing the release notes, and running through the actual release process (see below). The current release managers are the npm CLI team:
 
 * Forrest L Norvell / [@othiym23](https://github.com/othiym23)
+* Kat Marchán / [@zkat](https://github.com/zkat)
 * Rebecca Turner / [@iarna](https://github.com/iarna)
-* Kat Marchán / [@zkat](https://github.com/zkat).
 
-If you're a release manager and you've never done a release, you may want to start by looking at the [release setup](https://github.com/npm/npm/wiki/Release-Setup).
+If you're a release manager, but haven't yet done a release, you may want to start by looking at the [release setup notes](https://github.com/npm/npm/wiki/Release-Setup).
 
-Every week, the team will also choose a _release referee_, who is responsible for checking in with the release managers and ensuring that they're following their own process (which has proven to be tricky on occasion). The release referee can't also be a release manager in that same week, and also doesn't need to be a member of the release team. This has often been
+Every week, the team will also choose a _release referee_, who is responsible for checking in with the release managers and ensuring that they're following their own process (which has proven to be tricky in the past, as the team sometimes wants to _ship a lot of stuff_ rather than _ship what's ready_, which subverts the entire purpose of having a weekly release cadence). The release referee can't also be a release manager in that same week, and also doesn't need to be a member of the release team. This has often been
 
 * Laurie Voss / [@seldo](https://github.com/seldo)
+
+when Forrest, Kat, or Rebecca haven't been available.
 
 ## npm's weekly cadence
 
@@ -55,14 +57,16 @@ Create a `release-x.y.z` branch on which to land all changes before finally rele
 
 npm releases alternate between upgrading npm's bundled dependencies and landing pull requests. The following steps depend on whether it's a PR or a dependency week:
 
-If it's a PR week:
+All pull requests _must be reviewed_ by a member of the CLI team before being merged into the release branch. The [review process](https://github.com/npm/npm/wiki/code-review-process) is pretty flexible and straightforward, but it _must_ be followed, and if the team decides that a change isn't ready to ship, it'll be punted to the next release with little ceremony. A week isn't too much longer to wait (although in some rare cases, tricky patches have taken up to a few months to be included).
 
-* Review the [open pull requests](https://github.com/npm/npm/pulls) on npm. Those pull requests have their own [review process](https://github.com/npm/npm/wiki/code-review-process). Our goal is to not let any PRs go for more than a week or two without some kind of feedback on next steps. If some are ready, see the [merging guidelines](https://github.com/npm/npm/wiki/merging-guidelines) on how we approach that.
+Once a pull request has been reviewed and :sheep:ed, there is a relatively unfussy [process for merging](https://github.com/npm/npm/wiki/merging-guidelines) the PR.
 
-If it's a dependencies week:
+If it's a dependencies-upgrade week:
 
-* Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
-* Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
+* Dependency upgrades should be landed as commits on the release branch `release-x.y.z`.
+* Look for outdated dependencies with `npm outdated -l`.
+* Each module updated should be done as a single commit with a commit subject of `package@version`.
+* For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
 
 ### Wednesday: Closing the release
 
@@ -72,24 +76,23 @@ All PRs intended for inclusion in a release should be put into the #npm channel 
 
 ### Thursday: Cutting the release
 
+Thursday is release day, and each branch's release manager follows this procedure:
 
-
-The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
-
-1. The release manager ensures that all tests are passing for the release branch. *(TBD: CI should take care of this for us.)*
-2. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes.
-0. The release manager merges all the changes into the respective target branch, from the release branch.
-3. The release manager runs [`npm version minor` or `npm version patch`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
-4. The release manager runs [`make publish`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L178-L183) on the branch. This:
+1. The release manager ensures that all tests are passing for the release branch.
+1. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes.
+1. The release manager gets a CLI team member to review the release notes for content and style.
+1. The release manager merges all the changes into the respective target branch, from the release branch.
+1. The release manager runs [`npm version minor` or `npm version patch`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
+1. The release manager runs [`make publish`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L178-L183) on the branch. This:
     1. Ensures that the docs have been built correctly.
-    2. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
-    3. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described below).
-5. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>. The box that indicates this is a pre-release version should be _checked_.
-6. The release manager edits the previous release(s) that were on testing, _unchecking_ the pre-release checkbox.
-6. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
-7. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
-8. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
-9. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
+    1. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
+    1. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described above).
+1. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>. The box that indicates this is a pre-release version should be _checked_.
+1. The release manager edits the previous release(s) that were on testing, _unchecking_ the pre-release checkbox.
+1. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
+1. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
+1. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
+1. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
 
     ```sh
     git fetch --all
@@ -104,16 +107,16 @@ The release managers publish new releases every Thursday, and follow this proced
     git commit -avm "emptiness" --allow-empty
     ```
 
-10. The release manager tweets about the new release!
+1. The release manager tweets about the new release!
 
 ### Friday: Cleanup, pushing to `nodejs/node`, and triage
 
 #### Update the milestones
 
-1. Rename the _`x`.x-next_ milestone to the actual version number released
-2. Rename the _`x`.x-next-next_ milestone to _`x`.x-next_
-3. Create a new _`x`.x-next-next_ milestone with a due date two weeks out
-4. Go into this week's milestone and close and thank all of the issues / prs that landed this week. Move any that didn't land into the _`x`.x-next_ milestone
+1. Rename the `next-x` milestone to the actual version number released.
+2. Rename the `next-next-x` milestone to `next-x`.
+3. Create a new `next-next-x` milestone with a due date two weeks out.
+4. Go into this week's milestone and close all of the issues / PRs that landed this week, making sure to thank all of the contributors. Move any that didn't land into the `next-next-x` milestone.
 5. Go to the [milestones](https://github.com/npm/npm/milestones) screen and close the now fully completed milestone for this week.
 
 #### Submitting the new `latest-x` to Node.js
@@ -155,3 +158,18 @@ Then:
     ```
 
 to call in reviewers from the Node side.
+
+#### CLI triage
+
+The CLI's triage meeting is on Friday at 11:00:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meeting is a Google Hangout attended by the CLI team, npm, Inc's support team, and other interested stakeholders, and is open to other interested parties. Please let [forrest@npmjs.com](mailto:forrest@npmjs.com) know if you're interested in joining before 12:00:00 US/Pacific.
+
+The purpose of this meeting is to triage the [open issues](https://github.com/npm/npm/issues) on the npm issue tracker. It's intended to ensure that issues aren't left without feedback for too long, and also to train the support team to respond to issues more quickly and accurately. In the future, the support team will probably take over responsibility for labeling all incoming issues and handling the subset that are support requests.
+
+The npm issue tracker is unusually active, and there are a relatively small number of people active on it. This means that the number of open issues and unhandled support requests can get quite large. However, the team is currently working on knocking down the backlog of issues, and hopes to be caught up sometime early in 2016. In general, this is the agenda of the triage meeting, from most to least important:
+
+1. See if any issues have been filed on npm's internal issue tracker that are either highly urgent or have security implications.
+2. Classify unlabeled issues as [`support`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Asupport) tickets, [`feature-request`](https://github.com/npm/npm/labels/feature-request)s, or [`bug`](https://github.com/npm/npm/labels/bug)s.
+3. Assess the urgency and importance of open `bug`s.
+4. Determine if feature requests fit into the CLI [road map](https://github.com/npm/npm/wiki/Roadmap), and if so, in which category.
+
+To date, the team has never made it through all four of these steps in the hour allotted for the meeting.
