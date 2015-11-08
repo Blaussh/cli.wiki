@@ -1,10 +1,34 @@
-If you've never done a release you may want to start by looking at [Release Setup](https://github.com/npm/npm/wiki/Release-Setup).
+Like all of the npm CLI team's process, this page documents what we've put together to help us reach our own goals of consistently releasing high-quality software without giving up on the goal of maintaining a healthy work / life balance. Because the team serves the needs of the npm OSS community, our hope is that having this publicly documented will make it easier for you to contribute to the project in a way that suits you. This is a snapshot of process in progress, and we welcome your feedback and suggestions – in fact, this process was originally requested by [@timoxley](https://github.com/timoxley) in [#5852](https://github.com/npm/npm/issues/5852).
 
-The CLI supports two release series:
+## The npm release train
+
+To allow for community testing (and to minimize the number of _oh oops guess we screwed that up gotta do another official release real quick_ moments), there is a 1-week delay between publishing a new version of npm and labeling it the `latest` (stable) version of npm and [submitting it as a dependency upgrade](https://github.com/nodejs/node/pulls?utf8=%E2%9C%93&q=is%3Apr+label%3Anpm+) to the Node.js project. The newly-published testing release is given a [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `next-x`, where `x` is the semver-major component of that release's version.
+
+* When critical issues are found in the `next-x` releases, a new patch release will be published and retagged as `next-x`, to be promoted to `latest-x` on the following Thursday.
+* This release cadence is optimized for _consistency_ – new releases happen every week, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
+* In the event that there are absolutely no changes on a semver-major branch for a given week, there will be no release for that branch that week. If this happens for a few weeks in a row, we should probably have a talk about what's happening on the project.
+
+There are two supported release branches for npm:
   * [`npm@3` (`master`)](https://github.com/npm/npm): The latest stable release.
   * [`npm@2` (`2.x`)](https://github.com/npm/npm/tree/2.x): npm's current long-term support (LTS) release, supported for the benefit of the [Node.js LTS working group](https://github.com/nodejs/LTS/).
 
-## Monday: Planning the release
+## Release roles
+
+Each release has a _release manager_, who is responsible for landing that release's pull requests and dependency upgrades, ensuring that the tests pass for the release branch, writing the release notes, and running through the actual release process (see below). The current release managers are the npm CLI team:
+
+* Forrest L Norvell / [@othiym23](https://github.com/othiym23)
+* Rebecca Turner / [@iarna](https://github.com/iarna)
+* Kat Marchán / [@zkat](https://github.com/zkat).
+
+If you're a release manager and you've never done a release, you may want to start by looking at the [release setup](https://github.com/npm/npm/wiki/Release-Setup).
+
+Every week, the team will also choose a _release referee_, who is responsible for checking in with the release managers and ensuring that they're following their own process (which has proven to be tricky on occasion). The release referee can't also be a release manager in that same week, and also doesn't need to be a member of the release team. This has often been
+
+* Laurie Voss / [@seldo](https://github.com/seldo)
+
+## npm's weekly cadence
+
+### Monday: Planning the release
 
 The CLI team meets every Monday at 15:00:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meeting is a Google Hangout attended by the CLI team and other interested stakeholders from npm, Inc., and is open to other interested parties. Please let [forrest@npmjs.com](mailto:forrest@npmjs.com) know if you're interested in joining before 12:00:00 US/Pacific.
 
@@ -23,8 +47,9 @@ This meeting's purpose is to determine what to include in that week's release, a
 6. What's going into this week's release?
 7. What does the team want to land in next week's release?
 8. Is there anything marketable in upcoming releases?
+9. Who is this week's release referee?
 
-## Tuesday: Preparing the release
+### Tuesday: Preparing the release
 
 Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
 
@@ -39,15 +64,17 @@ If it's a dependencies week:
 * Review the [open pull requests](https://github.com/npm/npm/wiki/npm-maintained-dependencies) on the packages that feed into npm, and merge any that are ready to go.
 * Look for outdated dependencies with `npm outdated`. Each module updated should be done as a single commit with a commit subject of `package@version`. For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
 
-## Wednesday: Closing the release
+### Wednesday: Closing the release
 
 By Wednesday, at the end of the CLI team's work day, all of the team members have landed the work they intend to ship in that week's release on the release branch. Ideally, everything will have been reviewed by that point, so that on Thursday all that's left to do is the mechanical process of cutting the release. Sometimes things slip a little, but it's a bad idea to still be working on PRs on Thursday, so try to avoid it.
 
 All PRs intended for inclusion in a release should be put into the #npm channel on npm's Slack, along with the developer's judgment on whether this PR is intended for master, LTS, or both.
 
-## Thursday: Cutting the release
+### Thursday: Cutting the release
 
-npm has a weekly release schedule. The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
+
+
+The release managers publish new releases every Thursday, and follow this procedure for each active branch of npm:
 
 1. The release manager ensures that all tests are passing for the release branch. *(TBD: CI should take care of this for us.)*
 2. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes.
@@ -79,9 +106,9 @@ npm has a weekly release schedule. The release managers publish new releases eve
 
 10. The release manager tweets about the new release!
 
-## Update the milestones
+### Friday: Cleanup, pushing to `nodejs/node`, and triage
 
-_FRIDAY_
+#### Update the milestones
 
 1. Rename the _`x`.x-next_ milestone to the actual version number released
 2. Rename the _`x`.x-next-next_ milestone to _`x`.x-next_
@@ -89,9 +116,7 @@ _FRIDAY_
 4. Go into this week's milestone and close and thank all of the issues / prs that landed this week. Move any that didn't land into the _`x`.x-next_ milestone
 5. Go to the [milestones](https://github.com/npm/npm/milestones) screen and close the now fully completed milestone for this week.
 
-## upstreaming the releases to Node
-
-_FRIDAY_
+#### Submitting the new `latest-x` to Node.js
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
@@ -130,27 +155,3 @@ Then:
     ```
 
 to call in reviewers from the Node side.
-
-## Prereleases
-
-To allow for community testing (and to minimize the number of *oh oops guess we screwed that up gotta do another official release real quick* moments), a delay has been introduced between publishing a build of npm and labeling it the `latest` released version of npm.
-
-* When critical issues are found in the `next` or `vX.Y-next` releases, a new patch release will be published and tagged with `next` / `vX.Y-next`, to be promoted to `latest` and / or `vX.Y-latest` on the next Thursday.
-* For now, we're optimizing for release consistency – every release happens on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each prerelease to have been published for a set interval before being promoted to an official release.
-* In the event that there are absolutely no changes on a release series branch for a given week, there will be no prerelease cut for that week. If this happens for a few weeks in a row, we should probably have a talk about what's happening on the project.
-
-## Stable and development branches
-
-From time to time, it may make sense to maintain a stable branch while working on the next (major) version of npm. The `latest` and `next` release tags will always go on this stable branch.
-
-* [@othiym23](https://github.com/othiym23) would prefer it if changes intended for the stable branch be landed on the development (master) branch first, and then cherry-picked onto the stable branch.
-* [@isaacs](https://github.com/isaacs) prefers to merge from the stable branch to the development branch, to preserve the provenance of patches (and to simplify bisecting the revision tree).
-* In practice, the difference between the branches may make [@isaacs](https://github.com/isaacs)'s strategy impracticable, but it should be the strategy tried first, with [@othiym23](https://github.com/othiym23)'s the fallback in cases where the merge is just too gnarly.
-
-Either way, one of the duties of the release manager is to ensure that the stable and development branches are kept in sync at release time.
-
-## Release managers
-
-The current release managers are Forrest L Norvell / [@othiym23](https://github.com/othiym23), Rebecca Turner / [@iarna](https://github.com/iarna), and Kat Marchán / [@zkat](https://github.com/zkat).
-
-This process was originally requested in [#5852](https://github.com/npm/npm/issues/5852), which has a discussion that will be interesting to anybody reading this page.
