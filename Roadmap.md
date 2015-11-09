@@ -4,9 +4,17 @@
 
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
-1. `npm@1.4.29`: The "cannot install `reactjs/reactivex` for `angular-2`" issues were a tipping point for me.
-2. administrivia: Get through everything assigned to me in Worktime.
-3. road map: Work on making this page closer to a live tool.
+1. create labels for all the areas of focus for the road map
+2. finish tweaking release process documentation
+3. create a milestone for `npm@4` with tracking issues for all of the current known breaking changes
+4. manage this week's `npm@2` release (if there is one)
+5. unfinished npm dependency PR merges
+6. provisional plan for test rework (including getting tasks on the road map)
+7. `CHANGELOG.md` style guidelines
+8. PR commit style guidelines
+9. update `CONTRIBUTING.md` to include process changes and links to style guides
+10. find and close as dupes Ionic issues
+11. find and close as dupes basic proxy and SSL errors for new users
 
 ### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
 
