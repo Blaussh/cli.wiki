@@ -1,6 +1,6 @@
 # The npm CLI road map
 
-## Team focus for the week of 2015-10-19
+## Team focus for the week of 2015-11-09
 
 ### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
 
