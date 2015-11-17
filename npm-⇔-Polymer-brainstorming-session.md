@@ -27,7 +27,7 @@ Polymer elements and Web Component packages tend to ship code that is only going
   },
   "browserDependencies": {
     "paper-elements": "^0.5.0",
-    "core-elements": ^0.5.0" 
+    "core-elements": "^0.5.0" 
   }
   ...
 }
