@@ -130,7 +130,7 @@ Then:
 
 1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
 2. Run `make release`.
-3. Where `x.y.z` is the version to which npm is being upgraded, and `<branch>` is either `master` (for `3.x`) or `4.x` (for `2.x` LTS releases) run:
+3. Where `x.y.z` is the version to which npm is being upgraded, and `<branch>` is either `master` (for `3.x`) or `v4.x` (for `2.x` LTS releases) run:
 
    ```sh
    cd /path/to/node
