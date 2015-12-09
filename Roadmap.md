@@ -25,7 +25,7 @@
 
 ### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
 
-_Kat is currently on the road, speaking at [NodeFest in Tokyo](http://nodefest.jp/2015/) and [PlayNode in Seoul](http://playnode.io/)!_
+_Kat is currently out on medical leave but will be back shortly!_
 
 # Tactical Roadmap
 
