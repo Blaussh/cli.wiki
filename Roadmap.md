@@ -1,31 +1,8 @@
 # The npm CLI road map
 
-## Team focus for the week of 2015-11-09
+## Team focus for the week of 2015-01-04
 
-### [@othiym23](https://github.com/othiym23) / Forrest L Norvell (Twitter: [@othiym23](https://twitter.com/othiym23))
-
-1. create labels for all the areas of focus for the road map
-2. finish tweaking release process documentation
-3. create a milestone for `npm@4` with tracking issues for all of the current known breaking changes
-4. manage this week's `npm@2` release (if there is one)
-5. unfinished npm dependency PR merges
-6. provisional plan for test rework (including getting tasks on the road map)
-7. `CHANGELOG.md` style guidelines
-8. PR commit style guidelines
-9. update `CONTRIBUTING.md` to include process changes and links to style guides
-10. find and close as dupes Ionic issues
-11. find and close as dupes basic proxy and SSL errors for new users
-
-### [@iarna](https://github.com/iarna) / Rebecca Turner (Twitter: [@ReBeccaOrg](https://twitter.com/ReBeccaOrg))
-
-1. [#3310](https://github.com/nodejs/node/pull/3310) [#9982](https://github.com/npm/npm/pull/9982) Ongoing npm@3 in node stuff
-2. [#9703](https://github.com/npm/npm/issues/9703) Bugs: Shrinkwrap not doing the right thing
-3. [#9929](https://github.com/npm/npm/pull/9929) Upgrades refactor: Figure out whats up with inconsistent travis results
-4. Working on my Nodevember talk on how the installer works and where its complicated.
-
-### [@zkat](https://github.com/zkat) / Kat Marchán (Twitter: [@maybekatz](https://twitter.com/maybekatz))
-
-_Kat is currently out on medical leave but will be back shortly!_
+We're currently heads-down making the npm test suite more reliable, and working towards having a working CI build for npm on Windows. Forrest is also putting together a presentation on the npm CLI team's 2016 priorities, and writing up a draft document about npm's core design principles / the areas where npm's architecture is and isn't opinionated.
 
 # Tactical Roadmap
 
