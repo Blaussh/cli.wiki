@@ -1,6 +1,6 @@
 # The npm CLI road map
 
-## Team focus for the week of 2015-01-04
+## Team focus for first quarter of 2016
 
 We're currently heads-down making the npm test suite more reliable, and working towards having a working CI build for npm on Windows. Forrest is also putting together a presentation on the npm CLI team's 2016 priorities, and writing up a draft document about npm's core design principles / the areas where npm's architecture is and isn't opinionated.
 
@@ -10,19 +10,29 @@ npm is currently supporting two release series. `npm@3` is the current stable re
 
 The CLI team is currently forecasting that `npm@4` will be released sometime in the first quarter of 2016. It shouldn't be as large or disruptive a release as `npm@3`, being mostly intended to include a few small changes that are nonetheless breaking.
 
+## Pull Requests
+
+Each Monday or Tuesday someone from the team will review all of the outstanding pull requests. Any that are ready to go will be schedule for either that week or the following one. Below you can see what's currently planned.
+
 ## `npm@3`
 
-For release the week of 11/9:
+For release this week:
 
--  [v3.3.9](https://github.com/npm/npm/milestones/next-3)
+-  [PRs](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext+label%3Amerge-to-latest)
 
-For release of the week of 11/16:
+For release next week:
 
--  [v3.3.10](https://github.com/npm/npm/milestones/next-next-3) TBD
+-  [PRs](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-latest)
 
 ## `npm@2`
 
-`npm@2` is mostly in maintenance mode, having received only dependency upgrades for the last few releases.
+For release this week:
+
+-  [PRs](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext+label%3Amerge-to-lts)
+
+For release next week:
+
+-  [PRs](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-lts)
 
 # Strategic Roadmap
 
