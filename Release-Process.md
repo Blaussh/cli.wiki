@@ -74,12 +74,17 @@ By Wednesday, at the end of the CLI team's work day, all of the team members hav
 
 All PRs intended for inclusion in a release should be put into the #npm channel on npm's Slack, along with the developer's judgment on whether this PR is intended for master, LTS, or both.
 
+When selecting PRs to merge, you should use the list appropriate to the release you are preparing:
+
+* [latest](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-latest)
+* [lts](https://github.com/npm/npm/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-lts)
+
 ### Thursday: Cutting the release
 
 Thursday is release day, and each branch's release manager follows this procedure:
 
 1. The release manager ensures that all tests are passing for the release branch.
-1. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes.
+1. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes. You can get a head start on the changelog by running `scripts/gen-changelog`, which will do its machine best to generate a changelog for you and stick it at the top of `CHANGELOG.md`. It's not a very smart script though, so you'll still need to edit the result.
 1. The release manager gets a CLI team member to review the release notes for content and style.
 1. The release manager merges all the changes into the respective target branch, from the release branch.
 1. The release manager runs [`npm version minor` or `npm version patch`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
@@ -144,6 +149,7 @@ Then:
    mv .gitignore gitignore
    git status # make sure nothing from npm shows up
    mv gitignore .gitignore
+   tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
    git fetch --all && git rebase --whitespace=fix upstream/<branch>
    git push npm npm-x.y.z
    ```
