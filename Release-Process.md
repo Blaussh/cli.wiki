@@ -149,12 +149,22 @@ Then:
    mv .gitignore gitignore
    git status # make sure nothing from npm shows up
    mv gitignore .gitignore
+   # build a new copy of node, the `icu` bits are needed by the license builder
+   # the path bits make sure you're using stock system components
+   PATH=/sbin:/usr/sbin:/bin:/usr/bin ./configure --with-intl=small-icu --download=icu
+   PATH=/sbin:/usr/sbin:/bin:/usr/bin make
    tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
    git fetch --all && git rebase --whitespace=fix upstream/<branch>
    git push npm npm-x.y.z
    ```
 
-4. Run `./configure && make test-npm` and ensure that all of npm's tests continue to pass with the new version of npm.
+4. Run the tests with this new version of node with:
+   ```
+   PATH=/sbin:/usr/sbin:/bin:/usr/bin make test-npm
+   ```
+   The path bit is _especially_ important here as it ensures that there's no
+   way for you to accidentally use the wrong version of node or npm to test
+   with.
 5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
 6. In the body of the PR, link to the release notes for that version. Also include
 
