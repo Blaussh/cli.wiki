@@ -139,8 +139,7 @@ Then:
 
    ```sh
    cd /path/to/node
-   git checkout <branch> && git fetch --all && git merge --ff-only upstream/<branch>
-   git checkout -b npm-x.y.z
+   git fetch --all && git checkout -b npm-x.y.z upstream/<branch>
    rm -rf deps/npm
    cd deps
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
