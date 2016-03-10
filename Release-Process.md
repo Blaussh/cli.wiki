@@ -50,6 +50,7 @@ This meeting's purpose is to determine what to include in that week's release, a
 7. What does the team want to land in next week's release?
 8. Is there anything marketable in upcoming releases?
 9. Who is this week's release referee?
+10. Update release milestones & the road map weekly focus.
 
 ### Tuesday: Preparing the release
 
