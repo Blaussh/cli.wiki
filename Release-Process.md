@@ -10,7 +10,7 @@ To allow for community testing (and to minimize the number of _oh oops guess we 
 
 There are two supported release branches for npm:
   * [`npm@3` (`master`)](https://github.com/npm/npm): The latest stable release.
-  * [`npm@2` (`2.x`)](https://github.com/npm/npm/tree/2.x): npm's current long-term support (LTS) release, supported for the benefit of the [Node.js LTS working group](https://github.com/nodejs/LTS/).
+  * [`npm@2` (`lts`)](https://github.com/npm/npm/tree/lts): npm's current long-term support (LTS) release, supported for the benefit of the [Node.js LTS working group](https://github.com/nodejs/LTS/).
 
 ## Release roles
 
@@ -42,7 +42,7 @@ This meeting's purpose is to determine what to include in that week's release, a
   * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
   * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
 3. On alternating weeks:
-  * Review available dependency upgrades (`npm outdated -l` against each supported release series (currently `master` and `2.x`)).
+  * Review available dependency upgrades (`npm outdated -l` against each supported release series (currently `master` and `lts`)).
   * Review [outstanding community pull requests](https://github.com/npm/npm/pulls) against `npm/npm`.
 4. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/npm/wiki/npm-maintained-dependencies).
 5. Does the team need to release a new `npm@2` (LTS) this week?
@@ -145,7 +145,7 @@ Then:
    cd deps
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
    cd ..
-   git add -A deps/npm && git commit -m "deps: upgrade npm ('in LTS' if 2.x) to x.y.z"
+   git add -A deps/npm && git commit -m "deps: upgrade npm ('in LTS' if lts) to x.y.z"
    mv .gitignore gitignore
    git status # make sure nothing from npm shows up
    mv gitignore .gitignore
