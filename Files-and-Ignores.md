@@ -31,6 +31,7 @@ If the files array is omitted, everything except automatically-excluded files wi
 * A trailing `/` in `files` does nothing.
 * npm automatically includes and excludes certain files, regardless of your settings. The entire list is [in the npm documentation for `package.json`](https://docs.npmjs.com/files/package.json#files).
 * `node_modules/` gets special treatment. If you want to include dependencies in your publish, use `bundledDependencies`.
+* _"The consequences are undefined"_ if you try to negate any of the `files` entries (that is, `"!foo.js"`). Please don't. Use `.npmignore`.
 
 # `npmignore`
 
@@ -50,6 +51,7 @@ There are various issues with inconsistent or unexpected behavior around ignores
 * You can have nested `.npmignore` files in your project. They will match starting from their current directory.
 * Lines prefixed with `/` will only match entries starting from the current location of that `.npmignore`. For example, `/foo` will match `foo` and not `lib/foo`, but `foo` will match both.
 * `./` is invalid syntax for both `gitignore` and `npmignore` if you're intending to match starting from the current directory. Use `/` instead.
+* `npmignore` syntax is otherwise identical to the `files` syntax, for ignoring: that means globs, automatic subdirs, etc, all work the same way.
 
 # Known issues
 
