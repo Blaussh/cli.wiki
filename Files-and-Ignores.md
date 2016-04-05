@@ -55,7 +55,6 @@ There are various issues with inconsistent or unexpected behavior around ignores
 
 # Known issues
 
-* [`#12208`](https://github.com/npm/npm/issues/12208) - `bundledDependencies` could use better documentation.
 * [`#11669`](https://github.com/npm/npm/pull/11669) - `.npmignore` entries should trump entries in the files array
 * [`#5673`](https://github.com/npm/npm/issues/5673) - There is no user-level or global `npmignore`.
 * [`#8510`](https://github.com/npm/npm/issues/8510) - `main` file should be included automatically, regardless of `files` setting.
