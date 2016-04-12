@@ -61,7 +61,7 @@ There are various issues with inconsistent or unexpected behavior around ignores
 * [`#8791`](https://github.com/npm/npm/issues/8791) - npm does not warn if files explicitly referenced in `files` do not exist.
 * [`#3968`](https://github.com/npm/npm/issues/3968) - npm doesn't respect .gitignore if ignored folder has an index.js in it. 
 
-Note: Several of the above already have partial fixes written. Wanna help? Check in on the issue, and you can help get them over the finish line!
+Note: Several of the above already have partial fixes written. Wanna help? Check in on the issue, and you can help get them over the finish line! There's [a Files and Ignores milestone](https://github.com/npm/npm/milestones/Files%20and%20Ignores) to track these issues, which is the most up-to-date source of info.
 
 # Implementation
 
