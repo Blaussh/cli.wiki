@@ -59,6 +59,7 @@ There are various issues with inconsistent or unexpected behavior around ignores
 * [`#5673`](https://github.com/npm/npm/issues/5673) - There is no user-level or global `npmignore`.
 * [`#8510`](https://github.com/npm/npm/issues/8510) - `main` file should be included automatically, regardless of `files` setting.
 * [`#8791`](https://github.com/npm/npm/issues/8791) - npm does not warn if files explicitly referenced in `files` do not exist.
+* [`#3968`](https://github.com/npm/npm/issues/3968) - npm doesn't respect .gitignore if ignored folder has an index.js in it. 
 
 Note: Several of the above already have partial fixes written. Wanna help? Check in on the issue, and you can help get them over the finish line!
 
