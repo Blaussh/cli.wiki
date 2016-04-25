@@ -52,7 +52,7 @@ This meeting's purpose is to determine what to include in that week's release, a
 9. Who is this week's release referee?
 10. Update release milestones & the road map weekly focus.
 
-### Tuesday: Preparing the release
+### Tuesday: CLI team meeting & preparing the release
 
 Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
 
