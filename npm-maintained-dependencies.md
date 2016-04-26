@@ -4,6 +4,7 @@ The following modules are required, bundled and maintained by npm:
 * [fs-vacuum](https://github.com/npm/fs-vacuum)
 * [fs-write-stream-atomic](https://github.com/npm/fs-write-stream-atomic)
 * [fstream](https://github.com/npm/fstream)
+* [fstream-ignore](https://github.com/isaacs/fstream-ignore)
 * [fstream-npm](https://github.com/isaacs/fstream-npm)
 * [hosted-git-info](https://github.com/npm/hosted-git-info)
 * [inflight](https://github.com/isaacs/inflight)
