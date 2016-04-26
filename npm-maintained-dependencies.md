@@ -57,4 +57,5 @@ The following modules are dev dependencies that are maintained by npm:
 The following modules are dev dependencies and are maintained by npm employees:
 
 * [tap](https://github.com/isaacs/node-tap)
+* [tacks](https://github.com/iarna/tacks)
 * [require-inject](https://github.com/iarna/require-inject)
