@@ -1,14 +1,16 @@
 # The npm CLI road map
 
-## Team focus for first quarter of 2016
+## Team focus for the week of 2016-04-09
 
-We're currently heads-down making the npm test suite more reliable, and working towards having a working CI build for npm on Windows. Forrest is also putting together a presentation on the npm CLI team's 2016 priorities, and writing up a draft document about npm's core design principles / the areas where npm's architecture is and isn't opinionated.
+[**@othiym23**](https://github.com/othiym23) is (still) concentrating on [writing tests](https://github.com/npm/fstream/pull/51) for [`fstream`](http://npm.im/fstream) as part of resolving [#5082](https://github.com/npm/npm/issues/5082). [**@evanlucas**](https://github.com/evanlucas) has [come up with a probable fix](https://github.com/npm/fstream/pull/50), but in the absence of comprehensive tests for `fstream`, it's very hard to say if there are other race conditions that are hidden more deeply in the code. Forrest also intends to work with [**@TheAlphaNerd**](https://github.com/TheAlphaNerd) to ensure that regression tests are added to [`citgm`](https://github.com/nodejs/citgm) (Canary in the Gold Mine) to ensure that future Node upgrades don't break npm publishing. Should he finish that work this week (he intended to finish it last week, but several things came up), he will work on fixing several issues with npm's CI environments (both Travis and AppVeyor).
+
+[**@iarna**](https://github.com/iarna) and [**@zkat**](https://github.com/zkat) are concentrating on working through the CLI's list of [severe known issues](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Abig-bug). In addition, Rebecca is starting implementation of the first piece of [adding CLI analytics and supportability metrics](https://github.com/npm/npm/issues/12529), and Kat is working on refining the definition of another new feature intended to support some upcoming new features from the registry.
 
 # Tactical Roadmap
 
 npm is currently supporting two release series. `npm@3` is the current stable release series, and is included with Node.js 5. `npm@2` is the legacy / long-term support release series, and will be supported for the Node.js 0.10, 0.12 and 4 LTS releases.
 
-The CLI team is currently forecasting that `npm@4` will be released sometime in the first quarter of 2016. It shouldn't be as large or disruptive a release as `npm@3`, being mostly intended to include a few small changes that are nonetheless breaking.
+The CLI team is currently forecasting that `npm@4` will be released sometime in the first half of 2016. It shouldn't be as large or disruptive a release as `npm@3`, being mostly intended to include a few small changes that are nonetheless breaking.
 
 ## Pull Requests
 
