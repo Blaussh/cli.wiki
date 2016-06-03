@@ -31,8 +31,8 @@ Signing Key
 
 You're also going to need a gpg key to sign releases with. We've been using https://keybase.io/ to store/verify our public keys.
 
-Setuping up for Node/io.js
---------------------------
+Setuping up for Node.js
+-----------------------
 
 To send pull requests with the new npm you'll need clones of the legacy Node.js:
 
