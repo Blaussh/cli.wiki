@@ -63,28 +63,26 @@ noted.
 
 ## Local Specifiers
 
-Throughout I will be discussion what currently happens in **v2** and **v3**
-of npm, as well as what I propose the correct behavior going forward should
-be (as **NEW**), if different than **v3**'s behavior.
+## Local Specifiers
 
+Local specifiers were added at the very end of the 2.x alpha/beta cycle,
+and the behavior was never written down.
 
 ### When installing from a command line argument:
 
 * **v2** Resolve relative to CWD.
-* **v3** Resolve relative to module root.
-* **NEW** Resolve relative to CWD.
+* **v3** Resolve relative to module root. _I consider this a bug._
 
 ### When installing from a `package.json`:
 
-* **v2** Relative to TOP level module root
-* **v3** Resolve relative to module root
+* **v2** Relative to module root
+* **v3** Relative to module root
 
 ### When installing from a `npm-shrinkwrap.json`'s `resolved` or `from`:
 
 * **v2** Relative to the `npm-shrinkwrap.json`.
 * **v3** Currently: Relative to containing module's root
   (BUG! Previous behavior was relative to the `npm-shrinkwrap.json`)
-* **v4** Relative to the `npm-shrinkwrap.json`.
 
 ### When saving to `package.json`:
 
