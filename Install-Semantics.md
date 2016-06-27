@@ -60,3 +60,43 @@ noted.
 * `--save-exact`
 * `--production`
 * `--dev`
+
+## Local Specifiers
+
+Throughout I will be discussion what currently happens in **v2** and **v3**
+of npm, as well as what I propose the correct behavior going forward should
+be (as **NEW**), if different than **v3**'s behavior.
+
+
+### When installing from a command line argument:
+
+* **v2** Resolve relative to CWD.
+* **v3** Resolve relative to module root.
+* **NEW** Resolve relative to CWD.
+
+### When installing from a `package.json`:
+
+* **v2** Relative to TOP level module root
+* **v3** Resolve relative to module root
+
+### When installing from a `npm-shrinkwrap.json`'s `resolved` or `from`:
+
+* **v2** Relative to the `npm-shrinkwrap.json`.
+* **v3** Currently: Relative to containing module's root
+  (BUG! Previous behavior was relative to the `npm-shrinkwrap.json`)
+* **v4** Relative to the `npm-shrinkwrap.json`.
+
+### When saving to `package.json`:
+
+* **v2** `file:` relative to the `package.json`.<br>
+  _Bug: When cwd != the `package.json` path, saves a **non-file-type specifier**._
+* **v3** If path is under the `package.json` path, `file:` relative to the
+  `package.json`, otherwise absolute `file:` URL.
+
+### When saving to `npm-shrinkwrap.json` the `from` property is:
+
+* **v2, v3** A raw relative path, eg `../example`
+
+### When saving to `npm-shrinkwrap.json` the `resolved` property is:
+
+* **v2, v3** A `file:` URL with a relative path, eg `file:../example`
