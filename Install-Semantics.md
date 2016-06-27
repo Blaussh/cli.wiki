@@ -63,26 +63,24 @@ noted.
 
 ## Local Specifiers
 
-## Local Specifiers
-
-Local specifiers were added at the very end of the 2.x alpha/beta cycle,
-and the behavior was never written down.
+Local specifiers (that is, packages installed from local folders or files)
+were added at the very end of the 2.x alpha/beta cycle, but at their interaction
+with other features was not comphrensively documented.
 
 ### When installing from a command line argument:
 
 * **v2** Resolve relative to CWD.
-* **v3** Resolve relative to module root. _I consider this a bug._
+* **v3** Resolve relative to module root. _This is a bug, v2 behavior will be restored._
 
 ### When installing from a `package.json`:
 
-* **v2** Relative to module root
-* **v3** Relative to module root
+* **v2, v3** Relative to module root
 
 ### When installing from a `npm-shrinkwrap.json`'s `resolved` or `from`:
 
-* **v2** Relative to the `npm-shrinkwrap.json`.
-* **v3** Currently: Relative to containing module's root
-  (BUG! Previous behavior was relative to the `npm-shrinkwrap.json`)
+* **v2** (and < 3.9.0) Relative to the `npm-shrinkwrap.json`.
+* **v3** (>= 3.9.0) Relative to containing module's root
+  _This is a bug, v2 behavior will be restored._
 
 ### When saving to `package.json`:
 
@@ -90,6 +88,9 @@ and the behavior was never written down.
   _Bug: When cwd != the `package.json` path, saves a **non-file-type specifier**._
 * **v3** If path is under the `package.json` path, `file:` relative to the
   `package.json`, otherwise absolute `file:` URL.
+* **NEW** Absolute versus relative should follow the command line.  If you
+  used an absolute path it should save an absolute path.  If you used a
+  relative path, it should save a relative path.
 
 ### When saving to `npm-shrinkwrap.json` the `from` property is:
 
