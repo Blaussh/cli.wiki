@@ -129,7 +129,7 @@ Thursday is release day, and each branch's release manager follows this procedur
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
-* a remote named `upstream` points at `https://github.com/nodejs/node.git`
+* a remote named `downstream` points at `https://github.com/nodejs/node.git`
 * a remote named `npm` points at `git@github.com:npm/node.git`
 
 Then:
@@ -140,7 +140,7 @@ Then:
 
    ```sh
    cd /path/to/node
-   git fetch --all && git checkout -b npm-x.y.z upstream/<branch>
+   git fetch --all && git checkout -b npm-x.y.z downstream/<branch>
    rm -rf deps/npm
    cd deps
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
@@ -154,7 +154,7 @@ Then:
    PATH=/sbin:/usr/sbin:/bin:/usr/bin ./configure --with-intl=small-icu --download=icu
    PATH=/sbin:/usr/sbin:/bin:/usr/bin make
    tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
-   git fetch --all && git rebase --whitespace=fix upstream/<branch>
+   git fetch --all && git rebase --whitespace=fix downstream/<branch>
    git push npm npm-x.y.z
    ```
 
