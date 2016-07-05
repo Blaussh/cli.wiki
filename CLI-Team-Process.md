@@ -32,7 +32,7 @@ when Forrest, Kat, or Rebecca haven't been available.
 
 ### Monday: Planning the release
 
-The CLI team meets every Monday at 15:00:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meeting is a Google Hangout attended by the CLI team and other interested stakeholders from npm, Inc., and is open to other interested parties. Please let [forrest@npmjs.com](mailto:forrest@npmjs.com) know if you're interested in joining before 12:00:00 US/Pacific.
+The CLI team meets every Monday at 13:30:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meetings are private, but can be joined by interested community members on a Google Hangout by request.
 
 This meeting's purpose is to determine what to include in that week's release, and typically has an agenda like the following:
 
@@ -52,7 +52,7 @@ This meeting's purpose is to determine what to include in that week's release, a
 9. Who is this week's release referee?
 10. Update release milestones & the road map weekly focus.
 
-### Tuesday: CLI team meeting & preparing the release
+### Tuesday: preparing the release
 
 Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
 
