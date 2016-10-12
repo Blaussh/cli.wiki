@@ -46,7 +46,7 @@ There are various issues with inconsistent or unexpected behavior around ignores
 
 ### Details
 
-* If there is a `.gitignore` file, and `.npmignore` is missing, `.gitignore`'s contents will be used *instead*: That means `.npmignore` trumps `.gitignore`: They are not merged.
+* If there is a `.gitignore` file, and `.npmignore` is missing, `.gitignore`'s contents will be used *instead*: That means `.npmignore` trumps `.gitignore`: They are not merged. Furthermore, [`.gitignore` will be renamed to `.npmignore` in the resulting tarball](https://github.com/npm/npm/issues/1862).
 * Entries matched by `files` will be included, regardless of `.npmignore` settings. This is [also a known issue](#known-issues).
 * You can have nested `.npmignore` files in your project. They will match starting from their current directory.
 * Lines prefixed with `/` will only match entries starting from the current location of that `.npmignore`. For example, `/foo` will match `foo` and not `lib/foo`, but `foo` will match both.
