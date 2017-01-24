@@ -1,17 +1,13 @@
-Like all of the npm CLI team's process, this page documents what we've put together to help us reach our own goals of consistently releasing high-quality software without giving up on the goal of maintaining a healthy work / life balance. Because the team serves the needs of the npm OSS community, our hope is that having this publicly documented will make it easier for you to contribute to the project in a way that suits you. This is a snapshot of process in progress, and we welcome your feedback and suggestions – in fact, this process would not exist had it not been requested by [@timoxley](https://github.com/timoxley) in [#5852](https://github.com/npm/npm/issues/5852).
+## Release Cadence
 
-#### NEW RELEASE CADENCE
-
-Releasing npm has been, for the most part, a very prominent part of our weekly process. As part of our efforts to find the most effective ways to allocate our team's resources, we decided a few months ago that we would slow our releases down to a monthly cadence, and see if we found ourselves with as much extra time and attention as we expected to have. Process experiments are useful for finding more effective ways to do our work, and after a quarter we've gotten some interesting insight into how much overhead our release process takes.
-
-After the third consecutive monthly release, on October 6th, the team will start releasing new versions of npm every two weeks. As of now, we believe this gives us the best balance of timely releases (and a steady trickle of new features) to release process overhead. Does this affect you significantly? Let us know!
+We do releases every two calendar weeks on Thursdays.
 
 ## The npm release train
 
 To allow for community testing (and to minimize the number of _oh oops guess we screwed that up gotta do another official release real quick_ moments), there is a delay between publishing a new version of npm and labeling it the `latest` (stable) version of npm. As part of the release process, the newly-published testing release is given a [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `next-x`, where `x` is the semver-major component of that release's version.
 
 * When critical issues are found in the `next-x` releases, a new patch release will be published and retagged as `next-x`, to be promoted to `latest-x` on the following Thursday.
-* This release cadence is optimized for _consistency_ – new releases happen every four weeks, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
+* This release cadence is optimized for _consistency_ – new releases happen every two weeks, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
 * In the event that there are absolutely no changes on a semver-major branch for a given release day, there will be no release for that branch. If this happens for a few releases in a row, we should probably have a talk about what's happening on the project.
 
 There are two supported release branches for npm:
@@ -22,7 +18,6 @@ There are two supported release branches for npm:
 
 Each release has a _release manager_, who is responsible for landing that release's pull requests and dependency upgrades, ensuring that the tests pass for the release branch, writing the release notes, and running through the actual release process (see below). The current release managers are the npm CLI team:
 
-* Forrest L Norvell / [@othiym23](https://github.com/othiym23)
 * Kat Marchán / [@zkat](https://github.com/zkat)
 * Rebecca Turner / [@iarna](https://github.com/iarna)
 
@@ -32,7 +27,7 @@ Every week, the team will also choose a _release referee_, who is responsible fo
 
 * Laurie Voss / [@seldo](https://github.com/seldo)
 
-when Forrest, Kat, or Rebecca haven't been available.
+when Kat or Rebecca haven't been available.
 
 ## npm's weekly cadence
 
@@ -44,7 +39,6 @@ This meeting's purpose is to determine what to include in that week's release, a
 
 1. How many of the CLI team's [in-progress pull requests](https://github.com/npm/npm/pulls) will be ready to ship this week?
 2. Are there too many GitHub issues or pull requests assigned to team members?
-  * [Forrest Norvell](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aothiym23)
   * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
   * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
 3. On alternating weeks:
@@ -180,18 +174,3 @@ Then:
     ```
 
 to call in reviewers from the Node side.
-
-#### CLI triage
-
-The CLI's triage meeting is on Friday at 11:00:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meeting is a Google Hangout attended by the CLI team, npm, Inc's support team, and other interested stakeholders, and is open to other interested parties. Please let [forrest@npmjs.com](mailto:forrest@npmjs.com) know if you're interested in joining before 12:00:00 US/Pacific.
-
-The purpose of this meeting is to triage the [open issues](https://github.com/npm/npm/issues) on the npm issue tracker. It's intended to ensure that issues aren't left without feedback for too long, and also to train the support team to respond to issues more quickly and accurately. In the future, the support team will probably take over responsibility for labeling all incoming issues and handling the subset that are support requests.
-
-The npm issue tracker is unusually active, and there are a relatively small number of people active on it. This means that the number of open issues and unhandled support requests can get quite large. However, the team is currently working on knocking down the backlog of issues, and hopes to be caught up sometime early in 2016. In general, this is the agenda of the triage meeting, from most to least important:
-
-1. See if any issues have been filed on npm's internal issue tracker that are either highly urgent or have security implications.
-2. Classify unlabeled issues as [`support`](https://github.com/npm/npm/issues?q=is%3Aopen+is%3Aissue+label%3Asupport) tickets, [`feature-request`](https://github.com/npm/npm/labels/feature-request)s, or [`bug`](https://github.com/npm/npm/labels/bug)s.
-3. Assess the urgency and importance of open `bug`s.
-4. Determine if feature requests fit into the CLI [road map](https://github.com/npm/npm/wiki/Roadmap), and if so, in which category.
-
-To date, the team has never made it through all four of these steps in the hour allotted for the meeting.
