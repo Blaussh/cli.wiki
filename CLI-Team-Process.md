@@ -93,6 +93,7 @@ Thursday is release day, and each branch's release manager follows this procedur
     1. Ensures that the docs have been built correctly.
     1. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
     1. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described above).
+    1. NOTE: make sure you have github and npm write permissions!
 1. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>. The box that indicates this is a pre-release version should be _checked_.
 1. The release manager edits the previous release(s) that were on testing, _unchecking_ the pre-release checkbox.
 1. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
