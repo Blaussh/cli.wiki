@@ -137,16 +137,15 @@ Then:
 
 1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
 2. Run `make release`.
-3. Where `x.y.z` is the version to which npm is being upgraded, and `<branch>` is either `master` (for `3.x`) or `v4.x-staging` (for `2.x` LTS releases) run:
-
+3. Where `x.y.z` is the version to which npm is being upgraded:
    ```sh
    cd /path/to/node
-   git fetch --all && git checkout -b npm-x.y.z downstream/<branch>
+   git fetch --all && git checkout -b npm-x.y.z downstream/master
    rm -rf deps/npm
    cd deps
    tar xfz /path/to/npm/release/npm-x.y.z.tgz
    cd ..
-   git add -A deps/npm && git commit -m "deps: upgrade npm ('in LTS' if lts) to x.y.z"
+   git add -A deps/npm && git commit -m "deps: upgrade npm to x.y.z"
    mv .gitignore gitignore
    git status # make sure nothing from npm shows up
    mv gitignore .gitignore
@@ -155,7 +154,7 @@ Then:
    PATH=/sbin:/usr/sbin:/bin:/usr/bin ./configure --with-intl=small-icu --download=icu
    PATH=/sbin:/usr/sbin:/bin:/usr/bin make
    tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
-   git fetch --all && git rebase --whitespace=fix downstream/<branch>
+   git fetch --all && git rebase --whitespace=fix downstream/master
    git push npm npm-x.y.z
    ```
 
