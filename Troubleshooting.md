@@ -264,6 +264,29 @@ If this does not fix the problem, then you may have an SSL-intercepting proxy.
 and
 [#16132 (comment)](https://github.com/npm/npm/issues/16132#issuecomment-288857431))
 
+```
+npm ERR! code UNABLE_TO_GET_ISSUER_CERT_LOCALLY
+```
+
+This error means that there's a TLS certificate in the chain that is signed by
+an unknown certificate authority (CA). Presumably, this is the certificate used
+by one's HTTPS proxy. The solution is to configure the
+[`cafile`](https://docs.npmjs.com/misc/config#cafile) value:
+
+``` bash
+$ npm config set cafile /path/to/your/file.pem
+```
+
+If you need to, you can generate a `.pem` file from a `.crt` one with:
+
+``` bash
+$ openssl x509 -inform der -in /path/to/the.crt -out /path/to/the/file.pem
+```
+
+For more discussion on this error, see
+[#9580](https://github.com/npm/npm/issues/9580) and
+[nodejs/node#3742](https://github.com/nodejs/node/issues/3742).
+
 ### SSL-intercepting proxy
 
 Unsolved. See https://github.com/npm/npm/issues/9282
