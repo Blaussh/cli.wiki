@@ -258,8 +258,11 @@ Either:
 * upgrade your version of npm `npm install npm -g --ca=""`
 * tell your current version of npm to use known registrars `npm config set ca=""`
 
-If this does not fix the problem, then you may have an SSL-intercepting proxy. 
-(For example, https://github.com/npm/npm/issues/7439#issuecomment-76024878)
+If this does not fix the problem, then you may have an SSL-intercepting proxy.
+(For example, Kaspersky: 
+[#7439 (comment)](https://github.com/npm/npm/issues/7439#issuecomment-76024878)
+and
+[#16132 (comment)](https://github.com/npm/npm/issues/16132#issuecomment-288857431))
 
 ### SSL-intercepting proxy
 
