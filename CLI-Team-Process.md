@@ -113,7 +113,8 @@ Thursday is release day, and each branch's release manager follows this procedur
     ```sh
     git commit -avm "emptiness" --allow-empty
     ```
-
+1. Post the release notes to [Github Releases](https://github.com/npm/npm/releases).
+1. Post the release notes to [the npmjs tumblog](http://blog.npmjs.org).
 1. The release manager tweets about the new release!
 
 ### Friday: Cleanup, pushing to `nodejs/node`, and triage
