@@ -84,20 +84,16 @@ When selecting PRs to merge, you should use the list appropriate to the release 
 
 Thursday is release day, and each branch's release manager follows this procedure:
 
-1. The release manager ensures that all tests are passing for the release branch.
+1. The release manager ensures that all tests are passing for the release branch (usually `release-next` or `release-next-<n>`).
 1. The release manager updates the [changelog](https://github.com/npm/npm/blob/master/CHANGELOG.md) with salient changes for that release, calling out any breaking changes. You can get a head start on the changelog by running `scripts/gen-changelog`, which will do its machine best to generate a changelog for you and stick it at the top of `CHANGELOG.md`. It's not a very smart script though, so you'll still need to edit the result.
 1. The release manager gets a CLI team member to review the release notes for content and style.
-1. The release manager merges all the changes into the respective target branch, from the release branch.
-1. The release manager runs [`npm version minor` or `npm version patch`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
+1. The release manager runs [`npm version <version>`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. If it's a new patch or minor version, it should be `X.Y.Z-next.0`. If it's a patch to an existing prerelease, increment the number. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member.
 1. The release manager runs [`make publish`](https://github.com/npm/npm/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L178-L183) on the branch. This:
     1. Ensures that the docs have been built correctly.
     1. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
     1. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described above).
     1. NOTE: make sure you have github and npm write permissions!
-1. The release manager cuts and pastes the release notes to the tag notes for the release at <https://github.com/npm/npm/releases>. The box that indicates this is a pre-release version should be _checked_.
-1. The release manager edits the previous release(s) that were on testing, _unchecking_ the pre-release checkbox.
-1. The release manager runs `npm dist-tag ls` to find out what the current version of `npm@next` is, and uses `npm dist-tag set` to set that version to be `latest`.
-1. The release manager runs `npm dist-tag set npm@<version> next`, where `<version>` is the version that was just published.
+1. The release manager runs `npm dist-tag set npm@<new-version> next` (or, `next-<n>` if doing a prerelease for a different major version line)
 1. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
 1. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
 
@@ -113,7 +109,7 @@ Thursday is release day, and each branch's release manager follows this procedur
     ```sh
     git commit -avm "emptiness" --allow-empty
     ```
-1. Post the release notes to [Github Releases](https://github.com/npm/npm/releases).
+1. Post the release notes to [Github Releases](https://github.com/npm/npm/releases). Make sure to remove extra newlines from the original, to preserve text flow in browsers.
 1. Post the release notes to [the npmjs tumblog](http://blog.npmjs.org).
 1. The release manager tweets about the new release!
 
