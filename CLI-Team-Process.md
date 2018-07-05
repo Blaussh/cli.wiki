@@ -111,6 +111,7 @@ Thursday is release day, and each branch's release manager follows this procedur
     ```
 1. Post the release notes to [Github Releases](https://github.com/npm/npm/releases). Make sure to remove extra newlines from the original, to preserve text flow in browsers.
 1. Post the release notes to [the npmjs tumblog](http://blog.npmjs.org).
+1. Post a link to the tumblog notes to [npm.community #announcements](https://npm.community/c/announcements).
 1. The release manager tweets about the new release!
 
 ### Friday: Cleanup, pushing to `nodejs/node`, and triage
