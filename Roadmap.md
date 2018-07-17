@@ -9,8 +9,6 @@ The week of April 23rd, 2018, `npm@6` is going to be promoted to `latest` and so
 The breaking changes in `npm@7` should not be disruptive but are important:
 
 *   `npm login` and `npm adduser` will finally be split apart. Up till now they’ve been the same command, which is why `npm login` prompted for an email address.
-*   `npm init` will be getting an overhaul, both with allowing easy third-party init templates and with some new one’s from us, to help you configure your CI and git environments.
-*   Changes to how npm runs under `sudo` and how it handles permissions as root to make it less surprising. Look for a new RFC soon!
 *   The `npm link` rewrite as described in its associated RFC.
 *   Output from `preinstall`, `install` and `postinstall` scripts when running for a dependency will have their output captured and it will only be displayed if there’s an error. They will run with `stdin` closed. This means that install lifecycle scripts in projects installed as dependencies will not be able to be interactive. For all other lifecycle scripts, output will be captured and routed to the log and also outputted to `stdout`.
 *   Allow package aliases to be used for any dependency type.
@@ -39,6 +37,6 @@ them.
 
 **For more…**
 
-Watch this blog, follow [@npmjs](https://twitter.com/npmjs) on Twitter and [subscribe to our newsletter](https://www.npmjs.com/npm-weekly)!
+Watch this spot, follow [@npmjs](https://twitter.com/npmjs) on Twitter, [subscribe to our newsletter](https://www.npmjs.com/npm-weekly), or follow [#announcements on npm.community](https://npm.community/c/announcements)!
 
-If you want to follow development as it happens the best place to go is `#js-npm` on the [package.commmunity](https://package.community/) discord.
+If you want to follow development as it happens the best place to go is [npm.community](https://www.npmjs.com).

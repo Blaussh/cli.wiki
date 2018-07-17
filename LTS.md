@@ -16,7 +16,7 @@ These older versions of npm will continue to work with the `registry.npmjs.org` 
 
 ### Questions and Comments
 
-Questions or requests to change this policy should be filed as [issues](https://github.com/npm/npm/issues) on the npm CLI repo, so the discussion can be tracked in one place.
+Questions or requests to change this policy should asked in [#support on npm.community](https://npm.community/c/support).
 
 ### Historical Note
 

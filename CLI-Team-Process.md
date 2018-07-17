@@ -10,9 +10,8 @@ To allow for community testing (and to minimize the number of _oh oops guess we 
 * This release cadence is optimized for _consistency_ – new releases happen every two weeks, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
 * In the event that there are absolutely no changes on a semver-major branch for a given release day, there will be no release for that branch. If this happens for a few releases in a row, we should probably have a talk about what's happening on the project.
 
-There are two supported release branches for npm:
-  * [`npm@3` (`master`)](https://github.com/npm/npm): The latest stable release.
-  * [`npm@2` (`lts`)](https://github.com/npm/npm/tree/lts): npm's current long-term support (LTS) release, supported for the benefit of the [Node.js LTS working group](https://github.com/nodejs/LTS/).
+There are one supported release branch for npm:
+  * [`npm@6` (`latest`)](https://github.com/npm/npm): The latest stable release.
 
 ## Release roles
 

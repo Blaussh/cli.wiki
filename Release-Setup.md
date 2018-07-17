@@ -3,7 +3,7 @@ Setting up to do releases
 
 I use a separate clone from my usual working copy for the purposes of releases:
 
-    git clone git@github.com:npm/npm.git npm-release
+    git clone git@github.com:npm/cli.git npm-release
 
 Only allow fast forward on pull– this stops pull's default to merging when
 it can't do this.  We never want merges and if your `master` branch is out

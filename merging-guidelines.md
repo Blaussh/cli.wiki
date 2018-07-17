@@ -12,7 +12,7 @@ that only the correct commits are included.  It also gives you an
 opportunity to squash commits or reword commit messages.  The latter is
 common to give more context to future code-archeologists.
 
-    git rebase --interactive <2.x-release|3.x-release|etc>
+    git rebase --interactive <release-next|latest|etc>
 
 Make sure each commit has a PR-URL line in its commit body pointing to this PR:
 
@@ -24,17 +24,17 @@ Further, if the commit is resolving an issue, make sure it has:
 
 Once that looks good we rebase again to clean up any whitespace errors that got committed:
 
-    git rebase --whitespace=fix <2.x-release|3.x-release|etc>
+    git rebase --whitespace=fix <release-next|latest|etc>
 
 Verify that tests pass with the change:
 
-    npm run test-all
+    npm test
 
 If they don't pass, either fix the problem or pass it back to the committer.
 
 If everything looks good:
 
-    git checkout <2.x-release|3.x-release|etc>
+    git checkout <release-next|latest|etc>
     git merge --ff-only pr/#####
     git push
 

@@ -1,13 +1,15 @@
 # npm
 
-In order to make the docs easier to manage and more accessible, they’re split into multiple files inside [the docs folder](http://github.com/npm/npm/tree/master/doc/).
+The documentation for the current stable release of npm is available at:
 
-Start with [man npm](https://github.com/npm/npm/blob/master/doc/cli/npm.md) or [man npm-install](https://github.com/npm/npm/blob/master/doc/cli/npm-install.md).
+**[docs.npmjs.com](https://docs.npmjs.com/)**
 
-Enjoy!
+The manual pages for npm itself are on the above site, but they can also be found in the [the docs folder](http://github.com/npm/cli/tree/master/doc/) in the npm repo. These get updated when their associated features get updated.
 
-## npm inside baseball
+Start with [npm help npm](https://docs.npmjs.com/cli/npm) or [npm help install](https://docs/npmjs.com/cli/install).
 
-npm has a [road map](https://github.com/npm/npm/wiki/Roadmap), if you want to know what's coming.
+## npm.community
 
-If you're curious, or an npm contributor, you might want to read about npm's [release process](https://github.com/npm/npm/wiki/Release-Process).
+All of our interaction with the community is now routed through
+[npm.community](https://npm.community), this includes planning, bug reports,
+support, and more. Please check it out!
