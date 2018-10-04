@@ -1,10 +1,6 @@
 # npm
 
-<form target="https://github.com/npm/cli/search">
-<input type="hidden" name="type" value="Wiki">
-<input name="q">
-<input type="submit" value="Search!">
-</form>
+**[Search this Wiki](https://github.com/npm/cli/search?type=Wiki)**
 
 The documentation for the current stable release of npm is available at:
 
