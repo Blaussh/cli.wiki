@@ -42,6 +42,7 @@ The following modules are required, bundled with npm and maintained by npm emplo
 * [async-some](https://github.com/othiym23/async-some)
 * [cacache](https://github.com/zkat/cacache)
 * [chownr](https://github.com/isaacs/chownr)
+* [gauge](https://github.com/iarna/gauge)
 * [glob](https://github.com/isaacs/node-glob)
 * [graceful-fs](https://github.com/isaacs/node-graceful-fs)
 * [has-unicode](https://github.com/iarna/has-unicode)
