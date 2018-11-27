@@ -20,7 +20,7 @@ Each release has a _release manager_, who is responsible for landing that releas
 * Kat Marchán / [@zkat](https://github.com/zkat)
 * Rebecca Turner / [@iarna](https://github.com/iarna)
 
-If you're a release manager, but haven't yet done a release, you may want to start by looking at the [release setup notes](https://github.com/npm/npm/wiki/Release-Setup).
+If you're a release manager, but haven't yet done a release, you may want to start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
 Every week, the team will also choose a _release referee_, who is responsible for checking in with the release managers and ensuring that they're following their own process (which has proven to be tricky in the past, as the team sometimes wants to _ship a lot of stuff_ rather than _ship what's ready_, which subverts the entire purpose of having a weekly release cadence). The release referee can't also be a release manager in that same week, and also doesn't need to be a member of the release team. This has often been
 
