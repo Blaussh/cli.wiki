@@ -103,14 +103,6 @@ Wednesday is release day, and each branch's release manager follows this procedu
 
 ### Cleanup, pushing to `nodejs/node`, and triage
 
-#### Update the milestones
-
-1. Rename the `next-x` milestone to the actual version number released.
-2. Rename the `next-next-x` milestone to `next-x`.
-3. Create a new `next-next-x` milestone with a due date two weeks out.
-4. Go into this week's milestone and close all of the issues / PRs that landed this week, making sure to thank all of the contributors. Move any that didn't land into the `next-next-x` milestone.
-5. Go to the [milestones](https://github.com/npm/npm/milestones) screen and close the now fully completed milestone for this week.
-
 #### Submitting the new `latest-x` to Node.js
 
 Before starting, make sure that you're working from a clone of Node.js where:
@@ -151,14 +143,7 @@ Then:
    way for you to accidentally use the wrong version of node or npm to test
    with.
 5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
-6. In the body of the PR, link to the release notes for that version. Also include
-
-    ```markdown
-    **r**: @Fishrock123
-    **r**: @chrisdickinson
-    ```
-
-to call in reviewers from the Node side.
+6. In the body of the PR, link to the release notes for that version.
 
 ## npm's weekly cadence
 
