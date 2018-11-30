@@ -29,7 +29,7 @@ You'll also need a copy of the docs repo:
 Signing Key
 -----------
 
-You're also going to need a gpg key to sign releases with. We've been using https://keybase.io/ to store/verify our public keys.
+You're also going to need [a GPG key to sign releases](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work) with. We've been using https://keybase.io/ to store/verify our public keys.
 
 Setting up for Node.js
 ----------------------
@@ -40,4 +40,4 @@ To send pull requests with the new npm you'll need clones of the legacy Node.js:
 
 And in `release-node`:
 
-    git remote add upstream git@github.com:nodejs/node.git
+    git remote add downstream git@github.com:nodejs/node.git
