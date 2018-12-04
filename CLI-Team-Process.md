@@ -6,7 +6,7 @@ We do releases every two calendar weeks on Wednesdays.
 
 To allow for community testing (and to minimize the number of _oh oops guess we screwed that up gotta do another official release real quick_ moments), there is a delay between publishing a new version of npm and labeling it the `latest` (stable) version of npm. As part of the release process, the newly-published testing release is given a [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `next-x`, where `x` is the semver-major component of that release's version.
 
-* When critical issues are found in the `next-x` releases, a new patch release will be published and retagged as `next-x`, to be promoted to `latest-x` on the following Thursday.
+* When critical issues are found in the `next-x` releases, a new patch release will be published and retagged as `next-x`, to be promoted to `latest-x` on the following release date.
 * This release cadence is optimized for _consistency_ – new releases happen every two weeks, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
 * In the event that there are absolutely no changes on a semver-major branch for a given release day, there will be no release for that branch. If this happens for a few releases in a row, we should probably have a talk about what's happening on the project.
 
