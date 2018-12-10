@@ -102,9 +102,7 @@ Wednesday is release day, and each branch's release manager follows this procedu
 1. The release manager tweets about the new release!
 1. Post a link on [the npmjs tumblog](http://blog.npmjs.org).
 
-### Cleanup, pushing to `nodejs/node`, and triage
-
-#### Submitting the new `latest-x` to Node.js
+### Submitting the new `latest-x` to Node.js
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
@@ -145,6 +143,10 @@ Then:
    with.
 5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
 6. In the body of the PR, link to the release notes for that version.
+
+### Final merge for release
+
+Turning the pre-release or `release-next` into `latest` follows the same steps as the main release process above. The changelog remains the same and can be copied over. After the finished release has been tagged, published, and added to the release list in GitHub, finish by merging the branch into `latest`. Don't forget to post the announcement on npm.community too.
 
 ## npm's weekly cadence
 
