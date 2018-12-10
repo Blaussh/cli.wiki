@@ -33,8 +33,8 @@ The team meets weekly to determine what to include in that week's release, and t
 2. Are there too many GitHub issues or pull requests assigned to team members?
   * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
   * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
-3. On alternating weeks:
-  * Review available dependency upgrades (`npm outdated -l` against each supported release series (currently `master` and `lts`)).
+3. On alternating release weeks:
+  * Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
   * Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli`.
 4. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/cli/wiki/npm-maintained-dependencies).
 5. Does the team need to release a new `npm@6` (LTS) this week?
@@ -64,12 +64,13 @@ If it's a dependencies-upgrade week:
 
 By Tuesday, at the end of the CLI team's work day, all of the team members have landed the work they intend to ship in that week's release on the release branch. Ideally, everything will have been reviewed by that point, so that on release day all that's left to do is the mechanical process of cutting the release.
 
-All PRs intended for inclusion in a release should be put into the #cli channel on npm's Slack, along with the developer's judgment on whether this PR is intended for master, LTS, or both.
+All PRs intended for inclusion in a release should be put into the #cli channel on npm's Slack so the team knows the PR is ready to review.
 
-When selecting PRs to merge, you should use the list appropriate to the release you are preparing:
+When selecting PRs to merge, use the list appropriate to the release you are preparing:
 
-* [latest](https://github.com/npm/cli/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-latest)
-* [lts](https://github.com/npm/cli/pulls?utf8=✓&q=is%3Apr+is%3Aopen+milestone%3Anext-next+label%3Amerge-to-lts)
+* [major](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Amajor)
+* [minor](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Aminor)
+* [patch](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Apatch)
 
 ### Cutting the release
 
