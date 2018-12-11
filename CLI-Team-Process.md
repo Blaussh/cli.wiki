@@ -31,11 +31,11 @@ The team meets weekly to determine what to include in that week's release, and t
 
 1. How many of the CLI team's [in-progress pull requests](https://github.com/npm/cli/pulls) will be ready to ship this week?
 2. Are there too many GitHub issues or pull requests assigned to team members?
-  * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
-  * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
+   * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
+   * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
 3. On alternating release weeks:
-  * Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
-  * Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli`.
+   * Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
+   * Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli`.
 4. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/cli/wiki/npm-maintained-dependencies).
 5. Does the team need to release a new `npm@6` (LTS) this week?
 6. What's going into this week's release?
