@@ -49,7 +49,7 @@ Create a `release-x.y.z` branch on which to land all changes before finally rele
 
 npm releases alternate between upgrading npm's bundled dependencies and landing pull requests. The following steps depend on whether it's a PR or a dependency week:
 
-All pull requests _must be reviewed_ by a member of the CLI team before being merged into the release branch. The [review process](https://github.com/npm/cli/wiki/code-review-process) is pretty flexible and straightforward, but it _must_ be followed, and if the team decides that a change isn't ready to ship, it'll be punted to the next release. A week isn't too much longer to wait (although in some rare cases, tricky patches have taken up to a few months to be included).
+All pull requests _must be reviewed_ by a member of the CLI team before being merged into the release branch. The review process is pretty flexible and straightforward, but it _must_ be followed, and if the team decides that a change isn't ready to ship, it'll be punted to the next release. A week isn't too much longer to wait (although in some rare cases, tricky patches have taken up to a few months to be included).
 
 Once a pull request has been reviewed and :sheep:ed, there is a defined [process for merging](https://github.com/npm/cli/wiki/merging-guidelines) the PR.
 
