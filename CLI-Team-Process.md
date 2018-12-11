@@ -19,6 +19,7 @@ Each release has a _release manager_, who is responsible for landing that releas
 * Kat Marchán / [@zkat](https://github.com/zkat)
 * Rebecca Turner / [@iarna](https://github.com/iarna)
 * Audrey Eschright / [@aeschright](https://github.com/aeschright)
+* Frédéric Harper / [@fharper](https://github.com/fharper)
 
 If you're a new release manager, start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
