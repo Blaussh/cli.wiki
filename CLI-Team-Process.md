@@ -102,6 +102,16 @@ Wednesday is release day, and each branch's release manager follows this procedu
 1. The release manager tweets about the new release!
 1. Post a link on [the npmjs tumblog](http://blog.npmjs.org).
 
+Twitter template
+```text
+New @npmjs release! DETAILS_ABOUT_THE_RELEASE
+
+latest: X.X.X
+next: X.X.X
+
+Changelog: URL_FROM_COMMUNITY_POST
+```
+
 ### Submitting the new `latest-x` to Node.js
 
 Before starting, make sure that you're working from a clone of Node.js where:
