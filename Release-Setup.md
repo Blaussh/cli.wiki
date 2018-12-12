@@ -26,6 +26,10 @@ You'll also need a copy of the docs repo:
 
     git clone git@github.com:npm/docs.git
 
+Don't forget to install the dependencies:
+
+    npm install
+
 Signing Key
 -----------
 
