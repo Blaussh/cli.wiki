@@ -24,7 +24,7 @@ And finally, this gets us refs for pull requests which makes them a lot easier t
 
 You'll also need a copy of the docs repo:
 
-    git clone git@github.com:npm/docs.git
+    git clone git@github.com:npm/help-docs.git
 
 Don't forget to install the dependencies:
 
