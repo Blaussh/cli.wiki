@@ -87,14 +87,14 @@ Wednesday is release day, and each branch's release manager follows this procedu
     1. NOTE: make sure you have github and npm write permissions!
 1. The release manager runs `npm dist-tag set npm@<new-version> next` (or, `next-<n>` if doing a prerelease for a different major version line)
 1. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
-1. From the [docs repo](https://github.com/npm/docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
+1. From the [docs repo](https://github.com/npm/help-docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
 
     ```sh
     git fetch --all
-    git reset --hard origin/master
+    git reset --hard origin/latest
     git commit -avm "emptiness" --allow-empty
-    git push origin +master:deploy-staging
-    git push origin +master:deploy-production
+    git push origin +latest:deploy-staging
+    git push origin +latest:deploy-production
     ```
 
 1. Post the release notes to [Github Releases](https://github.com/npm/cli/releases). Make sure to remove extra newlines from the original, to preserve text flow in browsers.
