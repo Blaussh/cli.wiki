@@ -141,7 +141,7 @@ Then:
    PATH=/sbin:/usr/sbin:/bin:/usr/bin make
    tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
    git fetch --all && git rebase --whitespace=fix downstream/master
-   git push npm head
+   git push npm HEAD
    ```
 
 4. Run the tests with this new version of node with:
