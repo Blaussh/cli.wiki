@@ -112,7 +112,7 @@ next: X.X.X
 Changelog: URL_FROM_COMMUNITY_POST
 ```
 
-### Submitting the new `latest-x` to Node.js
+### Submitting the new `next-x` to Node.js (pre-release)
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
@@ -121,7 +121,7 @@ Before starting, make sure that you're working from a clone of Node.js where:
 
 Then:
 
-1. From the npm repo, `git checkout <tag>` the tag for whichever release is `latest` (_not_ `next`).
+1. From the npm repo, `git checkout <tag>` the tag for whichever release is `next`, i.e. '6.6.0-next.1'.
 2. Run `make release`.
 3. Where `x.y.z` is the version to which npm is being upgraded:
    ```sh
