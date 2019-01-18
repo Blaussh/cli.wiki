@@ -156,7 +156,7 @@ Then:
 
 ### Final merge for release
 
-Turning the pre-release or `release-next` into `latest` follows the same steps as the main release process above. Remember to dist-tag both `latest` and `next`. Reuse the changelog from the pre-release. After the finished release has been tagged, published, and added to the release list in GitHub, finish by merging the branch into `latest`. We rebase and merge to retain the individual commits.
+Turning the pre-release or `release-next` into `latest` follows the same steps as the main release process above. Reuse the changelog from the pre-release. Remember to dist-tag both `latest` and `next`. After the finished release has been tagged, published, and added to the release list in GitHub, finish by merging the branch into `latest`. We rebase and merge to retain the individual commits.
 
 Don't forget to post the announcement on npm.community too!
 
