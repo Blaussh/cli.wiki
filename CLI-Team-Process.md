@@ -55,10 +55,10 @@ Once a pull request has been reviewed and :sheep:ed, there is a defined [process
 
 If it's a dependencies-upgrade week:
 
-* Dependency upgrades should be landed as commits on the release branch `release-x.y.z`.
+* Dependency upgrades should be landed as commits on the release branch `release-next`.
 * Look for outdated dependencies with `npm outdated -l`.
-* Each module updated should be done as a single commit with a commit subject of `package@version`.
-* For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`.
+* Each module updated should be done as a single commit with a commit subject of `package@version`. Running `scripts/dep-update package version` will handle this for you.
+* For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`. [outdated info?]
 
 ### Closing the release
 
