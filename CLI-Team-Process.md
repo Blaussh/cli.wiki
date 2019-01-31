@@ -93,6 +93,10 @@ Wednesday is release day, and each branch's release manager follows this procedu
     git fetch --all
     git reset --hard origin/latest
     git commit -avm "emptiness" --allow-empty
+    ```
+1. Enter your GPG key.
+
+    ```sh
     git push origin +latest:deploy-staging
     git push origin +latest:deploy-production
     ```
