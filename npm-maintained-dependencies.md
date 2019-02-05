@@ -14,6 +14,7 @@ The following modules are required, bundled and maintained by npm:
 * [nopt](https://github.com/isaacs/nopt)
 * [normalize-git-url](https://github.com/npm/normalize-git-url)
 * [normalize-package-data](https://github.com/npm/normalize-package-data)
+* [npm-bundled](https://github.com/npm/npm-bundled)
 * [npm-cache-filename](https://github.com/npm/npm-cache-filename)
 * [npm-install-checks](https://github.com/npm/npm-install-checks)
 * [npm-lifecycle](https://github.com/npm/lifecycle)
