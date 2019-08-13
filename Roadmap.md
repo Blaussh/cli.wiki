@@ -1,42 +1,115 @@
-# Beyond npm@6: The future of the npm cli
+# npm CLI Roadmap - Summer 2019
 
-The week of April 23rd, 2018, `npm@6` is going to be promoted to `latest` and so now is an excellent time to look forward. If you dig into it you’ll find that it doesn’t have much in the way of breaking changes. Later this year we’ll be releasing `npm@7`. First there are a few new features, these will initially ship as npm@6 minor releases:
+Motion on the npm CLI project has been accelerating, and we're now moving forward with a clear direction and vision.  This document outlines what's in store for the remainder of the npm v6 line, and what to expect in v7 and v8.
 
-*   We will be introducing package aliases as described in [#5499](https://github.com/npm/npm/issues/5499#issuecomment-71089419) for use with assets, to support conflict resolution.
-*   As an optimization, `npm install` will be updated to be an alias for `npm ci` when they would produce the same result, that is, that your package-lock is compatible with your package.json and you’re starting with no `node_modules`.
-*   Combine bundling and the v8 compile cache to reduce latency when running the npm cli.
+## Remaining npm v6 Releases
 
-The breaking changes in `npm@7` should not be disruptive but are important:
+npm v6 is officially in "bugfix and minor enhancement" mode as work on npm v7 is getting into full swing.  That doesn't mean that improvements won't be made!  But the architectural changes for v7 will require quite a bit of attention, and will be the priority moving forward.
 
-*   `npm login` and `npm adduser` will finally be split apart. Up till now they’ve been the same command, which is why `npm login` prompted for an email address.
-*   The `npm link` rewrite as described in its [associated RFC](https://github.com/npm/rfcs/pull/3).
-*   Output from `preinstall`, `install` and `postinstall` scripts when running for a dependency will have their output captured and it will only be displayed if there’s an error. They will run with `stdin` closed. This means that install lifecycle scripts in projects installed as dependencies will not be able to be interactive. For all other lifecycle scripts, output will be captured and routed to the log and also outputted to `stdout`.
-*   Allow package aliases to be used for any dependency type.
+Expect weekly-to-biweekly releases to update dependencies and land pull requests, but major new features will likely be held off until v7.  These releases will slow down precipitously once v7 is closer to release, but we do expect to continue to fix major bugs as long as people continue using it.
 
-After `npm@7`, in the late summer and fall of 2018, our plans are somewhat more tentative, but we have a few things we’d like to get out to you all:
+Bugfixes will focus on the most pervasive and persistent problems that users experience.
 
-*   `npx` has been a huge success, but it can mean that you’re running untrusted code from the registry.  We have a number of thoughts about how to improve its security, from looking for known vulnerabilities to catching typo-squatting.
-*   Integrating the functionality of `shrinkpack` into npm directly.  This would allow for entirely offline deploys even without a cache.  It will also let you deploy with git dependencies without having git installed on your production machines.
-*   We have two installation engines with different tradeoffs in `npm install` and `npm ci`.  If one fails due to certain classes of error then we should try the other.
-*   Workspaces, as seen in Yarn, for management of certain kinds of monorepos.
-*   An option to run npm in low memory environments, this would disable in-memory caching of data at the cost of speed.
-*   Begin exploring updating dependencies in your package.json from your source code… (`npm init auto`?)
+- Files with incorrect ownership (root files in user-owned folders, and user-owned files in root-owned folders, especially).
+- Long-standing issues with the `uid-number` and `cmd-shim` modules.
+- Any low-hanging fruit to make WSL work better than it currently does.
+- Ensure that the urls stored in `package-lock.json` are always `https` when they're supposed to be.  (This is just a cosmetic issue, since the CLI always requests via HTTPS to the public registry, and the registry redirects to HTTPS, but it's one that spooks people a lot.)
+- Inconsistencies in `npm ci` (other than those that require significant rework, since v7 will replace this codebase anyway).
 
-As we work our way through the year we will likely be rewriting a number of
-other components in npm, either as we need them or as the community provides
-them.
+New features likely to land on the 6.x branch:
 
-*   Stand alone libraries to generate a “logical tree”, that is, one that represents the relationships between modules but not their locations on disk.
-*   New, faster, on-disk tree readers that produce trees like the above from an existing node_modules.
-*   Two-pass installer where resolution of the logical tree is distinct from computing the physical tree.  With this we may be able to, at long last, end the pain around peerDependencies.
-*   Many years ago, npm’s configuration was extracted as a stand alone module, but it was so tightly coupled with the rest of npm that we ultimately brought it back in.  We’ve been slowly working on extracting it again, carefully decoupling it from the rest of the code base.
-*   `npm outdated` could use with a rewrite as it has the hackiest of shims to make it work at all.  It was originally designed to run off of `read-installed` output which is what `npm@1` and `npm@2` used to read node_modules.  A version that was designed to run off of modern npm data structures would be much easier to understand.
-*   Similarly, `npm ls` would benefit a great deal from being updated to work off of modern data structures.
-*   We’ve nearly eliminated `npm-registry-client` (and in turn `request`) from the `npm` code base.  With the advent of `npm-registry-fetch` (which is based off `make-fetch-happen` and in turn `node-fetch`) we can finally complete this.
-*   Once we have support for Workspaces, npm itself could benefit from bringing a bunch of its closely related modules together into a monorepo.
+- Add support for the `peerDependenciesMeta` field. ([#224](https://github.com/npm/cli/pull/224))
+- Add support for `bundleDependencies: true` ([npm/read-package-json#81](https://github.com/npm/read-package-json/pull/81))
+- Some other accepted [rfcs](https://github.com/npm/rfcs), provided that they don't involve breaking changes or conflict with other plans here.
 
-**For more…**
+Generally, not much in the way of new features or major changes.  Bugfixes will continue, but anything that requires significant behavior or structural change will probably be put off until the next major.
 
-Watch this spot, follow [@npmjs](https://twitter.com/npmjs) on Twitter, [subscribe to our newsletter](https://www.npmjs.com/npm-weekly), or follow [#announcements on npm.community](https://npm.community/c/announcements)!
+## npm v7
 
-If you want to follow development as it happens the best place to go is [npm.community](https://www.npmjs.com).
+The headline theme for v7 is a refactor to the installer that adds consistency and speed, and makes lot of desirable features better and easier to implement.
+
+### Installer Refactor
+
+Most of the installer logic is currently being factored out into [`@npmcli/arborist`](https://github.com/npm/arborist).  This will enable teasing apart a lot of logic that has been developed organically over the years.  The installer in the npm CLI itself will just handle passing arguments to `@npmcli/arborist` and listening to events to update the progress bar.
+
+This will bring a lot of consistency to the various sorts of installation tasks (prune, update, etc.) as well as making `package-lock.json` more deterministically generated.  It incorporates and replaces `read-package-tree`, `read-logical-tree`, `libcipm`, and almost all of the code in the CLI's `lib/install/` folder.
+
+### `npm link`
+
+The Arborist module is being designed with first-class support for symbolic links.  This will fix a class of edge cases where a symlinked folder in `node_modules` results in strange behavior and incorrect "missing dependency" warnings.
+
+Links will be linked directly to their targets, instead of symlinking globally and then linking the global link into the local `node_modules`.
+
+### `npm ls <path>`
+
+Currently, `npm ls` can take a package name, and show all the packages that depend on that package name.
+
+In v7, `npm ls /logical/path` or `npm ls node_modules/file/node_modules/path` will be able to show you all of the packages whose dependency is met by that specific instance of a package, more clearly answering the "why is this here?" question, without resorting to digging through npm's metadata manually.
+
+### Workspaces
+
+First-class support for symbolic links means that workspaces will be trivial to implement.  npm v7 will have at least the Workspace feature support of Yarn, and will set the stage for more advanced workspace features in v8.
+
+At minimum, you'll be able to keep multiple related packages all together in a single repository, and test changes in an integrated environment, without continually re-linking.
+
+Once Workspaces land, it'll be possible to add more advanced workspace management features.  For example, building, versioning, managing permissions, and publishing all the packages within a workspace together with a single command.  That likely _won't_ be in 7.0, and _may_ be pushed out until v8, depending on feedback and user demand.
+
+### Proper `peerDependencies` Support
+
+Part of the installer rewrite involves taking a fresh look at how `peerDependencies` are handled (and, quite often, _not_ handled) to maximize the cases where the CLI does the right thing.  Since npm v3, `peerDependencies` were not installed by default, putting the onus on users to resolve them.  We'll be bringing back this functionality in version 7.
+
+This is one of the trickiest (not merely typing-intensive) parts of the refactor, because `peerDependencies` can actually conflict with one another in ways that create dependency hell.  See [npm/rfcs#43](https://github.com/npm/rfcs/pull/43) for a discussion of how this will be implemented.
+
+### Resolution Overrides
+
+Let's say your project depends on `foo`, which depends on `bar@1.0.0`. There are sometimes cases where you need to give it a different version of `bar` than the one that `foo` requests in its package.json.  For example, this can be useful to float security or bug fix patches, or to more aggressively deduplicate for the benefit of browser or serverless environments where memory is at a premium.
+
+Resolution overrides give you a new tool to get out of these tricky scenarios without having to resort to manually mucking about in `node_modules`.
+
+### Play Nicer with Yarn
+
+Right now, teams that switch between npm and Yarn (or use both!) have a lot of strife.  npm reads and creates `package-lock.json`.  Yarn reads and creates `yarn.lock`.  These files easily get out of sync, and users get scolded by the tools that are supposed to be helping them.  That's not The npm Way.
+
+npm v7 will treat `yarn.lock` as a valid source of information.  If it sees a `yarn.lock` file, it'll keep it up to date when modifying dependencies. If it sees a `yarn.lock` and no `package-lock.json`, it'll use that as the authoritative source of dependency resolution.  Also, Arborist will do its best to read the contents of a `node_modules` folder, even if it wasn't the one to put it there.
+
+This means that npm v7 [will not add extra metadata to installed `package.json` files](https://github.com/npm/rfcs/pull/38).  Since we won't depend on it, there's no need for it.
+
+### More Intuitive Handling of `files` Array in `package.json`
+
+Traditionally, npm has treated the `files` list in `package.json` as a sort of "un-ignore" list.  That is, it gets logically treated as if it was a `.npmignore` file with `*` at the top, and `!` prepended to all of the items.
+
+This results in some odd edge cases, like including `.DS_Store` files if they are in an included folder, and has made it harder to strip out unwanted files like core dumps without having adverse side effects.
+
+In version 7, `npm-packlist` will be changed to treat `"files"` specially, so that they can more comfortably coexist with ignore rules (including default-ignored files like `.DS_Store` and core dumps).
+
+### Drop Support for Node.js v6
+
+Node.js v6 reached its [end of life](https://github.com/nodejs/Release#end-of-life-releases) on 2019-04-30, a few months ago now.
+
+Dropping support for Node 6 means that the CLI can make use of more advanced features, up to date modules, and keep up with the usage patterns of our community.
+
+### Other v7 Things
+
+There are some other nice to have things that might make it into this release.
+
+- Do away with the `unsafe-perm` and uid-switching issue entirely, as it causes more and worse problems than it solves.  If someone's running as root, [just go ahead and run scripts as root](https://github.com/npm/rfcs/blob/latest/accepted/0012-running-as-root.md)
+- Revisit the `npm org` and `npm team` commands to improve their usability and reliability.
+
+### Timing
+
+Version 7 doesn't have a release date yet, and most of the finer points here are still subject to change.
+
+The installer refactor is underway, and will be the big breaking change that requires a SemVer major bump.  If it gets to a stable releasable state before Workspaces and other features land, we will likely decide to release multiple iterations rather than try to squeeze everything into the `7.0.0` release.  Initial release will almost certainly be this year, possibly as early as this fall.
+
+## Beyond Arborist, to Tink: npm v8
+
+Version 8 will primarily be about integrating [Tink](https://github.com/npm/tink).  See [Kat's talk about Tink](https://2019.jsconf.eu/kat-marchan/tink-a-next-generation-package-manager.html) for more information about the whys and whats of that change.  The Arborist refactor will provide a much more well-understood and stable footing for Tink to be merged in.
+
+The tl;dr on Tink is:
+
+- Dependencies don't actually get unpacked in `node_modules` unless they have an install script, or an unwind is specifically requested.  Instead, they are just added to the cache, and a `package-lock.json` or `npm-shrinkwrap.json` is generated.
+- A [fallback-fs](https://github.com/npm/fallback-fs) overrides the Node.js `fs` module whenever a script is run via npm.  This allows node programs to be served the files out of the npm cache for the specific dependency it would resolve to, instead of out of `node_modules`, _without modifying anything else further up the stack_.
+
+Of course, it _won't_ work for cases where you want to run `node server.js`, but a new `npm sh` command will support running arbitrary commands as if they were an npm script.
+
+Tink is still very experimental, and it's 2 major releases out, so expect a lot of this to change in the finer details.
