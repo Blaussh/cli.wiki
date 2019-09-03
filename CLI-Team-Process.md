@@ -16,10 +16,9 @@ There is one supported release branch for npm:
 
 Each release has a _release manager_, who is responsible for landing that release's pull requests and dependency upgrades, ensuring that the tests pass for the release branch, writing the release notes, and running through the actual release process (see below). The current release managers are the npm CLI team:
 
-* Kat Marchán / [@zkat](https://github.com/zkat)
-* Rebecca Turner / [@iarna](https://github.com/iarna)
-* Audrey Eschright / [@aeschright](https://github.com/aeschright)
-* Frédéric Harper / [@fharper](https://github.com/fharper)
+* Isaac Schlueter  / [@isaacs](https://github.com/isaacs)
+* Darcy Clarke / [@darcyclarke](https://github.com/darcyclarke)
+* Claudia Hernández / [@claudiahdz](https://github.com/claudiahdz)
 
 If you're a new release manager, start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
@@ -31,8 +30,6 @@ The team meets weekly to determine what to include in that week's release, and t
 
 1. How many of the CLI team's [in-progress pull requests](https://github.com/npm/cli/pulls) will be ready to ship this week?
 2. Are there too many GitHub issues or pull requests assigned to team members?
-   * [Kat Marchán](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Azkat)
-   * [Rebecca Turner](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+assignee%3Aiarna)
 3. On alternating release weeks:
    * Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
    * Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli`.
