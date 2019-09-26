@@ -1,8 +1,4 @@
-## Release cadence
-
-We do releases every two calendar weeks on Wednesdays.
-
-## The npm release train
+## Release train
 
 To allow for community testing (and to minimize the number of _oh oops guess we screwed that up gotta do another official release real quick_ moments), there is a delay between publishing a new version of npm and labeling it the `latest` (stable) version of npm. As part of the release process, the newly-published testing release is given a [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `x.y-next`, where `x` and `y` are the semver-major and -minor components of that release's version.
 
@@ -19,6 +15,8 @@ Each release has a _release manager_, who is responsible for landing that releas
 * Isaac Schlueter  / [@isaacs](https://github.com/isaacs)
 * Darcy Clarke / [@darcyclarke](https://github.com/darcyclarke)
 * Claudia Hernández / [@claudiahdz](https://github.com/claudiahdz)
+* Michael Perrotte / [@mikemimik](https://github.com/mikemimik)
+* Ruy Adorno / [@ruyadorno](https://github.com/ruyadorno)
 
 If you're a new release manager, start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
@@ -71,7 +69,7 @@ When selecting PRs to merge, use the list appropriate to the release you are pre
 
 ### Cutting the release
 
-Wednesday is release day, and each branch's release manager follows this procedure:
+Each branch's release manager follows this procedure:
 
 1. The release manager ensures that all tests are passing for the release branch (usually `release-next` or `release-next-<n>`).
 1. The release manager updates the [changelog](https://github.com/npm/cli/blob/latest/CHANGELOG.md) with salient changes for that release, calling out any breaking changes. You can get a head start on the changelog by running `scripts/gen-changelog`, which will do its machine best to generate a changelog for you and stick it at the top of `CHANGELOG.md`. It's not a very smart script though, so you'll still need to edit the result.
@@ -162,15 +160,3 @@ Get started by creating a pull request from `release-next` to `latest` while tag
 When the release is ready to be tagged, follow the steps above. Reuse the changelog from the pre-release, making any needed updates. Remember to dist-tag both `latest` and `next`. After the finished release has been tagged, published, and added to the release list in GitHub, finish by merging the branch into `latest`. We rebase and merge to retain the individual commits.
 
 Don't forget to post the announcement on npm.community too!
-
-## npm's weekly cadence
-
-* Monday: release planning
-* Tuesday: land changes, close the release
-* Wednesday: cut the release
-* Thursday: push to Node
-* Friday: cleanup
-
-### Release planning meeting
-
-The CLI team meets every Monday at 13:40:00 GMT-0800 / PST (GMT-0700 when US Daylight Saving Time is in effect). The meetings are private, but can be joined by interested community members on a Google Hangout by request.
