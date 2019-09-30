@@ -1,4 +1,4 @@
-# npm CLI Roadmap - Summer 2019
+# npm CLI Roadmap
 
 Motion on the npm CLI project has been accelerating, and we're now moving forward with a clear direction and vision.  This document outlines what's in store for the remainder of the npm v6 line, and what to expect in v7 and v8.
 
@@ -99,7 +99,7 @@ There are some other nice to have things that might make it into this release.
 
 Version 7 doesn't have a release date yet, and most of the finer points here are still subject to change.
 
-The installer refactor is underway, and will be the big breaking change that requires a SemVer major bump.  If it gets to a stable releasable state before Workspaces and other features land, we will likely decide to release multiple iterations rather than try to squeeze everything into the `7.0.0` release.  Initial release will almost certainly be this year, possibly as early as this fall.
+The installer refactor is underway, and will be the big breaking change that requires a SemVer major bump.  If it gets to a stable releasable state before Workspaces and other features land, we will likely decide to release multiple iterations rather than try to squeeze everything into the `7.0.0` release.  Initial release will almost certainly be this year, ~possibly as early as this fall~.
 
 ## Beyond Arborist, to Tink: npm v8
 
