@@ -7,6 +7,8 @@ The following is a list of the standardized labels we use across our projects
 |![Bug](https://img.shields.io/badge/-Bug-000000)| things that need fixing
 |![Question](https://img.shields.io/badge/-Question-000000)| further information is requested
 |![Docs](https://img.shields.io/badge/-Docs-000000)| this change only modifies documentation
+|![Epic](https://img.shields.io/badge/-Agenda-000000)| is associated with an "Epic" level of work that will be tracked in a [Project Board](https://github.com/orgs/npm/projects)
+|![Backlog](https://img.shields.io/badge/-Agenda-000000)| is associated with a "backlogged" piece of work that will be tracked in a [Project Board](https://github.com/orgs/npm/projects)
 |![Agenda](https://img.shields.io/badge/-Agenda-000000)| will be discussed at the [Open RFC](http://github.com/npm/rfcs) call
 |![Meeting](https://img.shields.io/badge/-Docs-000000)| meeting agendas
 |![Enhancement](https://img.shields.io/badge/-Enhancement-000000)| new feature or request
