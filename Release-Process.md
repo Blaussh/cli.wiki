@@ -75,7 +75,6 @@ Each branch's release manager follows this procedure:
 1. The release manager updates the [changelog](https://github.com/npm/cli/blob/latest/CHANGELOG.md) with salient changes for that release, calling out any breaking changes. You can get a head start on the changelog by running `scripts/gen-changelog`, which will do its machine best to generate a changelog for you and stick it at the top of `CHANGELOG.md`. It's not a very smart script though, so you'll still need to edit the result.
 1. The release manager gets a CLI team member to review the release notes for content and style.
 1. The release manager runs [`npm version <version>`](https://www.npmjs.org/doc/cli/npm-version.html) on the branch. If it's a new patch or minor version, it should be `X.Y.Z-next.0`. If it's a patch to an existing prerelease, increment the number. The git release tags are **[always signed](http://git-scm.com/book/en/v1/Git-Basics-Tagging#Signed-Tags) with GnuPG** by a npm core team member. (More on [setting up GPG](https://help.github.com/articles/managing-commit-signature-verification/) with Git.)
-1. The release manager runs the benchmarking suite using the `npm run benchmark` script, and then commits the resulting `benchmarks/results/x.y.z.json` file.
 1. The release manager runs [`make publish`](https://github.com/npm/cli/blob/b6bb7461824d4dc1c0936f46bd7929b5cd597986/Makefile#L178-L183) on the branch. This:
     1. Ensures that the docs have been built correctly.
     1. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
