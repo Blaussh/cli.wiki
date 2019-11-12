@@ -1,1 +1,1 @@
-<sub>npm's got [that (n)pma](https://www.youtube.com/watch?v=YYjqY0Yg1kk)</sub>
+[npm](https://npmjs.com) | [npm.community](https://npm.community)
