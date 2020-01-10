@@ -80,22 +80,8 @@ Each branch's release manager follows this procedure:
     1. Ensures that all changes and tags have been pushed to the appropriate branch on GitHub.
     1. Publishes `npm` to the registry, setting the [release tag](https://www.npmjs.org/doc/cli/npm-tag.html) to `vX.Y-next` (**not** `latest`, for reasons described above).
     1. NOTE: make sure you have github and npm write permissions!
-1. The release manager runs `npm dist-tag set npm@<new-version> next` (or, `next-<n>` if doing a prerelease for a different major version line)
+1. The release manager runs `npm dist-tag set npm@<new-version> next` in order to update the `next` tag and repeat the command in order to update the other appropriate tags (or, `next-<n>` if doing a prerelease for a different major version line)
 1. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
-1. From the [docs repo](https://github.com/npm/help-docs), pull down any changes that have been made to content in the docs repo and then push to trigger an automatic update of the CLI documentation :
-
-    ```sh
-    git fetch --all
-    git reset --hard origin/latest
-    git commit -avm "emptiness" --allow-empty
-    ```
-1. Enter your GPG key.
-
-    ```sh
-    git push origin +latest:deploy-staging
-    git push origin +latest:deploy-production
-    ```
-
 1. Post the release notes to [Github Releases](https://github.com/npm/cli/releases). Make sure to remove extra newlines from the original, to preserve text flow in browsers.
 1. Post a link on [the npmjs tumblog](http://blog.npmjs.org).
 1. The release manager tweets about the new release!
@@ -138,7 +124,9 @@ Then:
    PATH=/sbin:/usr/sbin:/bin:/usr/bin ./configure --with-intl=small-icu --download=icu
    PATH=/sbin:/usr/sbin:/bin:/usr/bin make
    tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
+   # Remote trailing whitespace and rebase
    git fetch --all && git rebase --whitespace=fix downstream/master
+   # Push new commit to npm fork
    git push npm HEAD
    ```
 
