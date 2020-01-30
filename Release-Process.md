@@ -142,6 +142,20 @@ Then:
 
 ### Final merge for release
 
-Get started by creating a pull request from `release-next` to `latest` while tagging the pre-release. Link to the changelog in the description. This makes it easy for contributors to review what will be merged in the final version.
+#### Merge `release-x.y.z` into `release-next`
 
-When the release is ready to be tagged, follow the steps above. Reuse the changelog from the pre-release, making any needed updates. Remember to dist-tag both `latest` and `next`. After the finished release has been tagged, published, and added to the release list in GitHub, finish by merging the branch into `latest`. We rebase and merge to retain the individual commits.
+```bash
+git checkout release-next
+git fetch && git pull
+git merge --ff-only release-x.y.z
+git push origin release-next --follow-tags
+```
+
+#### Merge `release-next` into `latest`
+
+```bash
+git checkout latest
+git fetch && git pull
+git merge --ff-only release-next
+git push origin latest --follow-tags
+```
