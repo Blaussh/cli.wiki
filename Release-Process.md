@@ -1,14 +1,14 @@
-## Release train
+## Overview
 
-To allow for community testing (and to minimize the number of _oh oops guess we screwed that up gotta do another official release real quick_ moments), there is a delay between publishing a new version of npm and labeling it the `latest` (stable) version of npm. As part of the release process, the newly-published testing release is given a [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `x.y-next`, where `x` and `y` are the semver-major and -minor components of that release's version.
+* When possible, it is optimal to have both a `latest` (stable) version of `npm` alongside the `next` version under the [`dist-tag`](https://docs.npmjs.com/cli/dist-tag) of `x.y-next`, where `x` and `y` are the semver-major and -minor components of that release's version
+* When issues are found in a `next-x` release, a new patch release will may be published and retagged as `next-x`, to eventually be promoted to `latest` on the following release date
+* The release cadence is optimized for _consistency_ – new releases happen every two-to-four weeks, on the same day of the week (Tuesday)
+* Out-of-band releases can & do happen to address critical security bugs or patch a broken release
+* There is **only one** officially supported release branch: [`npm@6` (`latest`)](https://github.com/npm/cli) (ie. the latest/stable version of npm)
 
-* When critical issues are found in the `next-x` releases, a new patch release will be published and retagged as `next-x`, to be promoted to `latest` on the following release date.
-* This release cadence is optimized for _consistency_ – new releases happen every two weeks, on the same day of the week. If it turns out that testers aren't getting an adequate opportunity to vet new releases, we may switch to requiring each testing release to have been published for a set interval before being promoted to an official release.
+<hr>
 
-There is one supported release branch for npm:
-  * [`npm@6` (`latest`)](https://github.com/npm/cli): The latest stable release.
-
-## Release roles
+### Roles
 
 Each release has a _release manager_, who is responsible for landing that release's pull requests and dependency upgrades, ensuring that the tests pass for the release branch, writing the release notes, and running through the actual release process (see below). The current release managers are the npm CLI team:
 
@@ -20,9 +20,34 @@ Each release has a _release manager_, who is responsible for landing that releas
 
 If you're a new release manager, start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
-## Release procedure
+<hr>
 
-### Planning the release
+### Quick Checklist:
+
+- [ ] **1. Pull in PRs**
+	1. Install the `pull` cli: `npm i -g @npmcli/pull`
+    1. Run: `pull <pull # OR url>`
+- [ ] **2. Update Deps** 
+    1. Check outdated: `npm outdated -l` 
+    1. Run: `./scripts/dep-update <pkg> <version>`
+- [ ] **3. Make sure tests pass** ✅
+- [ ] **4. Generate Changelog**
+	* Run: `./scripts/gen-changelog`
+- [ ] **5. Update Version**
+	* Run: `npm version`
+- [ ] **6. Publish Package**
+	* Run: `make publish`
+- [ ] **7. Update Dist Tags**
+	* Run: `./scripts/update-dist-tags --otp=<otp>`
+- [ ] **8. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
+- [ ] [**9. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
+- [ ] **10. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
+- [ ] **11. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
+- [ ] [**12. Update Node.js**](#submitting-to-nodejs)
+
+<hr>
+
+### Planning
 
 The team meets weekly to determine what to include in that week's release, and typically covers the following outline:
 
@@ -38,34 +63,19 @@ The team meets weekly to determine what to include in that week's release, and t
 8. Is there anything marketable in upcoming releases?
 9. Update release milestones & the road map weekly focus.
 
-### Preparing the release
+<hr>
+
+### Preparing
 
 Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
 
-npm releases alternate between upgrading npm's bundled dependencies and landing pull requests. The following steps depend on whether it's a PR or a dependency week:
-
 All pull requests _must be reviewed_ by a member of the CLI team before being merged into the release branch. The review process is pretty flexible and straightforward, but it _must_ be followed, and if the team decides that a change isn't ready to ship, it'll be punted to the next release. A week isn't too much longer to wait (although in some rare cases, tricky patches have taken up to a few months to be included).
 
-Once a pull request has been reviewed and :sheep:ed, there is a defined [process for merging](https://github.com/npm/cli/wiki/merging-guidelines) the PR.
+* Dependency upgrades should be landed as commits on the release branch `release-next`
+* Look for outdated dependencies with `npm outdated -l`
+* Each module updated should be done as a single commit with a commit subject of `package@version` (run `scripts/dep-update <package> <version>` to handle this for you)
 
-If it's a dependencies-upgrade week:
-
-* Dependency upgrades should be landed as commits on the release branch `release-next`.
-* Look for outdated dependencies with `npm outdated -l`.
-* Each module updated should be done as a single commit with a commit subject of `package@version`. Running `scripts/dep-update package version` will handle this for you.
-* For modules we control, the body should have the PR(s) that went into this version as `PR-URL: https://github.com/npm/REPO/pull/<prnum>`. [outdated info?]
-
-### Closing the release
-
-By Tuesday, at the end of the CLI team's work day, all of the team members have landed the work they intend to ship in that week's release on the release branch. Ideally, everything will have been reviewed by that point, so that on release day all that's left to do is the mechanical process of cutting the release.
-
-All PRs intended for inclusion in a release should be put into the #cli channel on npm's Slack so the team knows the PR is ready to review.
-
-When selecting PRs to merge, use the list appropriate to the release you are preparing:
-
-* [major](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Amajor)
-* [minor](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Aminor)
-* [patch](https://github.com/npm/cli/pulls?q=is%3Aopen+is%3Apr+label%3Asemver%3Apatch)
+<hr>
 
 ### Cutting the release
 
@@ -92,11 +102,11 @@ New @npmjs release! DETAILS_ABOUT_THE_RELEASE
 
 latest: X.X.X
 next: X.X.X
-
-Changelog: URL_FROM_COMMUNITY_POST
 ```
 
-### Submitting the new `next-x` to Node.js (pre-release)
+<hr>
+
+### Submitting to Node.js
 
 Before starting, make sure that you're working from a clone of Node.js where:
 
@@ -140,7 +150,9 @@ Then:
 5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
 6. In the body of the PR, link to the release notes for that version.
 
-### Final merge for release
+<hr>
+
+### Merge the release
 
 #### Merge `release-x.y.z` into `release-next`
 
