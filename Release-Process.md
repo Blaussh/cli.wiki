@@ -52,16 +52,16 @@ If you're a new release manager, start by looking at the [release setup notes](h
 The team meets weekly to determine what to include in that week's release, and typically covers the following outline:
 
 1. How many of the CLI team's [in-progress pull requests](https://github.com/npm/cli/pulls) will be ready to ship this week?
-2. Are there too many GitHub issues or pull requests assigned to team members?
-3. On alternating release weeks:
-   * Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
-   * Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli`.
-4. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/cli/wiki/npm-maintained-dependencies).
-5. Does the team need to release a new `npm@6` (LTS) this week?
-6. What's going into this week's release?
-7. What does the team want to land in next week's release?
-8. Is there anything marketable in upcoming releases?
-9. Update release milestones & the road map weekly focus.
+1. Are there too many GitHub issues or pull requests assigned to team members?
+1. Review available dependency upgrades (`npm outdated -l` against [each supported release series](https://github.com/npm/cli/wiki/LTS).
+1. Review [outstanding community pull requests](https://github.com/npm/cli/pulls) against `npm/cli` & label accordingly.
+	1. ex. GitHub PR search filter: `is:pr is:open sort:updated-desc -label:"semver:major" -label:Backlog -label:"Needs Tests" -label:"Needs Discussion"` 
+1. Review [outstanding pull requests against npm dependencies managed by the CLI team](https://github.com/npm/cli/wiki/npm-maintained-dependencies) & label accordingly.
+1. Does the team need to release a new `npm@6` (LTS) this week?
+1. What's going into this week's release?
+1. What does the team want to land in next week's release?
+1. Is there anything marketable in upcoming releases?
+1. Update release milestones & the road map weekly focus.
 
 <hr>
 
