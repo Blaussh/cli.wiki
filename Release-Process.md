@@ -29,6 +29,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 - [ ] **2. Update Deps** 
     1. Check outdated: `npm outdated -l` 
     1. Run: `./scripts/dep-update <pkg> <version>`
+    1. **Temp v7-beta**: Run: `npm run resetdeps` :warning:
 - [ ] **3. Make sure tests pass** ✅
 - [ ] **4. Generate Changelog**
 	* Run: `./scripts/gen-changelog`
