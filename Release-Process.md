@@ -23,7 +23,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 
 ### Quick Checklist
 
-- [ ] **1. Start a new release branch, usually named: `release-v<MAJOR>.<MINOR>.<PATCH>`
+- [ ] **1. Start a new release branch, usually named: `release-v<MAJOR>.<MINOR>.<PATCH>`**
 - [ ] **2. Pull in PRs**
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
