@@ -23,28 +23,29 @@ If you're a new release manager, start by looking at the [release setup notes](h
 
 ### Quick Checklist
 
-- [ ] **1. Pull in PRs**
+- [ ] **1. Start a new release branch, usually named: `release-v<MAJOR>.<MINOR>.<PATCH>`
+- [ ] **2. Pull in PRs**
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
-- [ ] **2. Update Deps** 
+- [ ] **3. Update Deps** 
     1. Check outdated: `npm outdated -l` 
     1. Run: `./scripts/dep-update <pkg> <version>`
     1. **Temp v7-beta**: Run: `npm run resetdeps` :warning:
-- [ ] **3. Make sure tests pass** ✅
-- [ ] **4. Generate Changelog**
+- [ ] **4. Make sure tests pass** ✅
+- [ ] **5. Generate Changelog**
 	* Run: `./scripts/gen-changelog`
-- [ ] **5. Update Version**
+- [ ] **6. Update Version**
 	* Run: `npm version`
-- [ ] **6. Publish Package**
+- [ ] **7. Publish Package**
 	* Run: `make publish`
-- [ ] **7. Update Dist Tags**
+- [ ] **8. Update Dist Tags**
     1. **Temp v7-beta** Update npm dist-tags manually for v7 :warning:
     1. ~Run: `node ./scripts/update-dist-tags.js --otp=<otp>`~
-- [ ] **8. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
-- [ ] [**9. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
-- [ ] **10. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
-- [ ] **11. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
-- [ ] [**12. Update Node.js**](#submitting-to-nodejs)
+- [ ] **9. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
+- [ ] [**10. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
+- [ ] **11. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
+- [ ] **12. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
+- [ ] [**13. Update Node.js**](#submitting-to-nodejs)
 
 <hr>
 
