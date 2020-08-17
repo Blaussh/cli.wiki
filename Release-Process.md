@@ -35,7 +35,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 - [ ] **5. Generate Changelog**
 	* Run: `./scripts/gen-changelog`
 - [ ] **6. Update Version**
-	* Run: `npm version`
+	* Run: `npm version <exact version number>|major|minor|patch`
 - [ ] **7. Publish Package**
 	* Run: `make publish`
 - [ ] **8. Update Dist Tags**
