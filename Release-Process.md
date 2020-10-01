@@ -118,42 +118,9 @@ Before starting, make sure that you're working from a clone of Node.js where:
 * a remote named `downstream` points at `https://github.com/nodejs/node.git`
 * a remote named `npm` points at `git@github.com:npm/node.git`
 
-Then:
-
-1. From the npm repo, `git checkout <tag>` the tag for whichever release is `next`, i.e. '6.6.0-next.1'.
-2. Run `make release`.
-3. Where `x.y.z` is the version to which npm is being upgraded:
-   ```sh
-   cd /path/to/node
-   git fetch --all && git checkout -b npm-x.y.z downstream/master
-   rm -rf deps/npm
-   cd deps
-   tar xfz /path/to/npm/release/npm-x.y.z.tgz
-   cd ..
-   git add -A deps/npm && git commit -m "deps: upgrade npm to x.y.z"
-   mv .gitignore gitignore
-   git status # make sure nothing from npm shows up
-   mv gitignore .gitignore
-   # build a new copy of node, the `icu` bits are needed by the license builder
-   # the path bits make sure you're using stock system components
-   PATH=/sbin:/usr/sbin:/bin:/usr/bin ./configure --with-intl=small-icu --download=icu
-   PATH=/sbin:/usr/sbin:/bin:/usr/bin make
-   tools/license-builder.sh && git add LICENSE && git commit -m "doc: update npm LICENSE using license-builder.sh"
-   # Remote trailing whitespace and rebase
-   git fetch --all && git rebase --whitespace=fix downstream/master
-   # Push new commit to npm fork
-   git push npm HEAD
-   ```
-
-4. Run the tests with this new version of node with:
-   ```
-   PATH=/sbin:/usr/sbin:/bin:/usr/bin make test-npm
-   ```
-   The path bit is _especially_ important here as it ensures that there's no
-   way for you to accidentally use the wrong version of node or npm to test
-   with.
-5. Go to [the npm fork of node](https://github.com/npm/node) and create a pull request, ensuring that the base of the PR is node/master.
-6. In the body of the PR, link to the release notes for that version.
+1. Run through the steps in the [**Maintaining npm in Node.js**](https://github.com/nodejs/node/blob/master/doc/guides/maintaining-npm.md) doc.
+2. Once complete, go to [the npm fork of node](https://github.com/npm/node) & create a pull request, ensuring that the base of the PR is `node/master`.
+3. In the body of the PR, link to the release notes for that version.
 
 <hr>
 
