@@ -18,7 +18,6 @@ Each release has a _release manager_, who is responsible for landing that releas
 * Darcy Clarke / [@darcyclarke](https://github.com/darcyclarke)
 * Ruy Adorno / [@ruyadorno](https://github.com/ruyadorno)
 * nlf / [@nlf](https://github.com/nlf)
-* Brian Jenkins / [@bonkydog](https://github.com/bonkydog)
 
 If you're a new release manager, start by looking at the [release setup notes](https://github.com/npm/cli/wiki/Release-Setup).
 
