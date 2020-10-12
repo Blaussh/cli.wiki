@@ -6,7 +6,7 @@
 * Out-of-band releases can & do happen to address critical security bugs or patch a broken release
 * There is **only one** officially supported release branch: [`npm@6` (`latest`)](https://github.com/npm/cli) (ie. the latest/stable version of npm)
 
-> **Note:** `npm@7` is currently in **beta** & we're [shipping weekly releases](https://www.npmjs.com/package/npm?activeTab=versions) to the [`release/v7.0.0-beta`](https://github.com/npm/cli/tree/release/v7.0.0-beta) branch every Tuesday until GA in September/October.
+> **Note:** we're currently [shipping weekly releases](https://www.npmjs.com/package/npm?activeTab=versions) of `npm@7` every Tuesday (& sometimes more than once a week).
 
 <hr>
 
