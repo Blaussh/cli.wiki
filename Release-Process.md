@@ -46,7 +46,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 - [ ] **7. Publish Package**
 	* Run: `make publish`
 - [ ] **8. Update Dist Tags**
-    1. **Temp v7-beta** Update npm dist-tags manually for v7 :warning:
+    1. dist-tags currently update automatically
     1. ~Run: `node ./scripts/update-dist-tags.js --otp=<otp>`~
 - [ ] **9. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
 - [ ] [**10. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
