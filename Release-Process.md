@@ -30,12 +30,17 @@ If you're a new release manager, start by looking at the [release setup notes](h
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
 - [ ] **3. Update Deps** 
-    1. Check outdated: `npm outdated -l` 
-    1. Run: `./scripts/dep-update <pkg> <version>`
-    1. **Temp v7-beta**: Run: `npm run resetdeps` :warning:
+    1. Check outdated: `npm outdated -a` 
+    1. Run: `node . install <pkg>@<version>`
+    1. Run: `node ./scripts/bundle-and-gitignore-deps.js`
+    1. Run: `git add -A && git commit -m '<pkg>@<version>'` 
+    1. Run: `npm run resetdeps`
 - [ ] **4. Make sure tests pass** ✅
 - [ ] **5. Generate Changelog**
-	* Run: `./scripts/gen-changelog`
+	* Run: `node ./scripts/changelog.js <commitish>`
+        * Copy output into `CHANGELOG.md`
+        * Manually reformat & match style of historical updates
+        * Run: `git add CHANGELOG.md && git commit -m 'docs: changelog for <MAJOR>.<MINOR>.<PATCH>'`
 - [ ] **6. Update Version**
 	* Run: `npm version <exact version number>|major|minor|patch`
 - [ ] **7. Publish Package**
