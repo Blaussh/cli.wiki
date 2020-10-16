@@ -76,7 +76,7 @@ The team meets weekly to determine what to include in that week's release, and t
 
 ### Preparing
 
-Create a `release-x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
+Create a `release/x.y.z` branch on which to land all changes before finally releasing it to the respective target branch, so you can rebase / rewrite the branch's commits freely. Be aware that rebasing after you've started work on the release notes will mean you'll have to fix up _and check_ all the commitishes that are on the rebased branch.
 
 All pull requests _must be reviewed_ by a member of the CLI team before being merged into the release branch. The review process is pretty flexible and straightforward, but it _must_ be followed, and if the team decides that a change isn't ready to ship, it'll be punted to the next release. A week isn't too much longer to wait (although in some rare cases, tricky patches have taken up to a few months to be included).
 
@@ -130,12 +130,12 @@ Before starting, make sure that you're working from a clone of Node.js where:
 
 ### Merge the release
 
-#### Merge `release-x.y.z` into `release-next`
+#### Merge `release/x.y.z` into `release-next`
 
 ```bash
 git checkout release-next
 git fetch && git pull
-git merge --ff-only release-x.y.z
+git merge --ff-only release/x.y.z
 git push origin release-next --follow-tags
 ```
 
