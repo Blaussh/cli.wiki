@@ -30,7 +30,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
 - [ ] **3. Update Deps** 
-    1. Check outdated: `npm outdated --prod` & `npm outdated -a --prod`
+    1. Check outdated: `npm outdated` & `npm outdated -a --prod`
     1. Run: `node . install <pkg>@<version>`
     1. Run: `node ./scripts/bundle-and-gitignore-deps.js`
     1. Run: `git add -A && git commit -m '<pkg>@<version>'` 
