@@ -43,16 +43,18 @@ If you're a new release manager, start by looking at the [release setup notes](h
         * Run: `git add CHANGELOG.md && git commit -m 'docs: changelog for <MAJOR>.<MINOR>.<PATCH>'`
 - [ ] **6. Update Version**
 	* Run: `npm version <exact version number>|major|minor|patch`
-- [ ] **7. Publish Package**
+- [ ] **7. Push to GitHub**
+        * Run: `git push origin `release/v<MAJOR>.<MINOR>.<PATCH>`
+- [ ] **8. Publish Package**
 	* Run: `make publish`
-- [ ] **8. Update Dist Tags**
+- [ ] **9. Update Dist Tags**
     1. dist-tags currently update automatically
     1. ~Run: `node ./scripts/update-dist-tags.js --otp=<otp>`~
-- [ ] **9. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
-- [ ] [**10. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
-- [ ] **11. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
-- [ ] **12. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
-- [ ] [**13. Update Node.js**](#submitting-to-nodejs)
+- [ ] **10. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
+- [ ] [**11. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
+- [ ] **12. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
+- [ ] **13. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
+- [ ] [**14. Update Node.js**](#submitting-to-nodejs)
 
 <hr>
 
