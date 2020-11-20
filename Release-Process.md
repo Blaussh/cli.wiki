@@ -124,9 +124,10 @@ Before starting, make sure that you're working from a clone of Node.js where:
 * a remote named `downstream` points at `https://github.com/nodejs/node.git`
 * a remote named `npm` points at `git@github.com:npm/node.git`
 
-1. Run through the steps in the [**Maintaining npm in Node.js**](https://github.com/nodejs/node/blob/master/doc/guides/maintaining-npm.md) doc.
-2. Once complete, go to [the npm fork of node](https://github.com/npm/node) & create a pull request, ensuring that the base of the PR is `node/master`.
-3. In the body of the PR, link to the release notes for that version.
+1. Checkout a new branch for the release: `git checkout -b npm-x.y.z`
+2. Run through the steps in the [**Maintaining npm in Node.js**](https://github.com/nodejs/node/blob/master/doc/guides/maintaining-npm.md) doc.
+3. Once complete, go to [the npm fork of node](https://github.com/npm/node) & create a pull request, ensuring that the base of the PR is `node/master`.
+4. In the body of the PR, link to the release notes for that version.
 
 <hr>
 
