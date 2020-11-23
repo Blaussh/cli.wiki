@@ -16,7 +16,7 @@ This indicates that something is wrong, in a way that we do not have any way of 
 
 As npm has moved to a more consistent stream implementation with Minipass, and more of its dependencies have moved to Promises rather than manually passing callback functions around, these errors have become less frequent.  However, the surface that npm covers is large, and it does a lot of stuff.
 
-The important thing to remember is: **every `cb() never called` error is unique**.  It is not helpful to find another issue where someone reports this issue, and say "Hey, I'm having this problem too, any word when it'll be fixed?"  Fixing theirs might not fix yours, and as a category of problems in computer science, "race conditions and unexpected deadlocks" are not anything we're likely to fix in general any time soon.
+The important thing to remember is: **every `cb() never called` error is unique**.  It is not helpful to find another issue where someone reports this error message, and say "Hey, I'm having this problem too, any word when it'll be fixed?"  Fixing theirs might not fix yours, and as a category of problems in computer science, "race conditions and unexpected deadlocks" are not anything we're likely to fix in general any time soon.
 
 If you encounter this:
 
