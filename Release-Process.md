@@ -40,7 +40,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
 	* Run: `node ./scripts/changelog.js <commitish>`
         * Copy output into `CHANGELOG.md`
         * Manually reformat & match style of historical updates
-        * Run: `git add CHANGELOG.md && git commit -m 'docs: changelog for <MAJOR>.<MINOR>.<PATCH>'`
+        * Run: `git add CHANGELOG.md && git commit -m 'docs: changelog for v<MAJOR>.<MINOR>.<PATCH>'`
 - [ ] **6. Update Version**
 	* Run: `npm version <exact version number>|major|minor|patch`
 - [ ] **7. Push to GitHub**
