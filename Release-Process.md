@@ -29,6 +29,8 @@ If you're a new release manager, start by looking at the [release setup notes](h
 - [ ] **2. Pull in PRs**
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
+    1. Fixes any inconsistencies (such as changing reviewer attribution) then `git commit --amend` (if needed)
+    1. Run: `pull update` in order to push the release branch and update the target PR with the ammended commit
 - [ ] **3. Update Deps** 
     1. Check outdated: `npm outdated` & `npm outdated -a --prod`
     1. Run: `node . install <pkg>@<version>`
