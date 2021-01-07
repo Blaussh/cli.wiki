@@ -54,9 +54,8 @@ If you're a new release manager, start by looking at the [release setup notes](h
     1. ~Run: `node ./scripts/update-dist-tags.js --otp=<otp>`~
 - [ ] **10. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
 - [ ] [**11. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
-- [ ] **12. Write a blog post** - ref: [new **post**](https://www.tumblr.com/new/text)
-- [ ] **13. Post on Twitter** - ref: [new **post**](https://twitter.com/home)
-- [ ] [**14. Update Node.js**](#submitting-to-nodejs)
+- [ ] **12. Post on Twitter** w/ ref to GitHub tag/changleog- ref: [new **post**](https://twitter.com/home)
+- [ ] [**13. Update Node.js**](#submitting-to-nodejs)
 
 <hr>
 
@@ -106,7 +105,6 @@ Each branch's release manager follows this procedure:
 1. The release manager runs `npm dist-tag set npm@<new-version> next` in order to update the `next` tag and repeat the command in order to update the other appropriate tags (or, `next-<n>` if doing a prerelease for a different major version line)
 1. The release manager cleans up the `vX.Y-next` that was generated as part of the publish process, using `npm dist-tag rm npm vX.Y-next`.
 1. Post the release notes to [Github Releases](https://github.com/npm/cli/releases). Make sure to remove extra newlines from the original, to preserve text flow in browsers.
-1. Post a link on [the npmjs tumblog](http://blog.npmjs.org).
 1. The release manager tweets about the new release!
 
 Twitter template
