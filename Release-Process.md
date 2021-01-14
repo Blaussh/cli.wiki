@@ -40,7 +40,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
     1. **Note:** If you're switching between branches, ensure you run: `npm run resetdeps`
 - [ ] **4. Make sure tests pass** ✅
 - [ ] **5. Generate Changelog**
-	* Run: `node ./scripts/changelog.js <commitish>`
+	* Run: `node ./scripts/changelog.js <commitish>` (ex. `<commitish>` should be a tag or SHA reference to the previous release)  
         * Copy output into `CHANGELOG.md`
         * Manually reformat & match style of historical updates
         * Run: `git add CHANGELOG.md && git commit -m 'docs: changelog for v<MAJOR>.<MINOR>.<PATCH>'`
@@ -134,20 +134,11 @@ Before starting, make sure that you're working from a clone of Node.js where:
 
 ### Merge the release
 
-#### Merge `release/x.y.z` into `release-next`
-
-```bash
-git checkout release-next
-git fetch && git pull
-git merge --ff-only release/x.y.z
-git push origin release-next --follow-tags
-```
-
-#### Merge `release-next` into `latest`
+#### Merge `release/x.y.z` into `latest`
 
 ```bash
 git checkout latest
 git fetch && git pull
-git merge --ff-only release-next
+git merge --ff-only release/x.y.z
 git push origin latest --follow-tags
 ```
