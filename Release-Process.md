@@ -51,8 +51,9 @@ If you're a new release manager, start by looking at the [release setup notes](h
 - [ ] **8. Publish Package**
 	* Run: `make publish`
 - [ ] **9. Update Dist Tags**
-    1. dist-tags currently update automatically
-    1. ~Run: `node ./scripts/update-dist-tags.js --otp=<otp>`~
+    1. Run: `npm dist-tag add npm@<version> latest`
+    1. Run: `npm dist-tag add npm@<version> lts`
+    1. Run: `npm dist-tag add npm@<version> next`
 - [ ] **10. Add release notes** - ref: [release x.x.x](https://github.com/npm/cli/releases)
 - [ ] [**11. Merge the release branch into `release-next` & `latest`**](#merge-the-release)
 - [ ] **12. Post on Twitter** w/ ref to GitHub tag/changleog- ref: [new **post**](https://twitter.com/home)
