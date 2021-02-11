@@ -1,23 +1,20 @@
-## npm's Long Term Support (LTS) policy
+### Long Term Support (LTS)
 
-The npm CLI project does not have designated LTS releases. The project only regularly does releases to the most recent major release.
+The npm CLI project **does not** have designated LTS releases. The project only makes regular releases to the **most recent major release-line**.
+
+> **Historical Notes:** 
+>   * During the `npm@3` release cycle, `npm@2` was maintained as an "LTS release". Support for this version ended when `npm@4` was released & no new version was promoted to LTS status; The `lts` dist-tag, & any references in our documentation, are remnants that will be removed by: **February 28th, 2021**
+>   * There have historically been out-of-band releases to older versions of the CLI at the request of the [Node.js project](https://nodejs.org), & at this team's discretion (ex. important updates to [`node-gyp`](https://github.com/nodejs/node-gyp))
+
 
 ### Security Issues
 
-In the event of a security issue, the npm CLI project will back port security patches to any version of npm currently shipping with a [supported Node.js version](https://github.com/nodejs/LTS#lts-schedule1), that is to say, any Node.js version still in its maintenance window.
+In the event of a security issue, the npm CLI project will backport security patches to any version of npm currently shipping with a [supported Node.js version](https://github.com/nodejs/LTS#lts-schedule1); That is to say, any Node.js version still in its "maintenance window". 
 
-### Other releases
+### Using Old Versions
 
-From time to time the npm CLI project may do a release of an older version of npm at the request of the Node.js project. Historically this has only been for important updates to [`node-gyp`](https://github.com/nodejs/node-gyp).
+Older versions of npm should continue to work with the `registry.npmjs.org` registry but may not support all of its latest features.
 
-### Using Old npm Versions
+### Questions & Comments
 
-These older versions of npm will continue to work with the `registry.npmjs.org` registry but may not support all of its latest features.
-
-### Questions and Comments
-
-Questions or requests to change this policy should asked in [#support on npm.community](https://npm.community/c/support).
-
-### Historical Note
-
-During the npm@3 release cycle, npm@2 was maintained as an LTS release.  Support for this version ended when npm@4 was released and no new version was promoted to LTS status.
+Questions, comments, or requests to change this policy should be opened in [npm's feedback repository](https://github.com/npm/feedback/).
