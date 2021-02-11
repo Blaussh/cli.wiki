@@ -26,7 +26,10 @@ If you're a new release manager, start by looking at the [release setup notes](h
 
 ### Quick Checklist
 
-- [ ] **1. Start a new release branch**. Usually named: `release/v<MAJOR>.<MINOR>.<PATCH>`
+- [ ] **1. Start a new release branch**.
+    1. Run: `git checkout latest && git pull`
+    1. Run: `npm run resetdeps`
+    1. Run: `git checkout -b release/v<MAJOR>.<MINOR>.<PATCH>`
 - [ ] **2. Pull in PRs**
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
@@ -37,7 +40,6 @@ If you're a new release manager, start by looking at the [release setup notes](h
     1. Run: `node . install <pkg>@<version>`
     1. Run: `node ./scripts/bundle-and-gitignore-deps.js`
     1. Run: `git add -A && git commit -m '<pkg>@<version>'` 
-    1. **Note:** If you're switching between branches, ensure you run: `npm run resetdeps`
 - [ ] **4. Make sure tests pass** ✅
 - [ ] **5. Generate Changelog**
 	* Run: `node ./scripts/changelog.js <commitish>` (ex. `<commitish>` should be a tag or SHA reference to the previous release)  
