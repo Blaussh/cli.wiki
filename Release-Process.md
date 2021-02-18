@@ -30,6 +30,7 @@ If you're a new release manager, start by looking at the [release setup notes](h
     1. Run: `git checkout latest && git pull`
     1. Run: `npm run resetdeps`
     1. Run: `git checkout -b release/v<MAJOR>.<MINOR>.<PATCH>`
+    1. Run: `git push origin release/v<MAJOR>.<MINOR>.<PATCH>` in order to create the remote branch as we'll need it later
 - [ ] **2. Pull in PRs**
 	1. Install the `pull` cli: `npm i -g @npmcli/pull`
     1. Run: `pull <pull # OR url>`
