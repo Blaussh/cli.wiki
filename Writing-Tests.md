@@ -43,8 +43,8 @@ If you need to mock modules (by modules I mean anything you `require`), you can 
 
 Using it looks like:
 ```js
-test('name-of-group-of-tests', function (t) {
-  var gentlyRm = requireInject('../../path/to/module/being/tested.js', {
+test('name-of-group-of-tests', t => {
+  cost gentlyRm = requireInject('../../path/to/module/being/tested.js', {
     'mocked-module': {…mocked version…}
     '../../path/to/mocked/module.js': {…mocked version…}
   })
